@@ -17,14 +17,13 @@
 * Set Multiple probing to 0 as default
 * Better limits for mesh insets editing
 * New C35 custom g-code for launch the bed tramming wizard.
-* Added toolbar option for parking head.
+* Added toolbar option for parking head
 * Force axes homing to allow parking at pause
 * Raise Z when printing is aborted
 * Fix a possible bug with filename drawing in printing page
 * Fix Crash after removing SD card #894
 * Several minor bug fixes and Misc. optimizations
 * and many more fixes from latest Marlin's bugfix 2.1.x
-* In source (need a custom build):
 
 TJC support to enable preview and grid mesh viewer
 Added Creality CV laser module support with automatic file type detection
@@ -48,14 +47,14 @@ How to install the firmware
 
 
 
-Requirements
+### Requirements
 In order to use this firmware, your printer must meet the following requirements:
 
 A compatible control board: Creality 4.2.2, 4.2.3, 4.2.7, V24S1_301 or SKR Mini E3 V3 for Ender series printers with a STM32F103 or STM32F401 SoC.
 A DWIN, DACAI, TJC or SYNWIT color display with encoder knob. Touch or legacy monochrome screens are not supported.
 You can modify your printer to meet these requirements.
 
-Versions
+### Versions
 Ender 3v2 MM: if you have the Ender 3v2 near to stock then use this version (Manual Mesh).
 Ender 3v2 BLT: use this version if you installed a CR/3D/BLTouch level sensor in the Ender 3v2.
 Ender 3S1: use this version if you have an Ender 3S1 printer with CRTouch, (F1 is for the STM32F103 and F4 is for the STM32F401 SoC)
@@ -106,7 +105,7 @@ Thank you for your support, I receive donations through Patreon and Paypal
 
 
 
-Firmware features
+### Firmware features
 Universal RCT6/RET6 Ender 3 V2/S1 Support
 DWIN / DACAI / TJC / SYNWIT display support
 Improved support for Manual Mesh and CR/3D/BLTouch
@@ -167,7 +166,7 @@ TMC Trinamic driver current editor menu when it is supported (not for standalone
 Menu item for enable/disable Adaptive Step Smoothing when it is supported
 latest release
 
-Manual mesh
+### Manual mesh
 Assisted manual bed tramming
 Assisted manual mesh leveling menu
 Selectable mesh points from 2x2 to 9x9
@@ -198,7 +197,7 @@ Editable multiple probing
 Leveling mesh creation progress view
 
 
-G-Codes enhanced support
+### G-Codes enhanced support
 Filament Load Unload G-codes (M701/M702)
 Support for M600 filament change
 Support for G-code M117 messages
@@ -227,7 +226,7 @@ C851 S#### [Z###] Mn: sets probe Z feed rate (S) and set Multiple probing (Mn>1)
 version, Z parameter can be used to set a manual Z-offset.
 
 
-Advanced settings menu
+### Advanced settings menu
 Advanced mesh leveling editing features
 Probe offsets menu (BLTouch version)
 Customizable park-head position
@@ -258,7 +257,7 @@ Advanced OK
 Octoprint bed visualizer support
 
 
-Display enhancements
+### Display enhancements
 Extended DWIN library
 Enhanced status messages
 Improved status bar with temperature, flow, fan, z-offset and xyz positions
