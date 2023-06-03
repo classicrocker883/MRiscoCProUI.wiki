@@ -1,94 +1,108 @@
-<h1>MAY 2023</h1>
-<h2>What's new in this release</h2>
+<html>
+<body style="background-color:#707070;">
+<style>
+p.ex1 {
+  font-size: 30px;
+}
+p.ex2 {
+  font-size: 50px;
+}
+</style>
+<h1 align="center">JUNE 2023</h1>
+<h3 align="center">Version: <big>2.1.3d</big></h3>
+<h2 align="center">What's new in this release</h2>
 <ul>
-<li>Runout icon indicator over the Extruder flow dashboard icon.</li>
-<li>Dashboard Speed shows the current axes speed in mm/s intermittently with the speed percentage</li>
-<li>Enhanced preview with arbitrary thumbnail size</li>
-<li>Preview QR code removed for improve support with some display units</li>
-<li>Improved 3D/BL/CRTouch auto leveling</li>
-<li>Enable BLTouch HS mode for bed tramming wizard</li>
-<li>Set Multiple probing to 0 as default</li>
-<li>Better limits for mesh insets editing</li>
-<li>New C35 custom g-code for launch the bed tramming wizard.</li>
+<li>Mesh insets now save after restarting</li>
+<li>Runout icon indicator over the Extruder flow dashboard icon</li>
+<li>Dashboard Speed percentage also flashes speed in mm/s intermittently</li>
+<li>Enhanced Gcode preview --- Preview QR code removed</li>
+<li>Improved 3D/BL/CR-Touch auto leveling</li>
+<li>Multiple Probing is now Extra Probing</li>
+<li>Improved UBL Mesh viewer</li> 
+<li>Bed Tramming Wizard --- Find average or absolute values</li>
+<li>New <big>C35</big> custom g-code to launch Bed Tramming Wizard</li>
 <li>Added toolbar option for parking head.</li>
-<li>Force axes homing to allow parking at pause</li>
+<li>Force axes home to allow parking at pause</li>
 <li>Raise Z when printing is aborted</li>
 <li>Fix a possible bug with filename drawing in printing page</li>
-<li>Fix Crash after removing SD card <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="1690297004" data-permission-text="Title is private" data-url="https://github.com/mriscoc/Ender3V2S1/issues/894" data-hovercard-type="issue" data-hovercard-url="/mriscoc/Ender3V2S1/issues/894/hovercard" href="https://github.com/mriscoc/Ender3V2S1/issues/894">#894</a></li>
+<li>Fix Crash after removing SD card</li>
+<li>Added <strong>Creality Cloud Support</strong></li>
+<li>Edit encoder knob rate</li>
+<li>Fix stepper motor noise</li>
 <li>Several minor bug fixes and Misc. optimizations</li>
-<li>and many more fixes from latest Marlin's bugfix 2.1.x</li>
+<li>and many more fixes from latest <a href="https://github.com/MarlinFirmware/Marlin">Marlin's <i>bugfix 2.1.x</i></a></li>
 </ul>
-<p>In source (need a custom build):</p>
+<p>Modifications in Source Code (<i>for custom builds</i>):</p>
 <ul>
 <li>TJC support to enable preview and grid mesh viewer</li>
 <li>Added <strong>Creality CV laser module support</strong> with automatic file type detection</li>
-<li>Added <strong>Creality Cloud Support</strong></li>
-<li>Menu items value faster/smooth change rate</li>
-<li>More #define flags to disable features to help to reduce code size</li>
-<li>Many improvements from the latest Marlin's bugfix sources</li>
 </ul>
 <blockquote>
-<p><span class="color-fg-accent"><svg class="octicon octicon-info mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg>Note</span>1: In latest releases I'm promoting UBL versions over ABL, but ABL versions will be available through custom compile. If you had a <code>G29</code> to make an ABL leveling before each print change it to <code>G29 P1</code> for UBL. MPC is also being incorporated in replacement of the hot-end PID which will continue to be available on custom compiles.</p>
+<p><span class="color-fg-accent"><svg class="octicon octicon-info mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg><big>Note</span>1:</big> Due to lack of flash memory space in the Aquila's GD32/N32|F103<strong>RC</strong>T6 some features had to be disabled in the ProUI of <b>UBL</b> and <b>BLT</b> versions, including, but not limited to: TBA.</p>
 </blockquote>
 <blockquote>
-<p><span class="color-fg-accent"><svg class="octicon octicon-info mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg>Note</span>2: Due to lack of program memory space in the STM32<strong>F4</strong>01RCT6 SoC some features had to be disabled for the F4 UBL firmware version, for example: BAUD_RATE_GCODE, INDIVIDUAL_AXIS_HOMING_SUBMENU, SOUND_MENU_ITEM, LONG_FILENAME_WRITE_SUPPORT, BINARY_FILE_TRANSFER, POWER_LOSS_RECOVERY.</p>
+<p><span class="color-fg-accent"><svg class="octicon octicon-info mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg><big>Note</span>2:</big> The latest releases are promoting UBL versions over ABL (BLT - BL Touch), but ABL/BLT versions will be available. MPC autotune is available for the hot-end as a replacement to PID autotune.</p>
 </blockquote>
-<h2>CV LASER MODULE SUPPORT for Ender-3S1!!</h2>
-<p><a href="https://github.com/mriscoc/Special_Configurations/releases/tag/CVLM">https://github.com/mriscoc/Special_Configurations/releases/tag/CVLM</a><br>
-<a target="_blank" rel="noopener noreferrer" href="https://github.com/mriscoc/Ender3V2S1/assets/2745567/a9b58e8f-d646-443c-93a2-c1200dc0844a"><img src="https://github.com/mriscoc/Ender3V2S1/assets/2745567/a9b58e8f-d646-443c-93a2-c1200dc0844a" alt="laser-small" style="max-width: 100%;"></a></p>
-<p>This firmware is based on <a href="https://github.com/MarlinFirmware/Marlin">Marlin</a>, has been optimized and has enhancements for the Creality Ender 3 V2/S1 printer. This is an <strong>universal firmware</strong> that can be used in both RET6 and RCT6 STM32FX chips that have 256k or 512k Flash memory. The firmware and its wiki are not really intended for beginners but as a supplement to already existing guides.</p>
+<p>This firmware is based on <a href="https://github.com/mriscoc/Ender3V2S1/">Mriscoc's Professional Firmware for the Creality Ender 3 V2/S1</a>.
+<br>
+This is a <strong>universal firmware</strong> that has been optimized and enhanced for both the Voxelab Aquila and Creality Ender 3 V2/S1. This firmware has also been developed to include support for <strong>HC32F460</strong> chips (aka <b>H32</b>) which is included in some Aquila X2 and C2 models.<br>
+(However, it should be noted that it may not <i>yet</i> be fully available for "<strong>H32</strong>" labeled printers having the monochrome <big>
+12864</big> LCD screens).
+<br>
+<dt style="float:left">***</dt><dt style="float:right">***</dt>
+<dd><i>BL/3D/CR-touch may not be working for HC32 - such as in the <big>UBL</big>  and <big>BLT</big> versions.</i></dd><dd style="float:right">***</dd>
+<dt>***</dt>
 <p><a href="https://github.com/mriscoc/Ender3V2S1/wiki/How-to-install-the-firmware">How to install the firmware</a></p>
 <p><a target="_blank" rel="noopener noreferrer nofollow" href="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/main.jpg"><img align="left" src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/main.jpg" width="270" height="480" style="max-width: 100%;"></a></p>
 <p><a target="_blank" rel="noopener noreferrer nofollow" href="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/main-iconset.jpg"><img src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/main-iconset.jpg" width="270" height="480" style="max-width: 100%;"></a></p>
+<br>
 <h2>Requirements</h2>
-<p>In order to use this firmware, your printer must meet the following requirements:</p>
+<p>Compatible main boards with the following chips may use this firmware:</p>
 <ul>
-<li>A compatible control board: Creality 4.2.2, 4.2.3, 4.2.7, V24S1_301 or SKR Mini E3 V3 for Ender series printers with a STM32F103 or STM32F401 SoC.</li>
-<li>A DWIN, DACAI, TJC or SYNWIT color display with encoder knob. Touch or legacy monochrome screens are not supported.</li>
+<li>GD32F103RCT6</li>
+<li>N32F103RCT6</li> 
+<li>Creality V<big>4.2.2</big></li>
+<li>Creality V<big>4.2.7</big></li>
+<dd><sup>STM32F103RET6 / RCT6</sup></dd>
+<li>BTT SKR Mini E3 <sub><big>V3</big></sub> / <sub><big>V2</big></sub></li>
+<dd><sup>STM32F401RC / STM32G0B1RE / STM32F103RE</sup></dd>
+<br>
+<li>A DWIN color display with encoder knob</li>
+<dt style="float:right"><sub>DACAI, TJC, or SYNWIT displays may be used if enabled</sub></dt>
+<dd>For using <b>ProUI</b><big>&nbsp<sub><u>ONLY</u></sub></big></dd>
+<br>
+<li>The following Touch or legacy monochrome screens are not supported by this ProUI:</li>
+<dd><sup><big>Aquila Pro / D1 / C2</big></sup></dd>
+<dd><sup><big>Ender-3 / Pro</big></sup></dd>
 </ul>
-<p><em>You can modify your printer to meet these requirements</em>.</p>
+<p><em>You can still use this source code to compile firmware for other printers, but they will not be able to use the Professional User Interface.
+You may also modify your printer to meet these requirements</em>.</p><br>
 <h2>Versions</h2>
 <ul>
-<li><strong>Ender 3v2 MM</strong>: if you have the Ender 3v2 near to stock then use this version (Manual Mesh).</li>
-<li><strong>Ender 3v2 BLT</strong>: use this version if you installed a CR/3D/BLTouch level sensor in the Ender 3v2.</li>
-<li><strong>Ender 3S1</strong>: use this version if you have an Ender 3S1 printer with CRTouch, (F1 is for the STM32F103 and F4 is for the STM32F401 SoC)</li>
+<li><strong>Default-NP</strong>: If you have a near to stock machine then use this version</li><sup>Default No Probe</sup>
+<li><strong>MM</strong>: If you do not have an auto leveling probe to create a bed mesh (for non-flat build surface) then use this version</li><sup>Manual Mesh</sup>
+<li><strong>BLT</strong>: Use this version if you have a CR/3D/BL-Touch level sensor installed.</li><sup>BL-Touch</sup>
+<li><strong>UBL</strong>: Similar to both MM and BLT - with more options, and the ability to view the mesh</li><sup><a href="https://marlinfw.org/docs/features/unified_bed_leveling.html" rel="nofollow">Unified Bed Leveling</a></sup>
 </ul>
-<p>You can download the <strong>latest binaries</strong> from the assets at the bottom of<br>
+<p>You can download the firmware's <strong>latest files</strong> from the <i>Assets</i> at the bottom of<br>
 the <strong><a href="https://github.com/mriscoc/Ender3v2/releases/latest">release page</a></strong>.<br>
-To know if you have the last release go to the info page in the display of<br>
-your printer and compare the release build date with the name of the binary<br>
-file. The filename follows the convention:</p>
-<blockquote>
-<p>Ender3V2-422-MM-<strong>YYYYMMDD</strong>.bin</p>
-</blockquote>
-<p>Where YYYYMMDD indicates the date of the build. 422 refers to the mainboard<br>
-version <strong>4.2.2</strong>, 423 refers to the mainboard version <strong>4.2.3</strong>, and 427 is for the <strong>4.2.7</strong> mainboard version, if you got<br>
-a <strong>4.3.1</strong> board use the 422 version. SKRMINI version is currently for the<br>
-BTT SKR Mini E3 V3 board (needs a screen adapter).</p>
-<p>For example, if you want a firmware for your Ender-3 V2 printer with a control<br>
-board version 4.2.2, CRTouch and support for UBL, you should download the file:</p>
-<blockquote>
-<p>Ender3V2-422-BLTUBL-YYYYMMDD.bin</p>
-</blockquote>
-<p><a target="_blank" rel="noopener noreferrer nofollow" href="https://user-images.githubusercontent.com/2745567/168324748-0c6dca47-41f3-4ad5-9146-a1a3caf6a7ce.jpg"><img src="https://user-images.githubusercontent.com/2745567/168324748-0c6dca47-41f3-4ad5-9146-a1a3caf6a7ce.jpg" alt="Identificando_version_de_placa" style="max-width: 100%;"></a></p>
-<h3>UBL versions</h3>
-<p>Binaries with UBL in their filename have support for <a href="https://marlinfw.org/docs/features/unified_bed_leveling.html" rel="nofollow">Marlin Unified Bed Leveling</a>, this system is similar to the bilinear leveling but with a few extra features to provide users with more control. There are multiple guides on the web about UBL, we recommend reading about it before using this new leveling system.</p>
+<h3>UBL Information</h3>
+<p>Binaries with UBL in their filename are similar to the bilinear leveling of <i>BLT</i>, but with extra features to provide users with more control and information. There are multiple guides about UBL, it's recommend reading about it before using this type of leveling system.</p>
 <ul>
-<li><a href="https://marlinfw.org/docs/features/unified_bed_leveling.html" rel="nofollow">https://marlinfw.org/docs/features/unified_bed_leveling.html</a></li>
 <li><a href="https://all3dp.com/2/marlin-ubl-unified-bed-levelin-simply-explained/" rel="nofollow">https://all3dp.com/2/marlin-ubl-unified-bed-levelin-simply-explained/</a></li>
 <li><a href="https://www.3dmakerengineering.com/blogs/3d-printing/unified-bed-leveling-marlin" rel="nofollow">https://www.3dmakerengineering.com/blogs/3d-printing/unified-bed-leveling-marlin</a></li>
 <li><a href="https://hackaday.com/2022/01/14/3d-printering-getting-started-with-universal-bed-leveling/" rel="nofollow">https://hackaday.com/2022/01/14/3d-printering-getting-started-with-universal-bed-leveling/</a></li>
 </ul>
-<h3>Model Predictive Temperature Control (<a href="https://marlinfw.org/docs/features/model_predictive_control.html" rel="nofollow">MPC</a>)</h3>
-<p>From this version <a href="https://github.com/mriscoc/Special_Configurations/releases/tag/MPC">MPC</a> is being incorporated in all versions. MPC has proven to be a better algorithm for keeping the nozzle temperature stable, and is also very useful for high power heaters.</p>
 <h2>Special versions</h2>
-<p>There are several special configurations here: <a href="https://github.com/mriscoc/Special_Configurations/releases">https://github.com/mriscoc/Special_Configurations/releases</a></p>
+<p>These are the several special configurations:</p>
 <ul>
-<li><a href="https://github.com/mriscoc/Special_Configurations/releases/tag/LinearAdvance">Linear Advance (LA) versions</a></li>
-<li><a href="https://github.com/mriscoc/Special_Configurations/releases/tag/InputShaping">Input Shaping (IS) versions</a></li>
+<li>All firmware version types have Linear Advance enabled <dt><a href="https://github.com/mriscoc/Special_Configurations/releases/tag/LinearAdvance">Linear Advance</a></dt></li>
+<li><a href="https://github.com/mriscoc/Special_Configurations/releases/tag/InputShaping">Input Shaping (-IS) versions</a></li>
 <li><a href="https://github.com/mriscoc/Special_Configurations/releases/tag/T5">Marlin #5 temperature sensor V6/Volcano</a></li>
 <li><a href="https://github.com/mriscoc/Special_Configurations/releases/tag/T13">Marlin #13 (3950) temperature sensor 300°C support (Sprite Extruder Pro)</a></li>
 </ul>
+<h3>Model Predictive Temperature Control (<a href="https://marlinfw.org/docs/features/model_predictive_control.html" rel="nofollow">MPC</a>)</h3>
+<p>MPC has proven to be a better algorithm for keeping the nozzle temperature stable, and is also very useful for high power heaters. It does take some getting used to how it works if you are unfamiliar with it. It is enabled in firmware files containing "<i>-MPC</i>". It's recommended for advanced users, so stick to the default PID versions if your machine is relatively stock</p>
 <h2>Community links</h2>
 <ul>
 <li><a href="https://t.me/ender3v2s1firmware" rel="nofollow">Telegram</a></li>
@@ -292,5 +306,6 @@ version, Z parameter can be used to set a manual Z-offset.</li>
 <p><a href="https://github.com/mriscoc/Ender3V2S1/wiki/Color-Themes"><strong>How to apply a color theme</strong></a></p>
 </li>
 </ul>
-
 <h2>Precompiled firmware</h2>
+</body>
+</html>
