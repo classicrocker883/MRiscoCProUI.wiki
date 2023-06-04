@@ -2,7 +2,7 @@
 <body style="background-color:#707070;">
 <h1 align="center">JUNE 2023</h1>
 <p><a style="float:right" target="_blank"rel="noopener noreferrer nofollow"><img src="https://user-images.githubusercontent.com/18502096/197379769-0ee09e3b-e637-4353-ac5a-e0090256df47.jpg" width="270" height="480" align="right" style="max-width: 100%;"></a></p>
-<h3 align="center">Version: <big>2.1.3d</big></h3>
+<h3 align="center">Version: <span style="font-size:125%">2.1.3d</span></h3>
 <h2 align="center">What's new in this release</h2>
 <ul>
 <li>Mesh insets now save after restarting</li>
@@ -13,7 +13,7 @@
 <li>Multiple Probing is now Extra Probing</li>
 <li>Improved UBL Mesh viewer</li> 
 <li>Bed Tramming Wizard --- Find average or absolute values</li>
-<li>New <big>C35</big> custom g-code to launch Bed Tramming Wizard</li>
+<li>New <span style="font-size:125%">C35</span> custom g-code to launch Bed Tramming Wizard</li>
 <li>Added toolbar option for parking head.</li>
 <li>Force axes home to allow parking at pause</li>
 <li>Raise Z when printing is aborted</li>
@@ -31,10 +31,10 @@
 <li>Added <strong>Creality CV laser module support</strong> with automatic file type detection</li>
 </ul>
 <blockquote>
-<p><span class="color-fg-accent"><svg class="octicon octicon-info mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg><big>Note</span>1:</big> Due to lack of flash memory space in the Aquila's GD32/N32|F103<strong>RC</strong>T6 some features had to be disabled in the ProUI of <b>UBL</b> and <b>BLT</b> versions, including, but not limited to: TBA.</p>
+<p><span class="color-fg-accent"><svg class="octicon octicon-info mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg><span style="font-size:115%">Note 1:</span></span> Due to lack of flash memory space in the Aquila's GD32/N32|F103<strong>RC</strong>T6 some features had to be disabled in the ProUI of <b>UBL</b> and <b>BLT</b> versions, including, but not limited to: TBA.</p>
 </blockquote>
 <blockquote>
-<p><span class="color-fg-accent"><svg class="octicon octicon-info mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg><big>Note</span>2:</big> The latest releases are promoting UBL versions over ABL (BLT - BL Touch), but ABL/BLT versions will be available. MPC autotune is available for the hot-end as a replacement to PID autotune.</p>
+<p><span class="color-fg-accent"><svg class="octicon octicon-info mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg><span style="font-size:115%">Note 2:</span></span> The latest releases are promoting UBL versions over ABL (BLT - BL Touch), but ABL/BLT versions will be available. MPC autotune is available for the hot-end as a replacement to PID autotune.</p>
 </blockquote>
 <p>This firmware is based on <a href="https://github.com/mriscoc/Ender3V2S1/">Mriscoc's Professional Firmware for the Creality Ender 3 V2/S1</a>.
 <br>
@@ -65,7 +65,7 @@ The newer colorful one has a more rainbow like characteristic</p></p>
 <br>
 <li>A DWIN color display with encoder knob</li>
 <dt style="float:right"><sub>DACAI, TJC, or SYNWIT displays may be used if enabled</sub></dt>
-<dd>For using <b>ProUI</b><big>&nbsp<sub><u>ONLY</u></sub></big></dd>
+<dd>For using <b>ProUI</b><big><sub><u>ONLY</u></sub></big></dd>
 <br>
 <li>The following Touch or legacy monochrome screens are not supported by <span style="font-weight:bold">ProUI:</span></li>
 <dd><sup><big>Aquila Pro / D1 / C2</big></sup></dd>
