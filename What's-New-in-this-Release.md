@@ -1,14 +1,7 @@
 <html>
 <body style="background-color:#707070;">
-<style>
-p.ex1 {
-  font-size: 30px;
-}
-p.ex2 {
-  font-size: 50px;
-}
-</style>
 <h1 align="center">JUNE 2023</h1>
+<p><a style="float:right" target="_blank"rel="noopener noreferrer nofollow"><img src="https://user-images.githubusercontent.com/18502096/197379769-0ee09e3b-e637-4353-ac5a-e0090256df47.jpg" width="270" height="480" align="right" style="max-width: 100%;"></a></p>
 <h3 align="center">Version: <big>2.1.3d</big></h3>
 <h2 align="center">What's new in this release</h2>
 <ul>
@@ -45,6 +38,8 @@ p.ex2 {
 </blockquote>
 <p>This firmware is based on <a href="https://github.com/mriscoc/Ender3V2S1/">Mriscoc's Professional Firmware for the Creality Ender 3 V2/S1</a>.
 <br>
+<p><a href="https://github.com/mriscoc/Ender3V2S1/wiki/How-to-install-the-firmware">How to install the firmware</a></p>
+<br>
 This is a <strong>universal firmware</strong> that has been optimized and enhanced for both the Voxelab Aquila and Creality Ender 3 V2/S1. This firmware has also been developed to include support for <strong>HC32F460</strong> chips (aka <b>H32</b>) which is included in some Aquila X2 and C2 models.<br>
 (However, it should be noted that it may not <i>yet</i> be fully available for "<strong>H32</strong>" labeled printers having the monochrome <big>
 12864</big> LCD screens).
@@ -52,9 +47,10 @@ This is a <strong>universal firmware</strong> that has been optimized and enhanc
 <dt style="float:left">***</dt><dt style="float:right">***</dt>
 <dd><i>BL/3D/CR-touch may not be working for HC32 - such as in the <big>UBL</big>  and <big>BLT</big> versions.</i></dd><dd style="float:right">***</dd>
 <dt>***</dt>
-<p><a href="https://github.com/mriscoc/Ender3V2S1/wiki/How-to-install-the-firmware">How to install the firmware</a></p>
-<p><a target="_blank" rel="noopener noreferrer nofollow" href="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/main.jpg"><img align="left" src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/main.jpg" width="270" height="480" style="max-width: 100%;"></a></p>
-<p><a target="_blank" rel="noopener noreferrer nofollow" href="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/main-iconset.jpg"><img src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/main-iconset.jpg" width="270" height="480" style="max-width: 100%;"></a></p>
+<p><a target="_blank" rel="noopener noreferrer nofollow"><img align="left" src="https://firebasestorage.googleapis.com/v0/b/vsix-e2247.appspot.com/o/20230601_024101.jpg?alt=media&token=e3e4d698-c94e-45e7-a737-40cc7cee8a9c&_gl=1*avq7fv*_ga*MTE1MDg0NDQ3My4xNjg1ODIwMDE3*_ga_CW55HF8NVT*MTY4NTgyMDAxNi4xLjEuMTY4NTgyMTQyMC4wLjAuMA.." width="270" height="480" style="max-width: 100%;"></a></p>
+<p><a target="_blank" rel="noopener noreferrer nofollow"><img src="https://firebasestorage.googleapis.com/v0/b/vsix-e2247.appspot.com/o/20230601_024312.jpg?alt=media&token=cbf0e249-625c-4b53-ba59-3c3d9baae963&_gl=1*1u5bnq0*_ga*MTE1MDg0NDQ3My4xNjg1ODIwMDE3*_ga_CW55HF8NVT*MTY4NTgyMDAxNi4xLjEuMTY4NTgyMTU2OS4wLjAuMA.." width="270" height="480" style="max-width: 100%;"></a><p>
+This shows the two types of meshviewer as an example.<br>
+The newer colorful one has a more rainbow like characteristic</p></p>
 <br>
 <h2>Requirements</h2>
 <p>Compatible main boards with the following chips may use this firmware:</p>
@@ -103,16 +99,6 @@ the <strong><a href="https://github.com/mriscoc/Ender3v2/releases/latest">releas
 </ul>
 <h3>Model Predictive Temperature Control (<a href="https://marlinfw.org/docs/features/model_predictive_control.html" rel="nofollow">MPC</a>)</h3>
 <p>MPC has proven to be a better algorithm for keeping the nozzle temperature stable, and is also very useful for high power heaters. It does take some getting used to how it works if you are unfamiliar with it. It is enabled in firmware files containing "<i>-MPC</i>". It's recommended for advanced users, so stick to the default PID versions if your machine is relatively stock</p>
-<h2>Community links</h2>
-<ul>
-<li><a href="https://t.me/ender3v2s1firmware" rel="nofollow">Telegram</a></li>
-<li><a href="https://www.reddit.com/r/Ender3v2Firmware" rel="nofollow">Reddit</a></li>
-<li><a href="https://www.facebook.com/groups/ender3v2firmware" rel="nofollow">Ender 3V2 Facebook</a></li>
-<li><a href="https://www.facebook.com/groups/ender3s1printer" rel="nofollow">Ender 3S1 Facebook</a></li>
-</ul>
-<h2>Donations</h2>
-<p>Thank you for your support, I receive donations through <a href="https://www.patreon.com/mriscoc" rel="nofollow">Patreon</a> and <a href="https://www.paypal.com/paypalme/mriscoc" rel="nofollow">Paypal</a></p>
-<p><a href="[https://www.paypal.com/donate?business=85SPAAR6UZEE8&amp;currency_code=USD](https://www.paypal.com/donate?business=85SPAAR6UZEE8&currency_code=USD)" rel="nofollow"><img src="https://camo.githubusercontent.com/361950b331ef676b7eec436a4dbe5a7ce47211a6623dcc889b1f5b7b611b27df/68747470733a2f2f7777772e70617970616c6f626a656374732e636f6d2f656e5f55532f692f62746e2f62746e5f646f6e61746543435f4c472e676966" data-canonical-src="https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif" style="max-width: 100%;"></a></p>
 <h1>Firmware features</h1>
 <ul>
 <li>Universal RCT6/RET6 Ender 3 V2/S1 Support</li>
@@ -208,7 +194,6 @@ the <strong><a href="https://github.com/mriscoc/Ender3v2/releases/latest">releas
 <li>Editable multiple probing</li>
 <li>Leveling mesh creation progress view</li>
 </ul>
-<p><a href="https://youtu.be/qzYJC2AHbW8" rel="nofollow"><img src="https://camo.githubusercontent.com/b098fc5444fb69017f1ad119056761046cd78b6affc96c70ad3d42eed62b8d22/68747470733a2f2f696d672e796f75747562652e636f6d2f76692f717a594a433241486257382f6d617872657364656661756c742e6a7067" width="640" height="400" data-canonical-src="https://img.youtube.com/vi/qzYJC2AHbW8/maxresdefault.jpg" style="max-width: 100%;"></a></p>
 <h3>G-Codes enhanced support</h3>
 <ul>
 <li>Filament Load Unload G-codes (M701/M702)</li>
