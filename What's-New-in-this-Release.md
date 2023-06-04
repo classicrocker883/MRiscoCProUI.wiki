@@ -19,7 +19,7 @@
 <li>Raise Z when printing is aborted</li>
 <li>Fix a possible bug with filename drawing in printing page</li>
 <li>Fix Crash after removing SD card</li>
-<li>Added <strong>Creality Cloud Support</strong></li>
+<li>Added <span style="font-weight:bolder">Creality Cloud Support</span></li>
 <li>Edit encoder knob rate</li>
 <li>Fix stepper motor noise</li>
 <li>Several minor bug fixes and Misc. optimizations</li>
@@ -67,11 +67,11 @@ The newer colorful one has a more rainbow like characteristic</p></p>
 <dt style="float:right"><sub>DACAI, TJC, or SYNWIT displays may be used if enabled</sub></dt>
 <dd>For using <b>ProUI</b><big>&nbsp<sub><u>ONLY</u></sub></big></dd>
 <br>
-<li>The following Touch or legacy monochrome screens are not supported by this ProUI:</li>
+<li>The following Touch or legacy monochrome screens are not supported by <span style="font-weight:bold">ProUI:</span></li>
 <dd><sup><big>Aquila Pro / D1 / C2</big></sup></dd>
 <dd><sup><big>Ender-3 / Pro</big></sup></dd>
 </ul>
-<p><em>You can still use this source code to compile firmware for other printers, but they will not be able to use the Professional User Interface.
+<p><span style="font-variant:small-caps;font-size:110%">Firmware files not yet posted under <b>Assets</b> may be available at a later time. <br>Feel free to make a request for anything specific.</span></p><p><em> You can still use this source code to compile firmware for other printers, but they will not be able to use the Professional User Interface.
 You may also modify your printer to meet these requirements</em>.</p><br>
 <h2>Versions</h2>
 <ul>
@@ -89,83 +89,82 @@ the <strong><a href="https://github.com/mriscoc/Ender3v2/releases/latest">releas
 <li><a href="https://www.3dmakerengineering.com/blogs/3d-printing/unified-bed-leveling-marlin" rel="nofollow">https://www.3dmakerengineering.com/blogs/3d-printing/unified-bed-leveling-marlin</a></li>
 <li><a href="https://hackaday.com/2022/01/14/3d-printering-getting-started-with-universal-bed-leveling/" rel="nofollow">https://hackaday.com/2022/01/14/3d-printering-getting-started-with-universal-bed-leveling/</a></li>
 </ul>
+<br>
 <h2>Special versions</h2>
 <p>These are the several special configurations:</p>
 <ul>
 <li>All firmware version types have Linear Advance enabled <dt><a href="https://github.com/mriscoc/Special_Configurations/releases/tag/LinearAdvance">Linear Advance</a></dt></li>
 <li><a href="https://github.com/mriscoc/Special_Configurations/releases/tag/InputShaping">Input Shaping (-IS) versions</a></li>
-<li><a href="https://github.com/mriscoc/Special_Configurations/releases/tag/T5">Marlin #5 temperature sensor V6/Volcano</a></li>
-<li><a href="https://github.com/mriscoc/Special_Configurations/releases/tag/T13">Marlin #13 (3950) temperature sensor 300°C support (Sprite Extruder Pro)</a></li>
 </ul>
 <h3>Model Predictive Temperature Control (<a href="https://marlinfw.org/docs/features/model_predictive_control.html" rel="nofollow">MPC</a>)</h3>
 <p>MPC has proven to be a better algorithm for keeping the nozzle temperature stable, and is also very useful for high power heaters. It does take some getting used to how it works if you are unfamiliar with it. It is enabled in firmware files containing "<i>-MPC</i>". It's recommended for advanced users, so stick to the default PID versions if your machine is relatively stock</p>
+<br>
 <h1>Firmware features</h1>
 <ul>
-<li>Universal RCT6/RET6 Ender 3 V2/S1 Support</li>
+<li>Universal Marlin Support</li>
+<dt>- Support for Model predictive temperature control "MPC"</dt>
+<dt>- Support for Linear Advance and Input Shaping</dt>
 <li>DWIN / DACAI / TJC / SYNWIT display support</li>
-<li>Improved support for Manual Mesh and CR/3D/BLTouch</li>
-<li>User configurable power lost recovery enabler</li>
-<li>Manual and assisted bed tramming</li>
-<li>Tramming Wizard for BL/3D/CRTouch versions</li>
+<li>Improved support for <span style="font-variant:small-caps">Manual Mesh</span> and <span style="font-variant:small-caps">CR/3D/BL-Touch</span></li>
+<li><b>Manual</b> and <b>Probe Assisted</b> bed tramming</li>
+<li>Tramming Wizard for <span style="font-variant:small-caps">Auto Bed Leveling</span> versions</li>
+<li>Calculate corner values of the bed, for easier bed tramming</li>
+<li>Set Bed Screw Inset to easily find each corner</li>
+<li>Editable physical dimensions (X/Y bed size and Z height)</li>
+<li>Selectable mesh point grid from 3x3 to 9x9</li>
+<li>Mesh editor for fine tuning Mesh Points</li>
+<li>Improved Mesh viewer (two types of viewers)</li>
 <li>Long filename support with scroll</li>
-<li>Axis value in dash board shows actual position of the axes, including Z leveling</li>
 <li>Baby Z-Stepping</li>
-<li>Firmware Retract</li>
-<li>Advanced pause feature</li>
-<li>Configurable park-head position (default x=240 y=220)</li>
-<li>Filament change support</li>
-<li>Filament management (load/unload/park head) in prepare menu</li>
-<li>Print Flow on Motion and Tune menu</li>
-<li>Home axis after motor disabling</li>
-<li>Fastest Z feed rate</li>
-<li>Live move for all motors but extruder</li>
+<li>Firmware Retract: adjust retraction settings while printing</li>
+<li>Filament management - Advanced pause features
+<dt>- change filament mid-print (park head/unload/load)</dt></li>
+<li>Configurable park-head position (default x=0 y=220 z=40)</li>
+<li>Home axes after disabling motors</li>
+<li>Configurable Z feed rate</li>
+<li>Live move for all motors</li>
 <li>Support for S-curve Acceleration</li>
-<li>Reboot printer item on control menu</li>
-<li>Increase extruder feed rate limit to 150 for BMG users</li>
-<li>Allows to invert direction of the extruder on Motion menu</li>
-<li>Support for BTT Smart filament sensor</li>
-<li>Selectable runout filament sensor active state (LOW/HIGH/MOTION)</li>
-<li>Editable runout distance</li>
-<li>Support for memory card extensions via Media Update (auto-mount) Enable/Disable menu item</li>
-<li>PID popup with temperature plot</li>
+<li>Restart printer menu item</li>
+<li>Allow invert direction of the extruder</li>
+<li>Support for filament runout sensor</li>
+<dt>- Selectable runout filament sensor active state (LOW/HIGH/MOTION)</dt>
+<dt>- Editable runout distance</dt>
+<li>Support for SD card extension (Auto-mount menu item)</li>
+<li>PID settings menus with viewable temperature plot graph</li>
+<dt>- Able to view <span style="font-variant:small-caps">Bed</span> or <span style="font-variant:small-caps">Nozzle</span> temp on a graph during printing
 <li>Lock screen</li>
-<li>Editable physical dimensions</li>
-<li>Mesh viewer, leveling progress and editor</li>
-<li>Custom pre-heat</li>
-<li>Enable/disable beeps sound</li>
-<li>View of g-code embedded thumbnail (use <a href="https://github.com/mriscoc/Ender3V2S1/wiki/How-to-generate-a-gcode-preview">this </a>guide)</li>
+<li>Customizable pre-heat functions</li>
+<li>Enable/disable encoder beep/tick sound</li>
+<li>Preview g-code thumbnail (use <a href="https://github.com/mriscoc/Ender3V2S1/wiki/How-to-generate-a-gcode-preview">this </a>guide)</li>
 <li>New print done screen</li>
 <li>Two decimal positions for axis coordinates value</li>
-<li>New Z-Offset wizard</li>
-<li>New PID settings menus</li>
-<li>PID moves the head to the center for more accuracy</li>
-<li>Leveling bed temperature linked to bed PID temperature</li>
-<li>Editable extrude minimum temperature</li>
-<li>Brightness settings on tune menu</li>
-<li>Turn off the backlight of the lcd in the tune menu</li>
-<li>New status line system, allows the scroll of large messages</li>
-<li>Home submenu with individual axis homing</li>
-<li>Enabled user setting for 115200 bauds (Creality Box compatibility)</li>
-<li>Head parking before recovery after power failure</li>
-<li>Offset icon changes to show leveling status</li>
-<li>Live end-stop diagnostic page</li>
-<li>Move bed to front after cancelling a print.</li>
-<li>Editable firmware retracts settings for Tune and filament settings menu</li>
-<li>Print Statistics page accessible from the Advanced Settings menu</li>
-<li>Toolbar with 11 configurable shortcuts actions.</li>
+<li>Z-Offset wizard</li>
+<li>Editable minimum extrude temperature</li>
+<li>Turn off the LCD and Adjustable Brightness</li>
+<dt>- LCD Timeout - Automatic turn off (Screen Saver)</dt>
+<li>Individual axis homing</li>
+<li>Enable 250000 or 115200 bauds</li>
+<li>Power failure / power-loss recovery</li>
+<li>Enable/Disable Adaptive Step Smoothing</li>
+<li>Z-Offset icon blinks to indicate active mesh leveling</li>
+<li>Live End-stop diagnostics</li>
+<li>Printcounter and Statistics</li>
+<li>Toolbar with 11 configurable shortcut actions.</li>
+<li>Adjust Encoder Knob speed rates</li>
+<br>
+<dd>The following requires a special compilation of firmware:</dd>
 <li>Support in source code of control menus for LED lights as the Neopixel</li>
-<li>Support up to 10 Preheat settings (needs own compile)</li>
-<li>Support for Model predictive temperature control "MPC" (needs own compile)</li>
-<li>Support for Linear Advance and Input Shaping in the <a href="https://github.com/mriscoc/Special_Configurations">Special Configuration repository</a></li>
-<li>TMC Trinamic driver current editor menu when it is supported (not for standalone)</li>
-<li>Menu item for enable/disable Adaptive Step Smoothing when it is supported</li>
+<li>Support up to 10 Preheat settings</li>
+<br>
+
 </ul>
 <p><a target="_blank" rel="noopener noreferrer nofollow" href="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/New-beta.gif"><img src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/New-beta.gif" alt="latest release" style="max-width: 100%;"></a></p>
+<br>
 <h3>Manual mesh</h3>
 <ul>
 <li>Assisted manual bed tramming</li>
 <li>Assisted manual mesh leveling menu</li>
-<li>Selectable mesh points from 2x2 to 9x9</li>
+
 <li>Mesh viewer</li>
 <li>Persistent Z-offset</li>
 <li>Move Z to 0 and disable motors option</li>
@@ -178,7 +177,6 @@ the <strong><a href="https://github.com/mriscoc/Ender3v2/releases/latest">releas
 <li>Bed auto level</li>
 <li>High speed probe</li>
 <li>Retry bed level on error</li>
-<li>Mesh viewer</li>
 <li>Assisted tramming</li>
 <li>Selectable mesh points from 2x2 to 9x9</li>
 <li>Allows the user to cancel an auto leveling process</li>
@@ -188,7 +186,7 @@ the <strong><a href="https://github.com/mriscoc/Ender3v2/releases/latest">releas
 <li>Option to disable HS mode for better compatibility with CRTouch</li>
 <li>Option to change the Z Probe feed rate</li>
 <li>Configurable Bed auto leveling temperature</li>
-<li>Mesh editor for fine tuning</li>
+
 <li>Automatic maximize leveling area</li>
 <li>Automatic center leveling area</li>
 <li>Editable multiple probing</li>
