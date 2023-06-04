@@ -20,7 +20,7 @@
 <li>Fix a possible bug with filename drawing in printing page</li>
 <li>Fix Crash after removing SD card</li>
 <li>Added <span style="font-weight:bolder">Creality Cloud Support</span></li>
-<li>Edit encoder knob rate</li>
+<li>Adjust encoder knob speed rates</li>
 <li>Fix stepper motor noise</li>
 <li>Several minor bug fixes and Misc. optimizations</li>
 <li>and many more fixes from latest <a href="https://github.com/MarlinFirmware/Marlin">Marlin's <i>bugfix 2.1.x</i></a></li>
@@ -93,11 +93,11 @@ the <strong><a href="https://github.com/mriscoc/Ender3v2/releases/latest">releas
 <h2>Special versions</h2>
 <p>These are the several special configurations:</p>
 <ul>
-<li>All firmware version types have Linear Advance enabled <dt><a href="https://github.com/mriscoc/Special_Configurations/releases/tag/LinearAdvance">Linear Advance</a></dt></li>
-<li><a href="https://github.com/mriscoc/Special_Configurations/releases/tag/InputShaping">Input Shaping (-IS) versions</a></li>
+<li>All firmware version types have Linear Advance enabled <dd><a href="https://github.com/mriscoc/Special_Configurations/releases/tag/LinearAdvance">Linear Advance</a> - M900</dd></li>
+<li>Input Shaping is enabled with files ending with "<i>-IS</i>"<dd><a href="https://github.com/mriscoc/Special_Configurations/releases/tag/InputShaping">Input Shaping</a> - M593</dd></li>
+<li>MPC is enabled in firmware files containing "<i>-MPC</i>"<dd><a href="https://marlinfw.org/docs/features/model_predictive_control.html">Model Predictive Temperature Control</a></dd></li>
+<dt>MPC has proven to be a better algorithm for keeping the nozzle temperature stable, and is also very useful for high power heaters. It does take some getting used to how it works if you are unfamiliar with it. . It's recommended for advanced users, so stick to the default PID versions if your machine is relatively stock</dt>
 </ul>
-<h3>Model Predictive Temperature Control (<a href="https://marlinfw.org/docs/features/model_predictive_control.html" rel="nofollow">MPC</a>)</h3>
-<p>MPC has proven to be a better algorithm for keeping the nozzle temperature stable, and is also very useful for high power heaters. It does take some getting used to how it works if you are unfamiliar with it. It is enabled in firmware files containing "<i>-MPC</i>". It's recommended for advanced users, so stick to the default PID versions if your machine is relatively stock</p>
 <br>
 <h1>Firmware features</h1>
 <ul>
@@ -105,6 +105,7 @@ the <strong><a href="https://github.com/mriscoc/Ender3v2/releases/latest">releas
 <dt>- Support for Model predictive temperature control "MPC"</dt>
 <dt>- Support for Linear Advance and Input Shaping</dt>
 <li>DWIN / DACAI / TJC / SYNWIT display support</li>
+<li>Up to <b><span style="font-size:110%">300°c</span></b> Hotend</li>
 <li>Improved support for <span style="font-variant:small-caps">Manual Mesh</span> and <span style="font-variant:small-caps">CR/3D/BL-Touch</span></li>
 <li><b>Manual</b> and <b>Probe Assisted</b> bed tramming</li>
 <li>Tramming Wizard for <span style="font-variant:small-caps">Auto Bed Leveling</span> versions</li>
@@ -114,8 +115,11 @@ the <strong><a href="https://github.com/mriscoc/Ender3v2/releases/latest">releas
 <li>Selectable mesh point grid from 3x3 to 9x9</li>
 <li>Mesh editor for fine tuning Mesh Points</li>
 <li>Improved Mesh viewer (two types of viewers)</li>
+<li>Customizable Color theme</li>
 <li>Long filename support with scroll</li>
 <li>Baby Z-Stepping</li>
+<li>Probe Stow/Deploy/Reset menu items</li>
+<li>M48 Probe Test to Probe Settings menu</li>
 <li>Firmware Retract: adjust retraction settings while printing</li>
 <li>Filament management - Advanced pause features
 <dt>- change filament mid-print (park head/unload/load)</dt></li>
@@ -150,134 +154,22 @@ the <strong><a href="https://github.com/mriscoc/Ender3v2/releases/latest">releas
 <li>Live End-stop diagnostics</li>
 <li>Printcounter and Statistics</li>
 <li>Toolbar with 11 configurable shortcut actions.</li>
-<li>Adjust Encoder Knob speed rates</li>
-<br>
-<dd>The following requires a special compilation of firmware:</dd>
-<li>Support in source code of control menus for LED lights as the Neopixel</li>
-<li>Support up to 10 Preheat settings</li>
 <br>
 
 </ul>
 <p><a target="_blank" rel="noopener noreferrer nofollow" href="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/New-beta.gif"><img src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/New-beta.gif" alt="latest release" style="max-width: 100%;"></a></p>
 <br>
-<h3>Manual mesh</h3>
-<ul>
-<li>Assisted manual bed tramming</li>
-<li>Assisted manual mesh leveling menu</li>
-
-<li>Mesh viewer</li>
-<li>Persistent Z-offset</li>
-<li>Move Z to 0 and disable motors option</li>
-<li>Mesh editor for fine tuning</li>
-<li>Allows to set the Z height after Z home</li>
-</ul>
-<h3>CR/3D/BLTouch</h3>
-<ul>
-<li>Safe Probe Z-Homing</li>
-<li>Bed auto level</li>
-<li>High speed probe</li>
-<li>Retry bed level on error</li>
-<li>Assisted tramming</li>
-<li>Selectable mesh points from 2x2 to 9x9</li>
-<li>Allows the user to cancel an auto leveling process</li>
-<li>Increase Max Probe Offset and Probing Margin to 60 mm</li>
-<li>M48 Probe Test to Probe Settings menu</li>
-<li>Probe Stow/Deploy in Probe Settings menu</li>
-<li>Option to disable HS mode for better compatibility with CRTouch</li>
-<li>Option to change the Z Probe feed rate</li>
-<li>Configurable Bed auto leveling temperature</li>
-
-<li>Automatic maximize leveling area</li>
-<li>Automatic center leveling area</li>
-<li>Editable multiple probing</li>
-<li>Leveling mesh creation progress view</li>
-</ul>
-<h3>G-Codes enhanced support</h3>
-<ul>
-<li>Filament Load Unload G-codes (M701/M702)</li>
-<li>Support for M600 filament change</li>
-<li>Support for G-code M117 messages</li>
-<li>Enable M575 change baud rate by G-code</li>
-<li>Extended M75 with filename support, use M75 {{ event.name }} in g-code script</li>
-<li>Enable ARC and 'P' parameter to specify complete circles (G2/G3)</li>
-<li>G35 support</li>
-<li>M155 Geometry report</li>
-<li>Native support of marlin brightness and M256 g-code</li>
-</ul>
-<h3>Support for special nonstandard custom C G-Codes</h3>
-<ul>
-<li>C10 marks a G-code file as a <a href="https://github.com/mriscoc/Ender3V2S1/wiki/Configuration-files">configuration file</a> to avoid confirm to print and print done dialogs.</li>
-<li>Implemented C11 En Rn Gn Bn gcode for colorize UI elements</li>
-<li>C108: Cancels screens waiting for user simple confirmation</li>
-<li>C29 F### B### L### R### N# T#:  Mesh insets, amount of grid points and bed temperature of the mesh leveling</li>
-<li>C100 X### Y###: to sets minimum limits</li>
-<li>C101 X### Y### z###: sets maximum limits</li>
-<li>C102 X### Y###: sets bed size</li>
-<li>C104 U1 T###: unlocks the hotend maximum temperature to ###°C (CAUTION)</li>
-<li>C115: Shows ProUI details</li>
-<li>C125 X### Y### z###: sets the park position</li>
-<li>C412 M#: sets run-out sensor active state (M0:LOW, M1:HIGH, M2:MOTION)</li>
-<li>C510: locks/unlocks the screen (C510 U1 to unlock)</li>
-<li>C562 E#: inverts the Extruder (E1 to invert)</li>
-<li>C810: sets up the toolbar shortcuts</li>
-<li>C851 S#### [Z###] Mn: sets probe Z feed rate (S) and set Multiple probing (Mn&gt;1) or disables it (M0), in manual mesh<br>
-version, Z parameter can be used to set a manual Z-offset.</li>
-</ul>
-<p><a target="_blank" rel="noopener noreferrer nofollow" href="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/themes/Select_Colors.jpg"><img src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/themes/Select_Colors.jpg" width="270" height="480" style="max-width: 100%;"></a></p> 
-<h3>Advanced settings menu</h3>
-<ul>
-<li>Advanced mesh leveling editing features</li>
-<li>Probe offsets menu (BLTouch version)</li>
-<li>Customizable park-head position</li>
-<li>Customizable bed size and z heigh up to 999 x 999 x 999</li>
-<li>Launch PID for nozzle and bed with graphical feedback</li>
-<li>Filament run-out sensor with active state setup (LOW/HIGH)</li>
-<li>Filament load and unload lengths menu items in run-out menu</li>
-<li>Power-loss recovery enable/disable option</li>
-<li>LCD Brightness control</li>
-<li>Select Color Sub Menu</li>
-<li>Beep/Sound enable/disable option</li>
-<li>Selectable mesh point (BLTouch version)</li>
-<li>Media Update (auto-mount) for memory card extensions support</li>
-<li>Lock screen</li>
-<li>End-stop diagnostics</li>
-</ul>
-<h3>Special Octoprint / Host print support</h3>
-<ul>
-<li>High speed (250000 baud) serial communication</li>
-<li>In screen control of host printing (M73, M75-M77)</li>
-<li>Display messages on status line (M117)</li>
-<li>Color change of UI elements for visual status report (C11)</li>
-<li>Binary file transfer for remote firmware upgrade</li>
-<li>List binary (.bin) files (M20) for flash firmware support with BFT</li>
-<li>Arc Welder Octoprint plugin support</li>
-<li>EEPROM Editor Octoprint plugin support</li>
-<li>Host action commands for filament runout</li>
-<li>Emergency Parser active</li>
-<li>Advanced OK</li>
-</ul>
+<p><strong>Select Color Menu</strong><br><a target="_blank" rel="noopener noreferrer nofollow" href="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/themes/Select_Colors.jpg"><img src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/themes/Select_Colors.jpg" width="270" height="480" style="max-width: 100%;"></a></p>
+<br>
 <p><strong>Octoprint bed visualizer support</strong><br>
 <a target="_blank" rel="noopener noreferrer nofollow" href="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/Bed-visualizer.png"><img src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/Bed-visualizer.png" width="350" height="225" style="max-width: 100%;"></a></p>
-<h3>Display enhancements</h3>
-<ul>
-<li>Extended DWIN library</li>
-<li>Enhanced status messages</li>
-<li>Improved status bar with temperature, flow, fan, z-offset and xyz positions</li>
-<li>MPC/PID auto tune progress on display with plot</li>
-<li>Leveling progress on display</li>
-<li>Boot screen for M997</li>
-<li>Transparent icons for better color theme adaptability</li>
-<li>New print g-code preview</li>
-<li>New print done screen</li>
+<br>
+<br>
 </ul>
-<p><strong>A lot of additions and fixes from Bugfix development branch</strong></p>
 <h2>More info on the wiki pages</h2>
 <ul>
 <li>
 <p><a href="https://github.com/mriscoc/Ender3V2S1/wiki/How-to-install-the-firmware"><strong>How to install the firmware</strong></a></p>
-</li>
-<li>
-<p><a href="https://github.com/mriscoc/Ender3V2S1/wiki/Octoprint"><strong>Octoprint settings</strong></a></p>
 </li>
 <li>
 <p><a href="https://github.com/mriscoc/Ender3V2S1/wiki/Manual-Mesh"><strong>How to make the Manual Mesh</strong></a></p>
@@ -288,7 +180,11 @@ version, Z parameter can be used to set a manual Z-offset.</li>
 <li>
 <p><a href="https://github.com/mriscoc/Ender3V2S1/wiki/Color-Themes"><strong>How to apply a color theme</strong></a></p>
 </li>
+<li>
+<p><a href="https://github.com/mriscoc/Ender3V2S1/wiki/Octoprint"><strong>Octoprint settings</strong></a></p>
+</li>
 </ul>
+<br>
 <h2>Precompiled firmware</h2>
 </body>
 </html>
