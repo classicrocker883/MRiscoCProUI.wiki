@@ -91,12 +91,24 @@ the <strong><a href="https://github.com/mriscoc/Ender3v2/releases/latest">releas
 </ul>
 <br>
 <h2>Special versions</h2>
-<p>These are the several special configurations:</p>
+<dt>These are the special configurations offered:</dt>
+<dd>(List of file prefixes and suffixes)</dd>
+<ul>
+- [ *-IS* ]<br> | Input Shaping *| _Only_ if you have means to do the initial calibration - Requires special breakout boards.
+- [ *-MPC* ]<br> | MPC Autotune **| (replaces **PID** for hotend)
+- [ *-Default-NP* ]<br> | Default-No Probe |
+- [ *-BLT* ]<br> | BL-Touch | (Auto Bed Leveling - Bilinear)
+- [ *-MM* ]<br> | Manual Mesh | (Mesh Bed Leveling)
+- [ *-UBL* ]<br> | UBL | (Unified Bed Leveling)
+- [ *-ProUI* ]<br> | ProUI | (ProUI **ENABLED**) - Toolbar, Gcode model preview, and other special features and options.
+- [ *-NoPro* ]<br> | No ProUI | (ProUI **DISABLED**) - Does not have features listed.
+</ul>
+*Do not use `Input Shaping` (file ending with _-IS_) if you **do not** have the necessary devices for calibration.
 <ul>
 <li>All firmware version types have Linear Advance enabled <dd><a href="https://github.com/mriscoc/Special_Configurations/releases/tag/LinearAdvance">Linear Advance</a> - M900</dd></li>
 <li>Input Shaping is enabled with files ending with "<i>-IS</i>"<dd><a href="https://github.com/mriscoc/Special_Configurations/releases/tag/InputShaping">Input Shaping</a> - M593</dd></li>
 <li>MPC is enabled in firmware files containing "<i>-MPC</i>"<dd><a href="https://marlinfw.org/docs/features/model_predictive_control.html">Model Predictive Temperature Control</a></dd></li>
-<dt>MPC has proven to be a better algorithm for keeping the nozzle temperature stable, and is also very useful for high power heaters. It does take some getting used to how it works if you are unfamiliar with it. . It's recommended for advanced users, so stick to the default PID versions if your machine is relatively stock</dt>
+<dt>MPC has proven to be a better algorithm for keeping the nozzle temperature stable, and is also very useful for high power heaters. It does take some getting used to how it works if you are unfamiliar with it. It's recommended for advanced users, so stick to the default PID versions, especially if your printer is relatively stock</dt>
 </ul>
 <br>
 <h1>Firmware features</h1>
@@ -166,7 +178,7 @@ the <strong><a href="https://github.com/mriscoc/Ender3v2/releases/latest">releas
 <br>
 <br>
 </ul>
-<h2>More info on the wiki pages</h2>
+<h2>More info on the Wiki pages</h2>
 <ul>
 <li>
 <p><a href="https://github.com/mriscoc/Ender3V2S1/wiki/How-to-install-the-firmware"><strong>How to install the firmware</strong></a></p>
