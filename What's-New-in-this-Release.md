@@ -94,14 +94,14 @@ the <strong><a href="https://github.com/mriscoc/Ender3v2/releases/latest">releas
 <dt>These are the special configurations offered:</dt>
 <dd>(List of file prefixes and suffixes)</dd>
 <ul>
-- [ *-IS* ]<br> | Input Shaping *| _Only_ if you have means to do the initial calibration - Requires special breakout boards.
-- [ *-MPC* ]<br> | MPC Autotune **| (replaces **PID** for hotend)
-- [ *-Default-NP* ]<br> | Default-No Probe |
-- [ *-BLT* ]<br> | BL-Touch | (Auto Bed Leveling - Bilinear)
-- [ *-MM* ]<br> | Manual Mesh | (Mesh Bed Leveling)
-- [ *-UBL* ]<br> | UBL | (Unified Bed Leveling)
-- [ *-ProUI* ]<br> | ProUI | (ProUI **ENABLED**) - Toolbar, Gcode model preview, and other special features and options.
-- [ *-NoPro* ]<br> | No ProUI | (ProUI **DISABLED**) - Does not have features listed.
+<li>- [ *-IS* ]<br> | Input Shaping *| _Only_ if you have means to do the initial calibration - Requires special breakout boards.</li>
+<li>- [ *-MPC* ]<br> | MPC Autotune **| (replaces **PID** for hotend)</li>
+<li>- [ *-Default-NP* ]<br> | Default-No Probe |</li>
+<li>- [ *-BLT* ]<br> | BL-Touch | (Auto Bed Leveling - Bilinear)</li>
+<li>- [ *-MM* ]<br> | Manual Mesh | (Mesh Bed Leveling)</li>
+<li>- [ *-UBL* ]<br> | UBL | (Unified Bed Leveling)</li>
+<li>- [ *-ProUI* ]<br> | ProUI | (ProUI **ENABLED**) - Toolbar, Gcode model preview, and other special features and options.</li>
+<li>- [ *-NoPro* ]<br> | No ProUI | (ProUI **DISABLED**) - Does not have features listed.</li>
 </ul>
 *Do not use `Input Shaping` (file ending with _-IS_) if you **do not** have the necessary devices for calibration.
 <ul>
