@@ -10,7 +10,7 @@ For Ender-3 V2/S1 - if you have the stock icons and display assets, you **may NO
 1. Get an µSD card of 8GB or less.
 1. Format the µSD card MBR, FAT32 and with a 4 KB sector size
 1. Copy the `DWIN_SET`(DWIN), `private`(DACAI) or `TJC_SET` (TJC) folder in the Root of SD
-(For Voxelab Aquila, you may choose one of several sets, just rename it to `DWIN_SET`)
+<br>(For Voxelab Aquila, you may choose one of several sets, just rename it to `DWIN_SET`)
 1. Turn off your printer
 1. Disconnect and disassembly the screen unit
 1. Install the µSD card into the slot of the screen unit
