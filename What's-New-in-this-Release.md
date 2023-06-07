@@ -3,8 +3,8 @@
 <h1 align="center">JUNE 2023</h1>
 <p><a style="float:right" target="_blank"rel="noopener noreferrer nofollow"><img src="https://user-images.githubusercontent.com/18502096/197379769-0ee09e3b-e637-4353-ac5a-e0090256df47.jpg" width="270" height="480" align="right" style="max-width: 100%;"></a></p>
 <h4 align="center">Continually updating with Marlin <b>bugfix-2.1.x</b></h4>
-<h3 align="center">Version: <b>2.1.3d</b></h3>
 <h2 align="center">What's new in this release</h2>
+<h3 align="center">Version: <b>2.1.3d</b></h3>
 <ul>
 <li>Mesh insets now save after restarting</li>
 <li>Runout icon indicator over the Extruder flow dashboard icon</li>
@@ -46,11 +46,11 @@ This is a <b>universal firmware</b> that has been optimized and enhanced for bot
 12864</big> LCD screens).
 <br>
 <dt style="float:left">***</dt><dt style="float:right">***</dt>
-<dd><i>BL/3D/CR-touch may not be working for HC32 - such as in the <big>UBL</big>  and <big>BLT</big> versions.</i></dd><dd style="float:right">***</dd>
+<dd><i>BL/3D/CR-touch may not be working for HC32 - such as in the <b>UBL</b>  and <b>BLT</b> versions.</i></dd><dd style="float:right">***</dd>
 <dt>***</dt>
 <p><a target="_blank" rel="noopener noreferrer nofollow"><img align="left" src="https://firebasestorage.googleapis.com/v0/b/vsix-e2247.appspot.com/o/20230601_024101.jpg?alt=media&token=e3e4d698-c94e-45e7-a737-40cc7cee8a9c&_gl=1*avq7fv*_ga*MTE1MDg0NDQ3My4xNjg1ODIwMDE3*_ga_CW55HF8NVT*MTY4NTgyMDAxNi4xLjEuMTY4NTgyMTQyMC4wLjAuMA.." width="270" height="480" style="max-width: 100%;"></a></p>
 <p><a target="_blank" rel="noopener noreferrer nofollow"><img src="https://firebasestorage.googleapis.com/v0/b/vsix-e2247.appspot.com/o/20230601_024312.jpg?alt=media&token=cbf0e249-625c-4b53-ba59-3c3d9baae963&_gl=1*1u5bnq0*_ga*MTE1MDg0NDQ3My4xNjg1ODIwMDE3*_ga_CW55HF8NVT*MTY4NTgyMDAxNi4xLjEuMTY4NTgyMTU2OS4wLjAuMA.." width="270" height="480" style="max-width: 100%;"></a><p>
-This shows the two types of meshviewer as an example.<br>
+This shows the two types of meshviewer as an example<br>
 The newer colorful one has a more rainbow like characteristic</p></p>
 <br>
 <h2>Versions</h2>
@@ -93,12 +93,13 @@ the <b><a href="https://github.com/mriscoc/Ender3v2/releases/latest">release pag
 <ul>
 <li>Universal Marlin Support</li>
 <dt>- Support for Model predictive temperature control "MPC"</dt>
-<dt>- Support for Linear Advance and Input Shaping</dt>
+<dt>- Support for Linear Advance</dt>
+<dt>- Support for Input Shaping</dt>
 <li>DWIN / DACAI / TJC / SYNWIT display support</li>
-<li>Up to <b><span style="font-size:110%">300°c</span></b> Hotend</li>
-<li>Improved support for <span style="font-variant:small-caps">Manual Mesh</span> and <span style="font-variant:small-caps">CR/3D/BL-Touch</span></li>
+<li>Up to <b>300°c</b> Hotend</li>
+<li>Improved support for Manual Mesh and CR/3D/BL-Touch</li>
 <li><b>Manual</b> and <b>Probe Assisted</b> bed tramming</li>
-<li>Tramming Wizard for <span style="font-variant:small-caps">Auto Bed Leveling</span> versions</li>
+<li>Tramming Wizard for Auto Bed Leveling versions</li>
 <li>Calculate corner values of the bed, for easier bed tramming</li>
 <li>Set Bed Screw Inset to easily find each corner</li>
 <li>Editable physical dimensions (X/Y bed size and Z height)</li>
@@ -125,7 +126,7 @@ the <b><a href="https://github.com/mriscoc/Ender3v2/releases/latest">release pag
 <dt>- Editable runout distance</dt>
 <li>Support for SD card extension (Auto-mount menu item)</li>
 <li>PID settings menus with viewable temperature plot graph</li>
-<dt>- Able to view <span style="font-variant:small-caps">Bed</span> or <span style="font-variant:small-caps">Nozzle</span> temp on a graph during printing
+<dt>- Able to view Bed or Nozzle temp on a graph during printing
 <li>Lock screen</li>
 <li>Customizable pre-heat functions</li>
 <li>Enable/disable encoder beep/tick sound</li>
@@ -177,26 +178,27 @@ the <b><a href="https://github.com/mriscoc/Ender3v2/releases/latest">release pag
 <h2>Requirements</h2>
 <p>Compatible main boards with the following chips may use this firmware:</p>
 <ul>
-<li>GD32F103RCT6</li>
-<li>N32F103RCT6</li> 
-<li>Creality V<big>4.2.2</big></li>
-<li>Creality V<big>4.2.7</big></li>
+<li>GD32F103R<b>C</b>T6</li>
+<li>N32F103R<b>C</b>T6</li> 
+<li>Creality V<b>4.2.2</b></li>
+<li>Creality V<b>4.2.7</b></li>
 <dd><sup>STM32F103RET6 / RCT6</sup></dd>
-<li>BTT SKR Mini E3 <sub><big>V3</big></sub> / <sub><big>V2</big></sub></li>
+<li>BTT SKR Mini E3 <sub><b>V3</b></sub> / <sub><b>V2</b></sub></li>
 <dd><sup>STM32F401RC / STM32G0B1RE / STM32F103RE</sup></dd>
 <br>
 <li>A DWIN color display with encoder knob</li>
 <dt style="float:right"><sub>DACAI, TJC, or SYNWIT displays may be used if enabled</sub></dt>
-<dd>For using <b>ProUI</b><big><sub><u>ONLY</u></sub></big></dd>
+<dd>For using <b>ProUI</b><sub><i><u>ONLY</u></i></sub></dd>
 <br>
 <li>The following Touch or legacy monochrome screens are not supported by <span style="font-weight:bold">ProUI:</span></li>
-<dd><sup><big>Aquila Pro / D1 / C2</big></sup></dd>
-<dd><sup><big>Ender-3 / Pro</big></sup></dd>
+<dd><sup><u>Aquila Pro / D1 / C2</u></sup></dd>
+<dd><sup><u>Ender-3 / Pro</u></sup></dd>
 </ul>
-****Firmware files not yet posted under <b>Assets</b> may be available at a later time. <br>Feel free to make a request for anything specific.****
-<em> You can still use this source code to compile firmware for other printers, but they will not be able to use the Professional User Interface.
-You may also modify your printer to meet these requirements</em>.</p>
-<br>
-<h2>Precompiled firmware</h2>
 </body>
 </html>
+
+`<p><span style="font-variant:small-caps;font-size:110%">Firmware files not yet posted under <b>Assets</b> may be available at a later time. <br>Feel free to make a request for anything specific.</span></p><p><em> You can still use this source code to compile firmware for other printers, but they will not be able to use the Professional User Interface.
+You may also modify your printer to meet these requirements</em>.</p>`
+<br>
+<h2>Precompiled firmware</h2>
+
