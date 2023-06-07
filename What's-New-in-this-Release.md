@@ -187,18 +187,18 @@ the <b><a href="https://github.com/mriscoc/Ender3v2/releases/latest">release pag
 <dd><sup>STM32F401RC / STM32G0B1RE / STM32F103RE</sup></dd>
 <br>
 <li>A DWIN color display with encoder knob</li>
-<dt style="float:right"><sub>DACAI, TJC, or SYNWIT displays may be used if enabled</sub></dt>
 <dd>For using <b>ProUI</b><sub><i><u>ONLY</u></i></sub></dd>
+<sup>DACAI, TJC, or SYNWIT displays may be used if enabled</sup>
 <br>
 <li>The following Touch or legacy monochrome screens are not supported by <span style="font-weight:bold">ProUI:</span></li>
 <dd><sup><u>Aquila Pro / D1 / C2</u></sup></dd>
 <dd><sup><u>Ender-3 / Pro</u></sup></dd>
 </ul>
-</body>
-</html>
-
-`<p><span style="font-variant:small-caps;font-size:110%">Firmware files not yet posted under <b>Assets</b> may be available at a later time. <br>Feel free to make a request for anything specific.</span></p><p><em> You can still use this source code to compile firmware for other printers, but they will not be able to use the Professional User Interface.
-You may also modify your printer to meet these requirements</em>.</p>`
+<br>
+<p>Firmware files not yet posted under <b>Assets</b> may be available at a later time. <br>Feel free to make a request for anything specific.</p><p><em> You can still use this source code to compile firmware for other printers, but they will not be able to use the Professional User Interface.
+You may also modify your printer to meet these requirements</em>.</p>
 <br>
 <h2>Precompiled firmware</h2>
+</body>
+</html>
 
