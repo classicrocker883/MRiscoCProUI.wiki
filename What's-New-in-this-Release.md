@@ -69,7 +69,7 @@ the <b><a href="https://github.com/mriscoc/Ender3v2/releases/latest">release pag
 <li><a href="https://hackaday.com/2022/01/14/3d-printering-getting-started-with-universal-bed-leveling/" rel="nofollow">https://hackaday.com/2022/01/14/3d-printering-getting-started-with-universal-bed-leveling/</a></li>
 </ul>
 <br>
-<h2>Special versions</h2>
+<h3>Special versions</h3>
 <dt>These are the special configurations offered:</dt>
 <dd>(List of file prefixes and suffixes)</dd>
 <ul>
