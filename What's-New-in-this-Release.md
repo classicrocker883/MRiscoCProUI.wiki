@@ -2,6 +2,7 @@
 <body style="background-color:#707070;">
 <h1 align="center">JUNE 2023</h1>
 <p><a style="float:right" target="_blank"rel="noopener noreferrer nofollow"><img src="https://user-images.githubusercontent.com/18502096/197379769-0ee09e3b-e637-4353-ac5a-e0090256df47.jpg" width="270" height="480" align="right" style="max-width: 100%;"></a></p>
+<h4 align="center">Continually updating with Marlin <b>bugfix-2.1.x</b></h4>
 <h3 align="center">Version: <b>2.1.3d</b></h3>
 <h2 align="center">What's new in this release</h2>
 <ul>
@@ -68,7 +69,6 @@ the <b><a href="https://github.com/mriscoc/Ender3v2/releases/latest">release pag
 <li><a href="https://www.3dmakerengineering.com/blogs/3d-printing/unified-bed-leveling-marlin" rel="nofollow">https://www.3dmakerengineering.com/blogs/3d-printing/unified-bed-leveling-marlin</a></li>
 <li><a href="https://hackaday.com/2022/01/14/3d-printering-getting-started-with-universal-bed-leveling/" rel="nofollow">https://hackaday.com/2022/01/14/3d-printering-getting-started-with-universal-bed-leveling/</a></li>
 </ul>
-<br>
 <h3>Special versions</h3>
 <dt>These are the special configurations offered:</dt>
 <dd>(List of file prefixes and suffixes)</dd>
