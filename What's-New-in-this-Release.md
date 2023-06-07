@@ -186,13 +186,20 @@ the <b><a href="https://github.com/mriscoc/Ender3v2/releases/latest">release pag
 <li>BTT SKR Mini E3 <sub><b>V3</b></sub> / <sub><b>V2</b></sub></li>
 <dd><sup>STM32F401RC / STM32G0B1RE / STM32F103RE</sup></dd>
 </ul>
+</body>
+</html>
+
+---
+
+<html>
+<body>
 <p>Compatible LCD screens:</p>
 <ul>
 <li>A DWIN color display with encoder knob</li>
 <dd>For using <b>ProUI</b><sup><i><u>ONLY</u></i></sup></dd>
 <sup>DACAI, TJC, or SYNWIT displays may be used if enabled</sup>
 <br>
-<li>The following Touch or legacy monochrome screens are not supported by <span style="font-weight:bold">ProUI:</span></li>
+<li>The following Touch or legacy monochrome screens are not supported by <b>ProUI:</b></li>
 <dd><sup><u>Aquila Pro / D1 / C2</u></sup></dd>
 <dd><sup><u>Ender-3 / Pro</u></sup></dd>
 </ul>
