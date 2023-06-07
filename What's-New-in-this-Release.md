@@ -193,7 +193,8 @@ the <b><a href="https://github.com/mriscoc/Ender3v2/releases/latest">release pag
 <dd><sup><big>Aquila Pro / D1 / C2</big></sup></dd>
 <dd><sup><big>Ender-3 / Pro</big></sup></dd>
 </ul>
-____Firmware files not yet posted under <b>Assets</b> may be available at a later time. <br>Feel free to make a request for anything specific.____<em> You can still use this source code to compile firmware for other printers, but they will not be able to use the Professional User Interface.
+__****Firmware files not yet posted under <b>Assets</b> may be available at a later time. <br>Feel free to make a request for anything specific.__****
+<em> You can still use this source code to compile firmware for other printers, but they will not be able to use the Professional User Interface.
 You may also modify your printer to meet these requirements</em>.</p>
 <br>
 <h2>Precompiled firmware</h2>
