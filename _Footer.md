@@ -1,4 +1,4 @@
-Get the latest **firmware** [![Build Configs](https://github.com/classicrocker883/MriscocProUI/actions/workflows/compile-configs.yml/badge.svg?event=release)](https://github.com/classicrocker883/MriscocProUI/releases)
+Get the latest **firmware** <sub>[![Build Configs](https://github.com/classicrocker883/MriscocProUI/actions/workflows/compile-configs.yml/badge.svg?event=release)](https://github.com/classicrocker883/MriscocProUI/releases)</sub>
 
 1. [Slicer post processing scripts.](https://github.com/classicrocker883/MriscocProUI/wiki/How-to-generate-a-gcode-preview)
 
