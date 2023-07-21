@@ -1,11 +1,32 @@
-<html>
+
+<!--
+-Hidden from view-
 <body style="background-color:#707070;">
-<h1 align="center">JUNE 2023</h1>
+Revised with newer Marlin
+Templates:
+<li><a href="https://github.com/MarlinFirmware/Marlin/pull/25996">Revert M206 Home Offset behavior</a></li>
+
+-->
+
+<html>
+<body>
+<h1 align="center">JULY 2023</h1>
 <p><a style="float:right" target="_blank"rel="noopener noreferrer nofollow"><img src="https://user-images.githubusercontent.com/18502096/197379769-0ee09e3b-e637-4353-ac5a-e0090256df47.jpg" width="270" height="480" align="right" style="max-width: 100%;"></a></p>
-<h4 align="center">Continually updating with Marlin <b>bugfix-2.1.x</b></h4>
+<h4 align="center">Continually updating with Marlin <b><a href="https://github.com/MarlinFirmware/Marlin">bugfix-2.1.x</a></b></h4>
 <h2 align="center">What's new in this release</h2>
-<h3 align="center">Version: <b>2.1.3d</b></h3>
+<h3 align="center">Version: <b>2.1.3d-2b</b></h3>
+<h4 align="center" >**Currently working fully, <a href="https://github.com/classicrocker883/MriscocProUI/releases/tag/2.1.3d-hc1">HC32 Build linked here</a>**</h4>
+<br>
+<p>This firmware is based on <a href="https://github.com/mriscoc/Ender3V2S1/">MriscoC's Professional Firmware for the Creality Ender 3 V2/S1</a>.</p>
+<h4>
+Not much has been changed since last release; Misc. fixes and formatting, just a couple merges with Marlin which - more or less - rearranged the code, and not necessarily optimizing the firmware to a noticeable extent.
+</h4>
 <ul>
+<li><a href="https://github.com/MarlinFirmware/Marlin/pull/25996">Revert M206 Home Offset behavior</a></li>
+<li><a href="https://github.com/MarlinFirmware/Marlin/pull/26035">Always use ISR for BABYSTEPPING</a></li>
+<li><a href="https://github.com/MarlinFirmware/Marlin/pull/26033">Ensure BLTouch deploy in HS Mode</a></li>
+<li><a href="https://github.com/MarlinFirmware/Marlin/pull/24390">MString helper class</a></li>
+<li>Tramming Wizard starts a bit better</li>
 <li>Mesh insets now save after restarting</li>
 <li>Runout icon indicator over the Extruder flow dashboard icon</li>
 <li>Dashboard Speed percentage also flashes speed in mm/s intermittently</li>
@@ -37,7 +58,6 @@
 <blockquote>
 <p><span class="color-fg-accent"><svg class="octicon octicon-info mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg><span style="font-size:115%">Note 2:</span></span> The latest releases are promoting UBL versions over ABL (BLT - BL Touch), but ABL/BLT versions will be available. MPC autotune is available for the hot-end as a replacement to PID autotune.</p>
 </blockquote>
-<p>This firmware is based on <a href="https://github.com/mriscoc/Ender3V2S1/">Mriscoc's Professional Firmware for the Creality Ender 3 V2/S1</a>.
 <br>
 <p><a href="https://github.com/mriscoc/Ender3V2S1/wiki/How-to-install-the-firmware">How to install the firmware</a></p>
 <br>
@@ -45,9 +65,10 @@ This is a <b>universal firmware</b> that has been optimized and enhanced for bot
 (However, it should be noted that it may not <i>yet</i> be fully available for "<b>H32</b>" labeled printers having the monochrome <big>
 12864</big> LCD screens).
 <br>
-<dt style="float:left">***</dt><dt style="float:right">***</dt>
-<dd><i>BL/3D/CR-touch may not be working for HC32 - such as in the <b>UBL</b>  and <b>BLT</b> versions.</i></dd><dd style="float:right">***</dd>
 <dt>***</dt>
+
+---
+
 <p><a target="_blank" rel="noopener noreferrer nofollow"><img align="left" src="https://firebasestorage.googleapis.com/v0/b/vsix-e2247.appspot.com/o/20230601_024101.jpg?alt=media&token=e3e4d698-c94e-45e7-a737-40cc7cee8a9c&_gl=1*avq7fv*_ga*MTE1MDg0NDQ3My4xNjg1ODIwMDE3*_ga_CW55HF8NVT*MTY4NTgyMDAxNi4xLjEuMTY4NTgyMTQyMC4wLjAuMA.." width="270" height="480" style="max-width: 100%;"></a></p>
 <p><a target="_blank" rel="noopener noreferrer nofollow"><img src="https://firebasestorage.googleapis.com/v0/b/vsix-e2247.appspot.com/o/20230601_024312.jpg?alt=media&token=cbf0e249-625c-4b53-ba59-3c3d9baae963&_gl=1*1u5bnq0*_ga*MTE1MDg0NDQ3My4xNjg1ODIwMDE3*_ga_CW55HF8NVT*MTY4NTgyMDAxNi4xLjEuMTY4NTgyMTU2OS4wLjAuMA.." width="270" height="480" style="max-width: 100%;"></a><p>
 This shows the two types of meshviewer as an example<br>
@@ -56,12 +77,12 @@ The newer colorful one has a more rainbow like characteristic</p></p>
 <h2>Versions</h2>
 <ul>
 <li><b>[ _Default-NP ]</b>: Use if you have a near stock machine</li><sup>Default No Probe</sup>
-<li><b>[ _MM ]</b>: Create a bed mesh without an auto bed probe</li><sup>Manual Mesh Bed Leveling</sup>
-<li><b>[ _BLT ]</b>: Use if you have a CR/3D/BL-Touch level sensor installed.</li><sup>Bilinear Auto Bed Leveling</sup>
+<li><b>[ _MM ]</b>: Create a bed mesh without an auto bed probe</li><sup><a href="https://marlinfw.org/docs/gcode/G029-mbl.html" rel="nofollow">Manual Mesh Bed Leveling</a></sup>
+<li><b>[ _BLT ]</b>: Use if you have a CR/3D/BL-Touch level sensor installed.</li><sup><a href="https://marlinfw.org/docs/features/auto_bed_leveling.html" rel="nofollow">Bilinear Auto Bed Leveling</a></sup>
 <li><b>[ _UBL ]</b>: Similar to both MM and BLT - with more options and the ability to view the mesh</li><sup><a href="https://marlinfw.org/docs/features/unified_bed_leveling.html" rel="nofollow">Unified Bed Leveling</a></sup>
 </ul>
 <p>You can download the firmware's <b>latest files</b> from the <i>Assets</i> at the bottom of<br>
-the <b><a href="https://github.com/mriscoc/Ender3v2/releases/latest">release page</a></b>.<br>
+the <b><a href="https://github.com/classicrocker883/MriscocProUI/releases/latest">release page</a></b>.<br>
 <h3>UBL Information</h3>
 <p>Binaries with UBL in their filename are similar to the bilinear leveling of <i>BLT</i>, but with extra features to provide users with more control and information. There are multiple guides about UBL, it's recommend reading about it before using this type of leveling system.</p>
 <ul>
@@ -210,4 +231,3 @@ You may also modify your printer to meet these requirements</em>.</p>
 <h2>Precompiled firmware</h2>
 </body>
 </html>
-
