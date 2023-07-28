@@ -21,6 +21,7 @@ Templates:
 Not much has been changed since last release; Misc. fixes and formatting, just a couple merges with Marlin which - more or less - rearranged the code, and optimizing the firmware but not necessarily to a noticeable extent.
 </h4>
 <ul>
+<li>Fix hotend idle timeout checks</li>
 <li><a href="https://github.com/MarlinFirmware/Marlin/pull/26082">Fix runout extra length</a></li>
 <li><a href="https://github.com/MarlinFirmware/Marlin/pull/25996">Revert M206 Home Offset behavior</a></li>
 <li><a href="https://github.com/MarlinFirmware/Marlin/pull/26035">Always use ISR for BABYSTEPPING</a></li>
