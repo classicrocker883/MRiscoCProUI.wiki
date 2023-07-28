@@ -197,7 +197,7 @@ the <b><a href="https://github.com/classicrocker883/MriscocProUI/releases/latest
 <li>GD32F303R<b>E</b>T6</li>
 <li>Creality V<b>4.2.2</b></li>
 <li>Creality V<b>4.2.7</b></li>
-<dd><sup>STM32F103RET6 / RCT6</sup></dd>
+<dd><sup>STM32F103RET6</sup><sub> *some versions may not fit into RCT6</sub></dd>
 <li>BTT SKR Mini E3 <sub><b>V3</b></sub> / <sub><b>V2</b></sub></li>
 <dd><sup>STM32F401RC / STM32G0B1RE / STM32F103RE</sup></dd>
 </ul>
