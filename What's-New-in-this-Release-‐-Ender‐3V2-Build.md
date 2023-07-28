@@ -14,7 +14,7 @@ Templates:
 <p><a style="float:right" target="_blank"rel="noopener noreferrer nofollow"><img src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/main.jpg" width="270" height="480" align="right" style="max-width: 100%;"></a></p>
 <h4 align="center">Continually updating with Marlin <b><a href="https://github.com/MarlinFirmware/Marlin">bugfix-2.1.x</a></b></h4>
 <h2 align="center">What's new in this release</h2>
-<h3 align="center">Version: <b>2.1.3d-2c</b></h3>
+<h3 align="center">Version: <b>2.1.3d-2c-ender3</b></h3>
 <br>
 <p>This firmware is based on <a href="https://github.com/mriscoc/Ender3V2S1/">MriscoC's Professional Firmware for the Creality Ender 3 V2/S1</a>.</p>
 <h4>
