@@ -22,6 +22,8 @@ Templates:
 Not much has been changed since last release; Misc. fixes and formatting, just a couple merges with Marlin which - more or less - rearranged the code, and optimizing the firmware but not necessarily to a noticeable extent.
 </h4>
 <ul>
+<li>Fix hotend idle timeout checks</li>
+<li><a href="https://github.com/MarlinFirmware/Marlin/pull/26082">Fix runout extra length</a></li>
 <li><a href="https://github.com/MarlinFirmware/Marlin/pull/25996">Revert M206 Home Offset behavior</a></li>
 <li><a href="https://github.com/MarlinFirmware/Marlin/pull/26035">Always use ISR for BABYSTEPPING</a></li>
 <li><a href="https://github.com/MarlinFirmware/Marlin/pull/26033">Ensure BLTouch deploy in HS Mode</a></li>
@@ -200,7 +202,7 @@ the <b><a href="https://github.com/classicrocker883/MriscocProUI/releases/latest
 <p>Compatible main boards with the following chips:</p>
 <ul>
 <li>GD32F103R<b>C</b>T6</li>
-<li>N32F103R<b>C</b>T6</li> 
+<li>N32F103R<b>C</b>T6</li>
 <li>Creality V<b>4.2.2</b></li>
 <li>Creality V<b>4.2.7</b></li>
 <dd><sup>STM32F103RET6</sup><sub> *some versions may not fit into RCT6</sub></dd>
