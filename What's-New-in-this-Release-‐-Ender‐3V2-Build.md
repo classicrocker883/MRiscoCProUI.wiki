@@ -194,8 +194,7 @@ the <b><a href="https://github.com/classicrocker883/MriscocProUI/releases/latest
 <h2>Requirements</h2>
 <p>Compatible main boards with the following chips:</p>
 <ul>
-<li>GD32F103R<b>C</b>T6</li>
-<li>N32F103R<b>C</b>T6</li> 
+<li>GD32F303R<b>E</b>T6</li>
 <li>Creality V<b>4.2.2</b></li>
 <li>Creality V<b>4.2.7</b></li>
 <dd><sup>STM32F103RET6 / RCT6</sup></dd>
