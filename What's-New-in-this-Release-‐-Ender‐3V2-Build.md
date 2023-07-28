@@ -58,9 +58,7 @@ Not much has been changed since last release; Misc. fixes and formatting, just a
 <br>
 <p><a href="https://github.com/mriscoc/Ender3V2S1/wiki/How-to-install-the-firmware">How to install the firmware</a></p>
 <br>
-This is a <b>universal firmware</b> that has been optimized and enhanced for both the Voxelab Aquila and Creality Ender 3 V2/S1. This firmware has also been developed to include support for <b>HC32F460</b> chips (aka <b>H32</b>) which is included in some Aquila X2 and C2 models.<br>
-(However, it should be noted that it may not <i>yet</i> be fully available for "<b>H32</b>" labeled printers having the monochrome <big>
-12864</big> LCD screens).
+This is a <b>universal firmware</b> that has been optimized and enhanced for both the Voxelab Aquila and Creality Ender-3 V2/S1.
 <br>
 <dt>***</dt>
 
