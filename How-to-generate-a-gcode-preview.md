@@ -1,3 +1,10 @@
+Read this FIRST:
+---
+### You should use `200x200` for thumbnail size!
+- Ignore anything that says *230x180* and use **200x200** instead.
+- _Thank You_
+
+---
 This firmware allows to show a preview ([DACAI screens may need a firmware upgrade](https://github.com/classicrocker883/MriscocProUI/wiki/How-to-generate-a-gcode-preview#dacai-screen-units)) of g-codes that have a jpeg thumbnail (maximum of 20kbytes)
 coded in base64 and automatically embedded using a script by the slicer. **Warning!** if you send
 the g-code file to the µSD using Octoprint, the thumbnail and any other
@@ -35,7 +42,7 @@ Write the location of your Python installation and script on the slicer
   
 ![Prusa 3](https://raw.githubusercontent.com/classicrocker883/MriscocProUI/2023-July/slicer%20scripts/prusa-superslicer/prusasettings3.png)  
 
-Requires expert mode to be enabled in the upper right corner of the program to see the setting. In **printer settings / General** write 230x180 (**200x200 for TJC display**) for the G-code thumbnails.   
+Requires expert mode to be enabled in the upper right corner of the program to see the setting. In **printer settings / General** write **200x200** for the G-code thumbnails.
   
 ![Prusa 1](https://raw.githubusercontent.com/classicrocker883/MriscocProUI/2023-July/slicer%20scripts/prusa-superslicer/prusasettings1.png)  
   
