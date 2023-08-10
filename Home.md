@@ -2,16 +2,16 @@
 
 ## This is the best firmware for Voxelab Aquila and Ender-3 V2/S1 
 ### (or any other similar 3D printer)
-This firmware is based on [Marlin](https://github.com/MarlinFirmware/Marlin), has been optimized and has enhancements for the Voxelab Aquila (w/ color LCD + encoder knob) and Creality Ender 3 V2/S1. This is an **universal firmware** that can be used in both RET6 and RCT6 STM32FX chips that have 256k or 512k Flash memory. The wiki pages are a supplement to already existing guides.
+This firmware is based on [Marlin](https://github.com/MarlinFirmware/Marlin), has been optimized and has enhancements for the Voxelab Aquila and Creality Ender-3 V2/S1 (w/ color LCD + encoder knob). This is an **universal firmware** that can be used in both RET6 and RCT6 STM32FX chips that have 256k or 512k Flash memory. The wiki pages are a supplement to already existing guides.
 
 ## Main topics
- - [How to install the firmware](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-install-the-firmware)
- - [Getting started](https://github.com/mriscoc/Ender3V2S1/wiki/Calibration-Guides)
- - [Saving preferences in Configuration Files](https://github.com/mriscoc/Ender3V2S1/wiki/Configuration-files)
- - [Installing a BL/3D/CRTouch](https://github.com/mriscoc/Ender3V2S1/wiki/3D-BLTouch)
- - [Connecting to a host like Octoprint/Pronterface](https://github.com/mriscoc/Ender3V2S1/wiki/Octoprint)
- - [Third party videos](https://github.com/mriscoc/Ender3V2S1/wiki/Third-party-videos-and-articles-about-of-Professional-Firmware)
-   
+ - [How to install the firmware](https://github.com/classicrocker883/MyProUI/wiki/How-to-install-the-firmware)
+ - [Getting started](https://github.com/classicrocker883/MyProUI/wiki/Calibration-Guides)
+ - [Saving preferences in Configuration Files](https://github.com/classicrocker883/MyProUI/wiki/Configuration-files)
+ - [Installing a BL/3D/CRTouch](https://github.com/classicrocker883/MyProUI/wiki/3D-BLTouch)
+ - [Connecting to a host like Octoprint/Pronterface](https://github.com/classicrocker883/MyProUI/wiki/Octoprint)
+ - [Third party videos](https://github.com/classicrocker883/MyProUI/wiki/Third-party-videos-and-articles-about-of-Professional-Firmware)
+
 <img align="left" src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/main.jpg" width="270" height="480" />
 <img  src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/main-iconset.jpg" width="270" height="480" />
 
