@@ -15,9 +15,9 @@ Templates:
 <h4 align="center">Continually updating with Marlin <b><a href="https://github.com/MarlinFirmware/Marlin">bugfix-2.1.x</a></b></h4>
 <h2 align="center">What's new in this release</h2>
 <h3 align="center">Version: <b>2.1.3d-2c</b></h3>
-<h4 align="center" >**Currently working fully, <a href="https://github.com/classicrocker883/MriscocProUI/releases/tag/2.1.3d-2c-HC32">HC32 Build linked here</a>**</h4>
-<br>
-<p>This firmware is based on <a href="https://github.com/mriscoc/Ender3V2S1/">MriscoC's Professional Firmware for the Creality Ender 3 V2/S1</a>.</p>
+<h4 align="center" >**Currently working fully, <a href="https://github.com/classicrocker883/MyProUI/releases/tag/2.1.3d-2c-HC32">HC32 Build linked here</a>**</h4>
+<!--<br>
+<p>This firmware is based on <a href="https://github.com/mriscoc/Ender3V2S1/">MriscoC's Professional Firmware for the Creality Ender 3 V2/S1</a>.</p>-->
 <h4>
 Not much has been changed since last release; Misc. fixes and formatting, just a couple merges with Marlin which - more or less - rearranged the code, and optimizing the firmware but not necessarily to a noticeable extent.
 </h4>
@@ -84,7 +84,7 @@ The newer colorful one has a more rainbow like characteristic</p></p>
 <li><b>[ _UBL ]</b>: Similar to both MM and BLT - with more options and the ability to view the mesh</li><sup><a href="https://marlinfw.org/docs/features/unified_bed_leveling.html" rel="nofollow">Unified Bed Leveling</a></sup>
 </ul>
 <p>You can download the firmware's <b>latest files</b> from the <i>Assets</i> at the bottom of<br>
-the <b><a href="https://github.com/classicrocker883/MriscocProUI/releases/latest">release page</a></b>.<br>
+the <b><a href="https://github.com/classicrocker883/MyProUI/releases/latest">release page</a></b>.<br>
 <h3>UBL Information</h3>
 <p>Binaries with UBL in their filename are similar to the bilinear leveling of <i>BLT</i>, but with extra features to provide users with more control and information. There are multiple guides about UBL, it's recommend reading about it before using this type of leveling system.</p>
 <ul>
