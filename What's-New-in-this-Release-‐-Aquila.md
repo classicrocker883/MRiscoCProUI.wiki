@@ -15,9 +15,9 @@ Templates:
 <h4 align="center">Continually updating with Marlin <b><a href="https://github.com/MarlinFirmware/Marlin">bugfix-2.1.x</a></b></h4>
 <h2 align="center">What's new in this release</h2>
 <h3 align="center">Version: <b>2.1.3d-2c</b></h3>
-<h4 align="center" >**Currently working fully, <a href="https://github.com/classicrocker883/MyProUI/releases/tag/2.1.3d-2c-HC32">HC32 Build linked here</a>**</h4>
-<!--<br>
-<p>This firmware is based on <a href="https://github.com/mriscoc/Ender3V2S1/">MriscoC's Professional Firmware for the Creality Ender 3 V2/S1</a>.</p>-->
+<h4 align="center" >**Currently working fully, <a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3d-2c-HC32">HC32 Build linked here</a>**</h4>
+<br>
+<p>This firmware is based on <a href="https://github.com/mriscoc/Ender3V2S1/">MriscoC's Professional Firmware for the Creality Ender 3 V2/S1</a>.</p>
 <h4>
 Not much has been changed since last release; Misc. fixes and formatting, just a couple merges with Marlin which - more or less - rearranged the code, and optimizing the firmware but not necessarily to a noticeable extent.
 </h4>
@@ -61,7 +61,7 @@ Not much has been changed since last release; Misc. fixes and formatting, just a
 <p><span class="color-fg-accent"><svg class="octicon octicon-info mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg><span style="font-size:115%">Note 2:</span></span> The latest releases are promoting UBL versions over ABL (BLT - BL Touch), but ABL/BLT versions will be available. MPC autotune is available for the hot-end as a replacement to PID autotune.</p>
 </blockquote>
 <br>
-<p><a href="https://github.com/mriscoc/Ender3V2S1/wiki/How-to-install-the-firmware">How to install the firmware</a></p>
+<p><a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-install-the-firmware">How to install the firmware</a></p>
 <br>
 This is a <b>universal firmware</b> that has been optimized and enhanced for both the Voxelab Aquila and Creality Ender 3 V2/S1. This firmware has also been developed to include support for <b>HC32F460</b> chips (aka <b>H32</b>) which is included in some Aquila X2 and C2 models.<br>
 (However, it should be noted that it may not <i>yet</i> be fully available for "<b>H32</b>" labeled printers having the monochrome <big>
@@ -84,7 +84,7 @@ The newer colorful one has a more rainbow like characteristic</p></p>
 <li><b>[ _UBL ]</b>: Similar to both MM and BLT - with more options and the ability to view the mesh</li><sup><a href="https://marlinfw.org/docs/features/unified_bed_leveling.html" rel="nofollow">Unified Bed Leveling</a></sup>
 </ul>
 <p>You can download the firmware's <b>latest files</b> from the <i>Assets</i> at the bottom of<br>
-the <b><a href="https://github.com/classicrocker883/MyProUI/releases/latest">release page</a></b>.<br>
+the <b><a href="https://github.com/classicrocker883/MRiscoCProUI/releases/latest">release page</a></b>.<br>
 <h3>UBL Information</h3>
 <p>Binaries with UBL in their filename are similar to the bilinear leveling of <i>BLT</i>, but with extra features to provide users with more control and information. There are multiple guides about UBL, it's recommend reading about it before using this type of leveling system.</p>
 <ul>
@@ -153,7 +153,7 @@ the <b><a href="https://github.com/classicrocker883/MyProUI/releases/latest">rel
 <li>Lock screen</li>
 <li>Customizable pre-heat functions</li>
 <li>Enable/disable encoder beep/tick sound</li>
-<li>Preview g-code thumbnail (use <a href="https://github.com/mriscoc/Ender3V2S1/wiki/How-to-generate-a-gcode-preview">this </a>guide)</li>
+<li>Preview g-code thumbnail (use <a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-generate-a-gcode-preview">this </a>guide)</li>
 <li>New print done screen</li>
 <li>Two decimal positions for axis coordinates value</li>
 <li>Z-Offset wizard</li>
@@ -182,19 +182,19 @@ the <b><a href="https://github.com/classicrocker883/MyProUI/releases/latest">rel
 <h2>More info on the Wiki pages</h2>
 <ul>
 <li>
-<p><a href="https://github.com/mriscoc/Ender3V2S1/wiki/How-to-install-the-firmware"><strong>How to install the firmware</strong></a></p>
+<p><a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-install-the-firmware"><strong>How to install the firmware</strong></a></p>
 </li>
 <li>
-<p><a href="https://github.com/mriscoc/Ender3V2S1/wiki/Manual-Mesh"><strong>How to make the Manual Mesh</strong></a></p>
+<p><a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/Manual-Mesh"><strong>How to make the Manual Mesh</strong></a></p>
 </li>
 <li>
-<p><a href="https://github.com/mriscoc/Ender3V2S1/wiki/3D-BLTouch"><strong>How to install a 3D/BLTouch</strong></a></p>
+<p><a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/3D-BLTouch"><strong>How to install a 3D/BLTouch</strong></a></p>
 </li>
 <li>
-<p><a href="https://github.com/mriscoc/Ender3V2S1/wiki/Color-Themes"><strong>How to apply a color theme</strong></a></p>
+<p><a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/Color-Themes"><strong>How to apply a color theme</strong></a></p>
 </li>
 <li>
-<p><a href="https://github.com/mriscoc/Ender3V2S1/wiki/Octoprint"><strong>Octoprint settings</strong></a></p>
+<p><a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/Octoprint"><strong>Octoprint settings</strong></a></p>
 </li>
 </ul>
 <br>

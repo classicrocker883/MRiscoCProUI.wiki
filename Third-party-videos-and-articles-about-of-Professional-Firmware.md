@@ -1,4 +1,4 @@
-There are some videos about the Professional Firmware, they show some aspects of the firmware or use of it, however not all the videos are correct and We include them here just for your reference. The most accurate information will always be on the Wiki, you can also find answers to your questions in the [discussion section](https://github.com/classicrocker883/MyProUI/discussions) of this repository.
+There are some videos about the Professional Firmware, they show some aspects of the firmware or use of it, however not all the videos are correct and We include them here just for your reference. The most accurate information will always be on the Wiki, you can also find answers to your questions in the [discussion section](https://github.com/classicrocker883/MRiscoCProUI/discussions) of this repository.
 
 | [![](https://img.youtube.com/vi/Q-OA9_t9bGc/mqdefault.jpg)](https://www.youtube.com/watch?v=Q-OA9_t9bGc) | [![](https://img.youtube.com/vi/yztUHwvW59c/mqdefault.jpg)](https://www.youtube.com/watch?v=yztUHwvW59c) | [![](https://img.youtube.com/vi/J-PdtavhAYQ/mqdefault.jpg)](https://www.youtube.com/watch?v=J-PdtavhAYQ) |
 | - | - | - |

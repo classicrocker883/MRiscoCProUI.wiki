@@ -10,4 +10,4 @@ If you are using UBL and you have `M501` in your start G-code script then remove
   
 > Note: If you used to have a `G29` after G28 in your start g-code script with the ABL firmware version, change it to `G29 P1` to run a new auto leveling mesh.
 
-The UBL system enables more options on the [Mesh Leveling Menu](https://github.com/classicrocker883/MyProUI/wiki/Mesh-Leveling-Menu)
+The UBL system enables more options on the [Mesh Leveling Menu](https://github.com/classicrocker883/MRiscoCProUI/wiki/Mesh-Leveling-Menu)

@@ -1,7 +1,7 @@
 ## First steps
-1. Check if your printer meets the firmware requirements here: https://github.com/classicrocker883/MyProUI/wiki#requirements
-2. Choose the correct firmware version according to: https://github.com/classicrocker883/MyProUI/wiki#versions
-3. Download the latest binary at the bottom of the **[release page](https://github.com/classicrocker883/MyProUI/releases/latest)**.
+1. Check if your printer meets the firmware requirements here: https://github.com/classicrocker883/MRiscoCProUI/wiki#requirements
+2. Choose the correct firmware version according to: https://github.com/classicrocker883/MRiscoCProUI/wiki#versions
+3. Download the latest binary at the bottom of the **[release page](https://github.com/classicrocker883/MRiscoCProUI/releases/latest)**.
 4. Shorter the firmware filename to something unique as: fw20221226.bin use a different filename each time.  
 
 Consult a guide to update the firmware of your board, some have specific requirements, the SKR Mini for example,
@@ -18,7 +18,7 @@ requires the firmware name to be changed to "firmware.bin".
 6. The display will be blank until the upgrade is finished (about 15 seconds).
 7. If you are upgrading from the original firmware or other fork, please restore
    defaults.
-8. Make the MPC/PID adjust and put the other [calibration parameters](https://github.com/classicrocker883/MyProUI/wiki/Calibration-Guides)
+8. Make the MPC/PID adjust and put the other [calibration parameters](https://github.com/classicrocker883/MRiscoCProUI/wiki/Calibration-Guides)
 
 ## Manual installation for Ender3 S1 with the STM32F4 SoC
 If the printer ignores the .bin file at the root of the SD card then try the same as for the F1 version but:  
@@ -47,9 +47,9 @@ for this release.
 
 If you did change the DWIN_SET before and got a display as this:  
   
-![Incompatible DWIN_SET](https://raw.githubusercontent.com/classicrocker883/MyProUI/2023-August/display%20assets/Creality%20Display%20Firmware/Incompatible_DWIN_SET.jpg)
+![Incompatible DWIN_SET](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/2023-August/display%20assets/Creality%20Display%20Firmware/Incompatible_DWIN_SET.jpg)
 
-Then you need to update to a **compatible** display firmware and DWIN_SET assets. You will find the instructions to download and install the `display assets` from here: https://github.com/classicrocker883/MyProUI/tree/2023-August/display%20assets
+Then you need to update to a **compatible** display firmware and DWIN_SET assets. You will find the instructions to download and install the `display assets` from here: https://github.com/classicrocker883/MRiscoCProUI/tree/2023-August/display%20assets
 
 ## Remote install  
 If you have Octoprint, install the plugin [Firmware Updater](https://plugins.octoprint.org/plugins/firmwareupdater/), with this plugin you be able to transfer and flash the firmware automatically. Check the [requisites](https://github.com/OctoPrint/OctoPrint-FirmwareUpdater/blob/master/doc/marlinbft.md) of the plugin.  

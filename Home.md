@@ -1,16 +1,16 @@
-# Welcome to the MyProUI wiki!
+# Welcome to the MRiscoCProUI wiki!
 
 ## This is the best firmware for Voxelab Aquila and Ender-3 V2/S1 
 ### (or any other similar 3D printer)
 This firmware is based on [Marlin](https://github.com/MarlinFirmware/Marlin), has been optimized and has enhancements for the Voxelab Aquila and Creality Ender-3 V2/S1 (w/ color LCD + encoder knob). This is an **universal firmware** that can be used in both RET6 and RCT6 STM32FX chips that have 256k or 512k Flash memory. The wiki pages are a supplement to already existing guides.
 
 ## Main topics
- - [How to install the firmware](https://github.com/classicrocker883/MyProUI/wiki/How-to-install-the-firmware)
- - [Getting started](https://github.com/classicrocker883/MyProUI/wiki/Calibration-Guides)
- - [Saving preferences in Configuration Files](https://github.com/classicrocker883/MyProUI/wiki/Configuration-files)
- - [Installing a BL/3D/CRTouch](https://github.com/classicrocker883/MyProUI/wiki/3D-BLTouch)
- - [Connecting to a host like Octoprint/Pronterface](https://github.com/classicrocker883/MyProUI/wiki/Octoprint)
- - [Third party videos](https://github.com/classicrocker883/MyProUI/wiki/Third-party-videos-and-articles-about-of-Professional-Firmware)
+ - [How to install the firmware](https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-install-the-firmware)
+ - [Getting started](https://github.com/classicrocker883/MRiscoCProUI/wiki/Calibration-Guides)
+ - [Saving preferences in Configuration Files](https://github.com/classicrocker883/MRiscoCProUI/wiki/Configuration-files)
+ - [Installing a BL/3D/CRTouch](https://github.com/classicrocker883/MRiscoCProUI/wiki/3D-BLTouch)
+ - [Connecting to a host like Octoprint/Pronterface](https://github.com/classicrocker883/MRiscoCProUI/wiki/Octoprint)
+ - [Third party videos](https://github.com/classicrocker883/MRiscoCProUI/wiki/Third-party-videos-and-articles-about-of-Professional-Firmware)
 
 <img align="left" src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/main.jpg" width="270" height="480" />
 <img  src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/main-iconset.jpg" width="270" height="480" />
@@ -30,7 +30,7 @@ In order to use this firmware, your printer must meet the following requirements
 - **UBL**(United Bed Leveling): use this version if you have a bed probe, and want the most out of mesh leveling. This includes multiple slots, tilt mesh, and other options not available in other versions.
 
 You can download the __latest binaries__ from the assets at the bottom of
-the __[release page](https://github.com/classicrocker883/MyProUI/releases/latest)__.
+the __[release page](https://github.com/classicrocker883/MRiscoCProUI/releases/latest)__.
 
 > **Note**: Due to lack of program memory space in some chips, especially for Voxelab Aquila having 256K memory, not all the features are available for the
 precompiled binaries of all the versions.
@@ -56,4 +56,4 @@ MPC has proven to be a better algorithm for keeping the nozzle temperature stabl
 ### Compiling your firmware flavor
 Custom firmware can be built using the source code repository with Microsoft VS Code and PlatformIO.
 
-If there is any binary file you wish made available please choose either [Report a Bug or Feature Request](https://github.com/classicrocker883/MyProUI/issues/new/choose). If you would like any features not covered, [please make a request](https://github.com/classicrocker883/MyProUI/issues/new?assignees=&labels=Feature+Request&projects=&template=feature_request.yml&title=%5BFR%5D+).
+If there is any binary file you wish made available please choose either [Report a Bug or Feature Request](https://github.com/classicrocker883/MRiscoCProUI/issues/new/choose). If you would like any features not covered, [please make a request](https://github.com/classicrocker883/MRiscoCProUI/issues/new?assignees=&labels=Feature+Request&projects=&template=feature_request.yml&title=%5BFR%5D+).
