@@ -4,7 +4,7 @@
 
 You may use the same `DWIN_SET` as Alex's or Jyers. There is no need to change it when upgrading from either.
 
-#### HC32 firmware is available in [previous release](https://github.com/classicrocker883/MriscocProUI/releases/tag/2.1.3c-hc2). Latest updates are coming here soon!
+#### HC32 firmware is available in [previous release](https://github.com/classicrocker883/MyProUI/releases/tag/2.1.3c-hc2). Latest updates are coming here soon!
 <br>
 
 #### Some upgrades include:
@@ -29,12 +29,12 @@ You may use the same `DWIN_SET` as Alex's or Jyers. There is no need to change i
 - [ *-NoPro* ]<br> | No ProUI | (ProUI **DISABLED**) - Does not have features listed.
  
 *Do not use `Input Shaping` (file ending with _-IS_) if you **do not** have the necessary devices for calibration.
-**MPC Autotune replaces PID Tuning for the Hotend only. MPC is supposed to be more accurate than PID. For more information [check out this Wiki](https://github.com/mriscoc/Ender3V2S1/wiki#model-predictive-temperature-control-mpc) 
+**MPC Autotune replaces PID Tuning for the Hotend only. MPC is supposed to be more accurate than PID. For more information [check out this Wiki](https://github.com/classicrocker883/MyProUI/wiki#model-predictive-temperature-control-mpc) 
 <br>
 <img height=480 src="https://user-images.githubusercontent.com/18502096/197379769-0ee09e3b-e637-4353-ac5a-e0090256df47.jpg" />
 
 ## If you like **Alex's | Jyer's firmware,** you will absolutely `love this!`
-### This User Interface (UI) and firmware code is based off of [Mriscoc's ProUI](https://github.com/mriscoc/Ender3V2S1). He posts his own Updates periodically. I will post updates as much as the Marlin source code is updated, so I will make these releases every so often. 
+### <!--This User Interface (UI) and firmware code is based off of [Mriscoc's ProUI](https://github.com/mriscoc/Ender3V2S1). He posts his own Updates periodically.-->I will post updates as much as the Marlin source code is updated, so I will make these releases every so often. 
 ### So far, I have done extensive work to get to this point. Please give feedback on your experiences, comments, questions, suggestions, ect... Don't forget to check out the donations for funding, like [Buy Me A Coffee](https://ko-fi.com/classicrocker883) 
 
 <br>

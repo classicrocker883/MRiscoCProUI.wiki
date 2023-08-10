@@ -1,6 +1,6 @@
-Get the latest **firmware** <sub><sub>[![Build Configs](https://github.com/classicrocker883/MriscocProUI/actions/workflows/compile-configs.yml/badge.svg?event=release)](https://github.com/classicrocker883/MriscocProUI/releases)</sub></sub>
+Get the latest **firmware** <sub><sub>[![Build Configs](https://github.com/classicrocker883/MyProUI/actions/workflows/compile-configs.yml/badge.svg?event=release)](https://github.com/classicrocker883/MyProUI/releases)</sub></sub>
 
-1. [Generate a Gcode image preview](https://github.com/classicrocker883/MriscocProUI/wiki/How-to-generate-a-gcode-preview) <sub>- Slicer post processing scripts</sub>
+1. [Generate a Gcode image preview](https://github.com/classicrocker883/MyProUI/wiki/How-to-generate-a-gcode-preview) <sub>- Slicer post processing scripts</sub>
 
 ### Helpful links
 * https://teachingtechyt.github.io/calibration.html <sub>- Great for all around calibrations</sub>
