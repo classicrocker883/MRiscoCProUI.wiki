@@ -9,12 +9,12 @@ Read this FIRST:
 
 ```q
 C:\Users\User>python --version
-Python 3.11.4
+--> Python 3.11.4
 
 C:\Users\User>python3 --version
-Python 3.10.12
+--> Python 3.10.12
 ```
-```q
+```shell
 C:\Users\User>where python
 --> C:\Program Files\Python311\python.exe
 --> C:\Program Files\msys64\mingw64\bin\python.exe
@@ -174,12 +174,12 @@ Some systems come with python2 installed from factory, which does not incorporat
 
 Also, Pillow library could be missing, to install it use:
 
-```q
-pip install Pillow
+```shell
+>pip install Pillow
 ```
-or
-```q
-pip3 install Pillow
+-OR-
+```shell
+>pip3 install Pillow
 ```
 You may also add `python3 -m` as prefix before *pip* or *pip3* command to suppress any warnings.
 
