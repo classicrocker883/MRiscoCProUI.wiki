@@ -2,7 +2,33 @@ Read this FIRST:
 ---
 ### You should use `200x200` for thumbnail size!
 - Ignore anything that says *230x180* and use **200x200** instead.
-- _Thank You_
+- Find which Python version you have and it's directory location.  
+<sub>Open **CMD** *Command Prompt* and type</sub>  
+<sup>`python --version`</sup> or <sup>`python3 --version`</sup>    
+<sup>`where python`</sup> or <sup>`where python3`</sup>  
+
+```q
+C:\Users\User>python --version
+Python 3.11.4
+
+C:\Users\User>python3 --version
+Python 3.10.12
+```
+```q
+C:\Users\User>where python
+--> C:\Program Files\Python311\python.exe
+--> C:\Program Files\msys64\mingw64\bin\python.exe
+--> C:\Users\User\AppData\Local\Microsoft\WindowsApps\python.exe
+
+C:\Users\User>where python3
+--> C:\Program Files\msys64\mingw64\bin\python3.exe
+--> C:\Users\User\AppData\Local\Microsoft\WindowsApps\python3.exe
+```
+
+- Then take that information and enter it into PrusaSlicer like so
+
+<img src="https://github.com/classicrocker883/MRiscoCProUI/assets/18502096/1d73e6ba-08ba-4a92-9a05-65174bdb94c9" width="756" height="312">
+
 
 ---
 This firmware allows to show a preview ([DACAI screens may need a firmware upgrade](https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-generate-a-gcode-preview#dacai-screen-units)) of g-codes that have a jpeg thumbnail (maximum of 20kbytes)
@@ -148,13 +174,14 @@ Some systems come with python2 installed from factory, which does not incorporat
 
 Also, Pillow library could be missing, to install it use:
 
-```shell
+```q
 pip install Pillow
 ```
 or
-```shell
+```q
 pip3 install Pillow
 ```
+You may also add `python3 -m` as prefix before *pip* or *pip3* command to suppress any warnings.
 
 ### QR code screen glitches
 If you get a screen as the image then you have an incompatible font in your screen unit. You can try to correct
