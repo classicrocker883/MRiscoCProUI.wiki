@@ -10,17 +10,69 @@ Templates:
 
 <html>
 <body>
-<h1 align="center">JULY 2023</h1>
+<h1 align="center">AUGUST 2023</h1>
 <p><a style="float:right" target="_blank"rel="noopener noreferrer nofollow"><img src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/main.jpg" width="270" height="480" align="right" style="max-width: 100%;"></a></p>
 <h4 align="center">Continually updating with Marlin <b><a href="https://github.com/MarlinFirmware/Marlin">bugfix-2.1.x</a></b></h4>
 <h2 align="center">What's new in this release</h2>
-<h3 align="center">Version: <b>2.1.3d-2c-ender3</b></h3>
+<h3 align="center">Version: <b>2.1.3d-2d-ender3</b></h3>
 <br>
-<p>This firmware is based on <a href="https://github.com/mriscoc/Ender3V2S1/">MriscoC's Professional Firmware for the Creality Ender 3 V2/S1</a>.</p>
+<p>This firmware is based on <a href="https://github.com/mriscoc/Ender3V2S1/">MriscoC's Professional Firmware for the Creality Ender-3 V2/S1</a>. This build release is for the LCD color displays of <b>Creality Ender-3 V2/S1</b> or similar variant. If you are using a <b>Voxelab</b> brand screen or experience the encoder knob direction backwards:
+
+
+- Use the <a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3d-2d">Aquila build here</a>. </p>
+<p>To update the firmware, choose the file ending in <i>.bin</i> and place it in your SD card:
+
+<sup>(No need to rename the file, unless reinstalling or if it doesn't flash the first time)
+
+- For an <b>Aquila</b> board, put it inside a folder named "<i>firmware</i>"
+- For a <b>Creality</b> board, put it in the root folder of the drive
+<sup>Or *unless* otherwise specified</sup> 
+<br>
+</body>
+</html>
+
+### Please be aware of the following:  
+If you have Gcode Preview Thumbnails enabled, you may run into [this issue](https://github.com/classicrocker883/MRiscoCProUI/issues/64) where after viewing a thumbnail 2 or more times it may freeze and reboot. Until there is a permanent fix, a temporary workaround around is as follows:
+>
+>   1. Disable Gcode Preview in Control/Advanced Settings  
+>   OR
+>   2. Enter another folder/directory or open a file without an available thumbnail and go back to the file you wish to preview.
+
+While using **_BLT-** or **_MM-** versions, if you encounter the bed Mesh not saving... 
+[This workaround](https://github.com/classicrocker883/MRiscoCProUI/issues/41#issuecomment-1600065609) resolves the issue without having to redo the mesh again.
+>
+>   1. Build Mesh (first time)
+>   2. Save Mesh
+>   3. After any time you Power Off and Power On -->
+>   3a. Go to Control/Advanced Settings/Load Settings  
+>   OR
+>   3b. Load this into your Start Gcode
+
+>     G28 ; Home
+>     M501 ; Load settings
+>     M420 S1 ; Pull your mesh bed level
+>     ;(Remaining Gcode / Start Print)>>>
+
+<html>
+<body>
+<br>
 <h4>
-Not much has been changed since last release; Misc. fixes and formatting, just a couple merges with Marlin which - more or less - rearranged the code, and optimizing the firmware but not necessarily to a noticeable extent.
+Not much has been changed since last release; Misc. fixes and formatting, merges with Marlin which - more or less - just rearranged the code and optimizing the firmware, but not necessarily to a noticeable extent.
 </h4>
 <ul>
+<li><a href="https://github.com/MarlinFirmware/Marlin/pull/26170">Fixes for G2/G3 arcs</a></li>
+<li><a href="https://github.com/MarlinFirmware/Marlin/pull/26177">Fixes for ProUI, build rename</a></li>
+<li><a href="https://github.com/MarlinFirmware/Marlin/pull/26130">Reversible file alpha sorting</a></li>
+<li>Linear Advance enabled and shows in menu</li>
+<li>Add option to reset single mesh point to Zero</li>
+<li>Fix Mesh viewer, shows Green for Negative, Red for Positive</li>
+<li><a href="https://github.com/MarlinFirmware/Marlin/pull/25340">Configurable SD card retry/timeout</a></li>
+<li><a href="https://github.com/MarlinFirmware/Marlin/pull/26142">UI Sound off/on with M300 E<0|1> T<0|1></a></li>
+<sup>Use M300 E 0/1 toggle sound, T 0/1 for encoder tick/beep</sup>
+<li><a href="https://github.com/MarlinFirmware/Marlin/pull/26141">Fix UBL probe_entire_mesh skips points</a></li>
+<li><a href="https://github.com/MarlinFirmware/Marlin/pull/25341">Option to report temperature on error</a></li>
+<li><a href="https://github.com/MarlinFirmware/Marlin/pull/25758">More endstops refactoring</a></li>
+<li><a href="https://github.com/MarlinFirmware/Marlin/pull/26072">STM32 support 9 UARTs</a></li>
 <li>Fix hotend idle timeout checks</li>
 <li><a href="https://github.com/MarlinFirmware/Marlin/pull/26082">Fix runout extra length</a></li>
 <li><a href="https://github.com/MarlinFirmware/Marlin/pull/25996">Revert M206 Home Offset behavior</a></li>
@@ -54,10 +106,53 @@ Not much has been changed since last release; Misc. fixes and formatting, just a
 <li>Added <b>Creality CV laser module support</b> with automatic file type detection</li>
 </ul>
 <blockquote>
-<p><span class="color-fg-accent"><svg class="octicon octicon-info mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg><span style="font-size:115%">Note:</span></span> The latest releases are promoting UBL versions over ABL (BLT - BL Touch), but ABL/BLT versions will be available. MPC autotune is available for the hot-end as a replacement to PID autotune.</p>
+<p><span class="color-fg-accent"><svg class="octicon octicon-info mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg><span style="font-size:115%">Note 1:</span></span> Due to lack of flash memory space in the some MCU's STM32F103<b>RC</b>T6 some features had to be disabled in the ProUI of <b>UBL</b> and <b>BLT</b> versions, including, but not limited to:</p>
+
+<dl>
+
+<dt>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Configuration.h</dt>
+-----------------------------
+<li>PREHEAT_2_LABEL</li>
+<dd><sup>'ABS'</sup></dd>
+<li>PREHEAT_3_LABEL</li>
+<dd><sup>'Warmup'</sup></dd>
+<li>G26_MESH_VALIDATION</li>
+<dd><sup>G26</sup></dd>
+<li>NOZZLE_CLEAN_FEATURE</li>
+<dd><sup>G12 P&lt;#&gt; S&lt;#&gt; T&lt;#&gt;</sup></dd>
+<li>HAS_LOCKSCREEN</li>
+<dd><sup>Simple lockscreen</sup></dd>
+<li>ACTIVATE_MESH_ITEM</li>
+<dd><sup>Active Mesh Leveling menu option</sup></dd>
+
+</dl>
+<br>
+<dl>
+
+<dt>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Configuration_adv.h</dt>
+-----------------------------
+<li>POWER_LOSS_RECOVERY</li>
+<dd><sup>Continue Print after Power-Loss</sup></dd>
+<li>M114_DETAIL</li>
+<dd><sup>Use 'M114' for details to check planner calculations</sup></dd>
+<li>CANCEL_OBJECTS</li>
+<dd><sup>Use 'M486' to allow Marlin to skip objects</sup></dd>
+<li>AUTO_REPORT_POSITION</li>
+<dd><sup>M154 S&lt;seconds&gt;</sup></dd>
+<li>EXTENDED_CAPABILITIES_REPORT</li>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&gt; M115_GEOMETRY_REPORT
+<dd><sup>M115 output</sup></dd>
+<li>REALTIME_REPORTING_COMMANDS</li>
+<dd><sup>Report position and state of the machine</sup></dd>
+
+</dl>
 </blockquote>
 <br>
-<p><a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-install-the-firmware">How to install the firmware</a></p>
+<blockquote>
+<p><span class="color-fg-accent"><svg class="octicon octicon-info mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg><span style="font-size:115%">Note 2:</span></span> The latest releases are promoting UBL versions over ABL (BLT - BL Touch), but ABL/BLT versions will be available. MPC autotune is available for the hot-end as a replacement to PID autotune.</p>
+</blockquote>
+<br>
+<p><a href="https://github.com/mriscoc/Ender3V2S1/wiki/How-to-install-the-firmware">How to install the firmware</a></p>
 <br>
 This is a <b>universal firmware</b> that has been optimized and enhanced for both the Voxelab Aquila and Creality Ender-3 V2/S1.
 <br>
@@ -147,7 +242,7 @@ the <b><a href="https://github.com/classicrocker883/MRiscoCProUI/releases/latest
 <li>Lock screen</li>
 <li>Customizable pre-heat functions</li>
 <li>Enable/disable encoder beep/tick sound</li>
-<li>Preview g-code thumbnail (use <a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-generate-a-gcode-preview">this </a>guide)</li>
+<li>Preview g-code thumbnail (use <a href="https://github.com/mriscoc/Ender3V2S1/wiki/How-to-generate-a-gcode-preview">this </a>guide)</li>
 <li>New print done screen</li>
 <li>Two decimal positions for axis coordinates value</li>
 <li>Z-Offset wizard</li>
@@ -176,19 +271,19 @@ the <b><a href="https://github.com/classicrocker883/MRiscoCProUI/releases/latest
 <h2>More info on the Wiki pages</h2>
 <ul>
 <li>
-<p><a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-install-the-firmware"><strong>How to install the firmware</strong></a></p>
+<p><a href="https://github.com/mriscoc/Ender3V2S1/wiki/How-to-install-the-firmware"><strong>How to install the firmware</strong></a></p>
 </li>
 <li>
-<p><a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/Manual-Mesh"><strong>How to make the Manual Mesh</strong></a></p>
+<p><a href="https://github.com/mriscoc/Ender3V2S1/wiki/Manual-Mesh"><strong>How to make the Manual Mesh</strong></a></p>
 </li>
 <li>
-<p><a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/3D-BLTouch"><strong>How to install a 3D/BLTouch</strong></a></p>
+<p><a href="https://github.com/mriscoc/Ender3V2S1/wiki/3D-BLTouch"><strong>How to install a 3D/BLTouch</strong></a></p>
 </li>
 <li>
-<p><a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/Color-Themes"><strong>How to apply a color theme</strong></a></p>
+<p><a href="https://github.com/mriscoc/Ender3V2S1/wiki/Color-Themes"><strong>How to apply a color theme</strong></a></p>
 </li>
 <li>
-<p><a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/Octoprint"><strong>Octoprint settings</strong></a></p>
+<p><a href="https://github.com/mriscoc/Ender3V2S1/wiki/Octoprint"><strong>Octoprint settings</strong></a></p>
 </li>
 </ul>
 <br>
