@@ -6,3 +6,5 @@ Get the latest **firmware** <sub><sub>[![Build Configs](https://github.com/class
 * https://teachingtechyt.github.io/calibration.html <sub>- Great for all around calibrations</sub>
 * https://ellis3dp.com/Print-Tuning-Guide/ <sub>- Secondary guide for extra references</sub>
 * https://youtu.be/xzQjtWhg9VE <sub>- Video guide for E-steps and Flow calibration</sub>
+
+Some the pages and images in this Wiki were copied from https://github.com/mriscoc/Ender3V2S1/wiki
