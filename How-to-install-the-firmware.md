@@ -7,7 +7,7 @@
 Consult a guide to update the firmware of your board, some have specific requirements, the SKR Mini for example,
 requires the firmware name to be changed to "firmware.bin".
 
-## Manual installation for Ender3 V2 and S1 with STM32F1 SoC  
+## Manual installation for AqyuEnder3 V2 and S1 with STM32F1 SoC  
 
 1. Insert a blank and MBR, FAT32 and 4096 allocation unit formatted µSD in your PC/Mac
 2. Copy the .bin file to the root of the card
@@ -47,9 +47,9 @@ for this release.
 
 If you did change the DWIN_SET before and got a display as this:  
   
-![Incompatible DWIN_SET](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/2023-August/display%20assets/Creality%20Display%20Firmware/Incompatible_DWIN_SET.jpg)
+![Incompatible DWIN_SET](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/2023-September/display%20assets/Incompatible_DWIN_SET.jpg)
 
-Then you need to update to a **compatible** display firmware and DWIN_SET assets. You will find the instructions to download and install the `display assets` from here: https://github.com/classicrocker883/MRiscoCProUI/tree/2023-August/display%20assets
+Then you need to update to a **compatible** display firmware and DWIN_SET assets. You will find the instructions to download and install the `display assets` from here: https://github.com/classicrocker883/MRiscoCProUI/tree/2023-September/display%20assets
 
 ## Remote install  
 If you have Octoprint, install the plugin [Firmware Updater](https://plugins.octoprint.org/plugins/firmwareupdater/), with this plugin you be able to transfer and flash the firmware automatically. Check the [requisites](https://github.com/OctoPrint/OctoPrint-FirmwareUpdater/blob/master/doc/marlinbft.md) of the plugin.  
