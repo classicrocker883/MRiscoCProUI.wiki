@@ -1,7 +1,8 @@
 # Welcome to the MRiscoCProUI wiki!
 
 ## This is the best firmware for Voxelab Aquila and Ender-3 V2/S1 
-### (or any other similar 3D printer)
+> (or any other similar 3D printer)
+
 This firmware is based on [Marlin](https://github.com/MarlinFirmware/Marlin), has been optimized and has enhancements for the Voxelab Aquila and Creality Ender-3 V2/S1 (w/ color LCD + encoder knob). This is an **universal firmware** that can be used in both RET6 and RCT6 STM32FX chips that have 256k or 512k Flash memory. The wiki pages are a supplement to already existing guides.
 
 ## Main topics
@@ -50,7 +51,7 @@ There are several special configurations here:
 - Input Shaping (IS)
 - Model Predictive Temperature Control (MPC)
 
-### Model Predictive Temperature Control ([MPC](https://marlinfw.org/docs/features/model_predictive_control.html))
+### Model Predictive Temperature Control [(MPC)](https://marlinfw.org/docs/features/model_predictive_control.html)
 MPC has proven to be a better algorithm for keeping the nozzle temperature stable, and is also very useful for high power heaters. However, it may not be for everyone because it does require some work to get it working. This feature is recommended for intermediate users. Otherwise, PID heating works as expected and is fine to use.
 
 ### Compiling your firmware flavor
