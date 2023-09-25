@@ -10,6 +10,7 @@ Some features, such as G-code preview, need updated firmware to work on some DAC
 1. Copy the `DWIN_SET`(DWIN), `private`(DACAI) or `TJC_SET` (TJC) folder in the Root of SD
 <br>
 <sup>(For Voxelab Aquila, you may choose one of several sets, just rename it to `DWIN_SET`)</sup>
+
 1. Turn off your printer
 1. Disconnect and disassemble the screen unit
 1. Install the SD card into the slot of the screen unit
