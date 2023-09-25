@@ -3,7 +3,7 @@
 ## This is the best firmware for Voxelab Aquila and Ender-3 V2/S1 
 > (or any other similar 3D printer)
 
-This firmware is based on [Marlin](https://github.com/MarlinFirmware/Marlin), has been optimized and has enhancements for the Voxelab Aquila and Creality Ender-3 V2/S1 (w/ color LCD + encoder knob). This is an **universal firmware** that can be used in both RET6 and RCT6 STM32FX chips that have 256k or 512k Flash memory. The wiki pages are a supplement to already existing guides.
+This firmware is based on [Marlin](https://github.com/MarlinFirmware/Marlin), has been optimized and has enhancements for the Voxelab Aquila and Creality Ender-3 V2/S1 (w/ color LCD + encoder knob). Supplemental firmware versions for Aquila C2 / Ender-3 (original) having the [monochrome 128x64 LCD's](https://github.com/classicrocker883/MRiscoCProUI/assets/18502096/f48ffc6b-2f51-42b7-9e79-7a541ac17877) can be made available. This is a **universal firmware** that can be used in both RET6 and RCT6 STM32FX chips that have 256k or 512k Flash memory. The wiki pages are a supplement to already existing guides.
 
 ## Main topics
  - [How to install the firmware](https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-install-the-firmware)
