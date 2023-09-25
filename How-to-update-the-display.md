@@ -1,28 +1,25 @@
 ## Do I need to update my LCD configuration?
-If you have used Alex's firmware and used a *DWIN_SET* to update your display, you **may NOT need to update the display to use this firmware**.
+For Ender-3 V2/S1, or if you have used Alex's firmware for Aquila, and used a *DWIN_SET* to update your display, you **may NOT need to update the display to use this firmware**. However, since the **2023-September** release, the *DWIN_SET* has been updated and includes extra ICON's. So, it is recommended to reflash the LCD display.
 
 Some features, such as G-code preview, need updated firmware to work on some DACAI and TJC displays. Custom icon assets such as Giadej icon set are only supported by DWIN and DACAI displays.
 
-For Ender-3 V2/S1 - if you have the stock icons and display assets, you **may NOT need to update the display to use this firmware**. Creality currently provides several types of display units with its Ender-3 V2/S1 printers:
-
 ---
 ## How to install
-1. Get an µSD card of 8GB or less.
-1. Format the µSD card MBR, FAT32 and with a 4 KB sector size
+1. Get an Micro SD card of 8GB or less.
+1. Format the SD card to FAT32 and with a 4096/4KB sector allocation size
 1. Copy the `DWIN_SET`(DWIN), `private`(DACAI) or `TJC_SET` (TJC) folder in the Root of SD
-<br>(For Voxelab Aquila, you may choose one of several sets, just rename it to `DWIN_SET`)
+<br>
+<sup>(For Voxelab Aquila, you may choose one of several sets, just rename it to `DWIN_SET`)</sup>
 1. Turn off your printer
-1. Disconnect and disassembly the screen unit
-1. Install the µSD card into the slot of the screen unit
+1. Disconnect and disassemble the screen unit
+1. Install the SD card into the slot of the screen unit
 1. Reconnect the screen to the printer
 1. Turn on the printer and wait for the display to change color from blue to
-  orange
-1. Verify that the screen assets were updated
-1. Turn off the printer and remove the µSD card from the screen unit
-1. Reassembly the screen unit  
+  red/orange
+1. Turn off the printer, remove the SD card, and reassemble the screen unit  
   
-If you weren't able to update the display, verify the format of the µSD Card
-(MBR, FAT32 and allocation unit of 4096 bytes) and the CRC of the files.
+If you weren't able to update the display, verify the format of the SD Card
+(FAT32 and allocation unit of 4096 bytes) and the CRC of the files.
   
 <img src="https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/2023-August/display%20assets/DWIN_SET-folder.jpg" height="350" />  
 <br>
