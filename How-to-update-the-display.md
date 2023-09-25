@@ -59,5 +59,6 @@ Initially unsupported due to incompatibilities with QR-codes (removed in latest 
 [![SYNWIT2R](https://user-images.githubusercontent.com/2745567/209407402-25053f01-6a5d-4c76-90c8-da5aec43100c.png)](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/display%20assets/displays/SYNWIT2.jpg)
 
 **TJC display**
-Currently this display needs a [special compile](https://github.com/mriscoc/Special_Configurations/releases/tag/tjc) to show leveling numeric data in the mesh viewer and some displays need [updated firmware to enable G-code preview](https://github.com/classicrocker883/MRiscoCProUI/blob/2023-August/display%20assets/tjc_update.zip?raw=true), 
+Currently this display needs a [special compile](https://github.com/mriscoc/Special_Configurations/releases/tag/tjc) to show leveling numeric data in the mesh viewer and some displays need [updated firmware to enable G-code preview](https://github.com/classicrocker883/MRiscoCProUI/blob/2023-August/display%20assets/tjc_update.zip?raw=true).
+
 [![TJC](https://user-images.githubusercontent.com/2745567/206931166-24185525-e377-472e-9bed-37a39aab24fb.jpg)](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/2023-August/display%20assets/displays/TJC.jpg)
