@@ -31,7 +31,7 @@ If you weren't able to update the display, verify the format of the µSD Card
 
 ## [For Stock display firmware](https://github.com/classicrocker883/MRiscoCProUI/tree/2023-August/display%20assets/stock)  
 
-<a href=https://github.com/classicrocker883/MRiscoCProUI/tree/2023-August/display%20assets/stock><img src="https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/2023-August/display%20assets/stock/preview1.jpg" height="400" /></a>  
+<a href=https://github.com/classicrocker883/MRiscoCProUI/tree/2023-August/display%20assets/stock><img src="https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/2023-August/display%20assets/Creality%20Display%20Firmware/preview1.jpg" height="400" /></a>  
   
 <br>
   
