@@ -1,4 +1,4 @@
-This is only a general suggestion; the exact parameters depend on your hardware setup and preferences. These scripts assume a standard Aquila / Ender 3 V2/S1 with a bed of 220x220 mm or similar.
+#### This is only a general suggestion; the exact parameters depend on your hardware setup and preferences. These scripts assume a standard Aquila / Ender 3 V2/S1 with a bed of 220x220 mm or similar.
 
 <blockquote>
 <p><span class="color-fg-accent"><svg class="octicon octicon-info mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg><span style="font-size:115%"><b>Note 1</b>:</span></span> To enable the leveling system, a valid mesh must be loaded into memory. Verify if you have a valid mesh in memory by opening the mesh viewer.</p>
@@ -91,25 +91,14 @@ M84 ; disable motors
 ```
 
 ## Optional
-For run a mesh leveling on each print replace the lines:
+### For using mesh leveling on each print
+
+To load a saved valid mesh, use:
 ```gcode
-G28 ; home all
-M420 S1 Z2; Use a mesh leveling up to 2mm (a valid mesh must be loaded into RAM);
+G28 ; Home all
+M420 S1 L0 Z5; Activate (S1). (optional): Load mesh from slot 0 (L0). Fade Height of 5mm (Z5)
 ```
-For non UBL version with:
-```gcode
-G28 ; home all
-G29 ; Run mesh leveling on every print
-C108 ; Close the mesh viewer (optional)
-```
-## UBL
-For load the mesh leveling in UBL, use:
-```gcode
-G28 ; home all
-G29 L0 ; Load mesh from slot 0 (or use any other previously saved slot)
-G29 A ; Activate UBL
-```
-For run a UBL mesh leveling on each print:
+To build a mesh before each print, use:
 ```gcode
 G29 P1 ; Home automatically and run mesh leveling on every print
 C108 ; Close the mesh viewer (optional)
