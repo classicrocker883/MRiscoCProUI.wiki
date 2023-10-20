@@ -10,10 +10,6 @@ In [**UBL**](https://github.com/classicrocker883/MRiscoCProUI/wiki/UBL-versions)
 
 If a valid mesh was previously saved in slot 0 in EEPROM, it is loaded into memory at power on. After updating the firmware, load your previously UBL mesh, and save again in mesh slot, then save EEPROM configuration, if you do not save the slot the printer will not know what slot autoload after rebooting. You can activate the leveling system and use that mesh by using `G29 A` or `M420 S1`.
 
-![Mesh leveling menu](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/mesh-leveling-1.jpg)
-![Mesh leveling menu](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/mesh-leveling-2.jpg)
-![Mesh leveling menu](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/mesh-leveling-3.jpg)
-
 When a valid mesh leveling is loaded and activated, you will see the z-offset icon change as in this video:
 
 [![image](https://user-images.githubusercontent.com/2745567/225433509-79ace4dc-9327-4a7b-b40b-c9080885d1dc.png)](https://user-images.githubusercontent.com/2745567/210678467-308f3f9c-9c05-4ef8-8824-d4e48a072bc0.mp4)
