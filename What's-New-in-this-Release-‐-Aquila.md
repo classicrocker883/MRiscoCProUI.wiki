@@ -27,7 +27,7 @@ Templates:
 
 <br>
 <p>This is a <b>universal firmware</b> that has been optimized and enhanced for both the Voxelab Aquila and Creality Ender-3 V2/S1.
-This is based on <a href="https://github.com/mriscoc/Ender3V2S1/">MriscoC's Professional Firmware for the Creality Ender-3 V2/S1</a>. This build release is for the LCD color displays of <b>Voxelab Aquila</b> or similar variant. If you are using a <b>Creality</b> brand screen or experience the encoder knob direction backwards, you can try the <i>-TJC</i> version.</p>
+This is based on <a href="https://github.com/mriscoc/Ender3V2S1/">MriscoC's Professional Firmware for the Creality Ender-3 V2/S1</a>. This particular build release is for the LCD color displays of <b>Voxelab Aquila</b> or similar variant. If you are using a <b>Creality</b> brand screen or experience the encoder knob direction backwards, you can try the <i>-TJC</i> version</p>
 <br>
 <p>To update the firmware, choose the file ending in <i>.bin</i> and place it in your SD card:
 
