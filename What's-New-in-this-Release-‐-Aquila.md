@@ -28,8 +28,8 @@ Templates:
 <sup>(You may need to rename the file if reinstalling or if it doesn't flash the first time)</sup>
 
 - For an <b>Aquila</b> board, put it inside a folder named "<i>firmware</i>"
-- For a <b>Creality</b> board, put it in the root folder of the drive
-<sup>Or *unless* otherwise specified</sup> 
+- For a <b>Creality</b> board, put it in the root folder of the drive<br>
+<sup>Or *unless* otherwise specified</sup>
 </body>
 </html>
 <p>To use <i>this</i> version, you must* <a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-update-the-display">update</a> the <b>DWIN_SET</b> to the LCD screen. New ICON's have been added, and others were remastered.</p>
@@ -136,7 +136,7 @@ Not much has been changed since last release; Misc. fixes and formatting, merges
 <li><a href="https://github.com/MarlinFirmware/Marlin/pull/26035">Always use ISR for BABYSTEPPING</a></li>
 <li><a href="https://github.com/MarlinFirmware/Marlin/pull/26033">Ensure BLTouch deploy in HS Mode</a></li>
 <li><a href="https://github.com/MarlinFirmware/Marlin/pull/24390">MString helper class</a></li>
-<li>Tramming Wizard starts a bit better</li>
+<li>Tramming Wizard starts a bit better, fixed mesh viewer values (were limited to 0.20)</li>
 <li>Mesh insets now save after restarting</li>
 <li>Runout icon indicator over the Extruder flow dashboard icon</li>
 <li>Dashboard Speed percentage also flashes speed in mm/s intermittently</li>
@@ -163,7 +163,7 @@ Not much has been changed since last release; Misc. fixes and formatting, merges
 <li>Added <b>Creality CV laser module support</b> with automatic file type detection</li>
 </ul>
 <blockquote>
-<p><span class="color-fg-accent"><svg class="octicon octicon-info mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg><span style="font-size:115%"><b>Note 1</b>:</span></span> Due to lack of flash memory space in the Aquila's GD32/N32|F103<b>RC</b>T6 some features had to be disabled in the ProUI of <b>UBL</b> and <b>BLT</b> versions, including, but not limited to:</p>
+<p><span class="color-fg-accent"><svg class="octicon octicon-info mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg><span style="font-size:115%"><b>Note 1</b>:</span></span> Due to lack of flash memory space in the Aquila's GD32/N32|F103<b>RC</b>T6, some features had to be disabled in the ProUI of <b>UBL</b> and <b>BLT</b> versions, including, but not limited to:</p>
 
 <dl>
 
@@ -211,9 +211,9 @@ Not much has been changed since last release; Misc. fixes and formatting, merges
 <br>
 <p><a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-install-the-firmware">How to install the firmware</a></p>
 <br>
-This is a <b>universal firmware</b> that has been optimized and enhanced for both the Voxelab Aquila and Creality Ender 3 V2/S1. This firmware has also been developed to include support for <b>HC32F460</b> chips (aka <b>H32</b>) which is included in some Aquila X2 and C2 models.<br>
-(However, it should be noted that it may not <i>yet</i> be fully available for "<b>H32</b>" labeled printers having the monochrome <big>
-12864</big> LCD screens).
+This is a <b>universal firmware</b> that has been optimized and enhanced for both the Voxelab Aquila and Creality Ender-3 V2/S1. This firmware has also been developed to include support for <b>HC32F460</b> chips (aka <b>H32</b>) which is included in some Aquila X2 and C2 models.<br>
+(However, it should be noted that it may not <i>yet</i> be fully available for "<b>H32</b>" labeled printers having the monochrome <b>
+12864</b> LCD screens).
 <br>
 <dt>***</dt>
 
@@ -227,7 +227,7 @@ The newer colorful one has a more rainbow like characteristic</p></p>
 <h2>Versions</h2>
 <ul>
 <li><b>[ _Default-NP ]</b>: Use if you have a near stock machine</li><sup>Default No Probe</sup>
-<li><b>[ _MM ]</b>: Create a bed mesh without an auto bed probe. Recommended over Default-NP</li><sup><a href="https://marlinfw.org/docs/gcode/G029-mbl.html" rel="nofollow">Manual Mesh Bed Leveling</a></sup>
+<li><b>[ _MM ]</b>: Create a bed mesh without an auto bed probe</li><sup><a href="https://marlinfw.org/docs/gcode/G029-mbl.html" rel="nofollow">Manual Mesh Bed Leveling</a></sup>
 <li><b>[ _BLT ]</b>: Use if you have a CR/3D/BL-Touch level sensor installed.</li><sup><a href="https://marlinfw.org/docs/features/auto_bed_leveling.html" rel="nofollow">Bilinear Auto Bed Leveling</a></sup>
 <li><b>[ _UBL ]</b>: Similar to both MM and BLT - with more options. Recommended over BLT</li><sup><a href="https://marlinfw.org/docs/features/unified_bed_leveling.html" rel="nofollow">Unified Bed Leveling</a></sup>
 </ul>
