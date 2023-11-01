@@ -76,6 +76,9 @@ Go to **[Slicer Gcode Scripts](https://github.com/classicrocker883/MRiscoCProUI/
 Not much has been changed since last release; Misc. fixes and formatting, merges with Marlin which - more or less - just rearranged the code and optimizing the firmware, but not necessarily to a noticeable extent.
 </h4>
 <ul>
+<li>🧑‍💻 <a href="https://github.com/MarlinFirmware/Marlin/pull/26374">Improve POSTMORTEM_DEBUGGING</a></li>
+<li>🌐 <a href="https://github.com/MarlinFirmware/Marlin/pull/26378">Fix long Italian string</a></li>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/26381">Fix MarlinUI UTF-8 chars</a></li>
 <li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/26266">Move Debug menu down</a></li>
 <li>🧑‍💻 <a href="https://github.com/MarlinFirmware/Marlin/pull/26264">Update .editorconfig settings</a></li>
 <li>🌐 <a href="https://github.com/MarlinFirmware/Marlin/pull/26208">Update Italian language</a></li>
