@@ -160,6 +160,16 @@ Not much has been changed since last release; Misc. fixes and formatting, merges
 <li>TJC support to enable preview and grid mesh viewer</li>
 <li>Added <b>Creality CV laser module support</b> with automatic file type detection</li>
 </ul>
+</body>
+</html>
+
+> [!NOTE]
+The follow may apply to you if the mainboard chip supports 256KB max **and** firmware is *-ProUI*  
+This may **NOT** apply to *-NoPro*
+
+
+<html>
+<body>
 <blockquote>
 <p><span class="color-fg-accent"><svg class="octicon octicon-info mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg><span style="font-size:115%"><b>Note 1</b>:</span></span> Due to lack of flash memory space in the MCU's STM32F103<b>RC</b>T6, some features had to be disabled in the ProUI of <b>UBL</b> and <b>BLT</b> versions, including, but not limited to:</p>
 
