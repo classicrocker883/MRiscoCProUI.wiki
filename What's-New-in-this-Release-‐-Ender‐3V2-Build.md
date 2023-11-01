@@ -10,32 +10,45 @@ Templates:
 
 <html>
 <body>
-<h1 align="center">AUGUST 2023</h1>
+<h1 align="center">OCTOBER 2023 Rev.3</h1>
 <p><a style="float:right" target="_blank"rel="noopener noreferrer nofollow"><img src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/main.jpg" width="270" height="480" align="right" style="max-width: 100%;"></a></p>
 <h4 align="center">Continually updating with Marlin <b><a href="https://github.com/MarlinFirmware/Marlin">bugfix-2.1.x</a></b></h4>
 <h2 align="center">What's new in this release</h2>
-<h3 align="center">Version: <b>2.1.3d-2d-ender3</b></h3>
+<h3 align="center">Version: <b>2.1.3e-2-ender3-3</b></h3>
 <br>
+<p>BTT SKR Mini E3 <i>V3</i> / <i>V2</i> / <i>V3.0.1</i> finally supported for ProUI - (4.3" Stock Aquila/Ender-3V2 Color LCD)<br>
+<sup>*<i>Please Request firmware files to be made if you have an Ender-3V2 LCD, otherwise they are available for the <a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3e-2-3">Aquila</a></i></sup><br>
+<sup>If you have a TFT or <b>other</b> display, you can request firmware *<i>.bin</i> files to be made, or compile your own</sup></p>
 <p>This firmware is based on <a href="https://github.com/mriscoc/Ender3V2S1/">MriscoC's Professional Firmware for the Creality Ender-3 V2/S1</a>. This build release is for the LCD color displays of <b>Creality Ender-3 V2/S1</b> or similar variant. If you are using a <b>Voxelab</b> brand screen or experience the encoder knob direction backwards:
 
 
-- Use the <a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3d-2d">Aquila build here</a>. </p>
+- Use the <a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3e-2-3">Aquila build here</a>. </p>
 <p>To update the firmware, choose the file ending in <i>.bin</i> and place it in your SD card:
 
-<sup>(No need to rename the file, unless reinstalling or if it doesn't flash the first time)
+<sup>(You may need to rename the file if reinstalling or if it doesn't flash the first time)</sup>
 
-- For an <b>Aquila</b> board, put it inside a folder named "<i>firmware</i>"
-- For a <b>Creality</b> board, put it in the root folder of the drive
-<sup>Or *unless* otherwise specified</sup> 
-<br>
+- For a <b>Creality</b> board, put it in the root folder of the drive<br>
+<sup>Or *unless* otherwise specified</sup>
 </body>
 </html>
+<p>To use <i>this</i> version, you must* <a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-update-the-display">update</a> the <b>DWIN_SET</b> to the LCD screen. New ICON's have been added, and others were remastered.</p>
+
+1. Choose a <b>DWIN_SET</b> from the "display assets" folder
+2. Copy it to the root of an SD card
+3. Remove the name in ( ) from the folder
+<sup> e.g. "DWIN_SET (Original)" => "DWIN_SET"</sup> 
+4. Open the back of the LCD, insert the card
+5. Turn on power, wait until the screen goes Blue to Red
+6. Turn off, remove card. Good to go!
+
+<p>* <i>technically you don't have to reflash the new DWIN_SET, but some ICON's will be missing if you do not.</i></p>
+<br>
 
 ### Please be aware of the following:  
 If you have Gcode Preview Thumbnails enabled, you may run into [this issue](https://github.com/classicrocker883/MRiscoCProUI/issues/64) where after viewing a thumbnail 2 or more times it may freeze and reboot. Until there is a permanent fix, a temporary workaround around is as follows:
 >
 >   1. Disable Gcode Preview in Control/Advanced Settings  
->   OR
+>    -OR-
 >   2. Enter another folder/directory or open a file without an available thumbnail and go back to the file you wish to preview.
 
 While using **_BLT-** or **_MM-** versions, if you encounter the bed Mesh not saving... 
@@ -45,7 +58,7 @@ While using **_BLT-** or **_MM-** versions, if you encounter the bed Mesh not sa
 >   2. Save Mesh
 >   3. After any time you Power Off and Power On -->
 >   3a. Go to Control/Advanced Settings/Load Settings  
->   OR
+>    -OR-
 >   3b. Load this into your Start Gcode
 
 >     G28 ; Home
@@ -53,6 +66,8 @@ While using **_BLT-** or **_MM-** versions, if you encounter the bed Mesh not sa
 >     M420 S1 ; Pull your mesh bed level
 >     ;(Remaining Gcode / Start Print)>>>
 
+If you experience _[this issue](https://github.com/mriscoc/Ender3V2S1/wiki/Slicer-G-code-Scripts)_ as it starts printing --> **Mesh leveling data is drawing over the printing screen**  
+Go to **[Slicer Gcode Scripts](https://github.com/classicrocker883/MRiscoCProUI/wiki/Slicer-G-code-Scripts)**
 <html>
 <body>
 <br>
@@ -60,6 +75,46 @@ While using **_BLT-** or **_MM-** versions, if you encounter the bed Mesh not sa
 Not much has been changed since last release; Misc. fixes and formatting, merges with Marlin which - more or less - just rearranged the code and optimizing the firmware, but not necessarily to a noticeable extent.
 </h4>
 <ul>
+<li>🧑‍💻 <a href="https://github.com/MarlinFirmware/Marlin/pull/26374">Improve POSTMORTEM_DEBUGGING</a></li>
+<li>🌐 <a href="https://github.com/MarlinFirmware/Marlin/pull/26378">Fix long Italian string</a></li>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/26381">Fix MarlinUI UTF-8 chars</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/26266">Move Debug menu down</a></li>
+<li>🧑‍💻 <a href="https://github.com/MarlinFirmware/Marlin/pull/26264">Update .editorconfig settings</a></li>
+<li>🌐 <a href="https://github.com/MarlinFirmware/Marlin/pull/26208">Update Italian language</a></li>
+<li>⚡️ <a href="https://github.com/MarlinFirmware/Marlin/pull/26153">Faster COMPACT_MARLIN_BOOT_LOGO (rle16)</a></li>
+<li>🔥 <a href="https://github.com/MarlinFirmware/Marlin/pull/26198">Automatic minimum planner junction speed</a></li>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/26167">Fix Input Shaping max_isr_rate with Distinct E factors</a></li>
+<li>Added Support for BTT SKR Mini E3 V2.0 / V3.0 / V3.0.1</li>
+<li>Misc. probe opts</li>
+<li>GCode => G-Code</li>
+<li>FxdTiCtrl => FTMotion</li>
+<li>Macro comments</li>
+<li><a href="https://github.com/MarlinFirmware/Marlin/pull/26127">Nonlinear Extrusion Control (M592)</a></li>
+<li><a href="https://github.com/classicrocker883/MRiscoCProUI/issues/77">Fix LCD Backlight Timeout and Encoder Tick menu interfere with each other</a></li>
+<li><a href="https://github.com/MarlinFirmware/Marlin/pull/26237">Fix tool-change E prime</a></li>
+<li><a href="https://github.com/MarlinFirmware/Marlin/pull/26303">More angles for 2x Servo Switching Nozzle</a></li>
+<li><a href="https://github.com/MarlinFirmware/Marlin/pull/26332">Patches for MSC SD</a></li>
+<li>Update dev scripts</li>
+<li>Serial warning followup</li>
+<li><a href="https://github.com/MarlinFirmware/Marlin/pull/26249">Specify LPC toolchain 1.100301.220327</a></li>
+<li><a href="https://github.com/MarlinFirmware/Marlin/pull/26327">CI test for STM32G0</a></li>
+<li><a href="https://github.com/MarlinFirmware/Marlin/pull/26299">Fix G33 output</a></li>
+<li>Move some config options</li>
+<li><a href="https://github.com/MarlinFirmware/Marlin/pull/26310">No TMC_HOME_PHASE on tandem steppers</a></li>
+<li>misc. formatting, grid condition</li>
+<li><a href="https://github.com/MarlinFirmware/Marlin/pull/26300">Tweak an 'if' block</a></li>
+<li><a href="https://github.com/MarlinFirmware/Marlin/pull/26326">Fix Endstop Test debug menu</a></li>
+<li><s>Remove extraneous 'inline'</s><i> Reverted</i></li>
+<li><a href="https://github.com/MarlinFirmware/Marlin/pull/26306">Warning alerts for non-fatal errors</a></li>
+<li>Update config sections</li>
+<li>Some settings units</li>
+<li><a href="https://github.com/MarlinFirmware/Marlin/pull/26223">Fix SanityCheck typo</a></li>
+<li><a href="https://github.com/MarlinFirmware/Marlin/pull/26253">Temp report precision option</a></li>
+<li><a href="https://github.com/MarlinFirmware/Marlin/pull/26255">More precision in G30 output</a></li>
+<li><a href="https://github.com/MarlinFirmware/Marlin/pull/26254[">Use SERIAL_FLOAT_PRECISION for SERIAL_ECHO(float)</a></li>
+<li>Rearranged ICON's, added new ones, remastered old ones.</li>
+<li>Allow arbitrary BLOCK_BUFFER_SIZE</li>
+<li><a href="https://github.com/MarlinFirmware/Marlin/pull/26164">Avoid LCD messages starting with "Error:"</a></li>
 <li><a href="https://github.com/MarlinFirmware/Marlin/pull/26170">Fixes for G2/G3 arcs</a></li>
 <li><a href="https://github.com/MarlinFirmware/Marlin/pull/26177">Fixes for ProUI, build rename</a></li>
 <li><a href="https://github.com/MarlinFirmware/Marlin/pull/26130">Reversible file alpha sorting</a></li>
@@ -106,7 +161,7 @@ Not much has been changed since last release; Misc. fixes and formatting, merges
 <li>Added <b>Creality CV laser module support</b> with automatic file type detection</li>
 </ul>
 <blockquote>
-<p><span class="color-fg-accent"><svg class="octicon octicon-info mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg><span style="font-size:115%">Note 1:</span></span> Due to lack of flash memory space in the some MCU's STM32F103<b>RC</b>T6 some features had to be disabled in the ProUI of <b>UBL</b> and <b>BLT</b> versions, including, but not limited to:</p>
+<p><span class="color-fg-accent"><svg class="octicon octicon-info mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg><span style="font-size:115%"><b>Note 1</b>:</span></span> Due to lack of flash memory space in the MCU's STM32F103<b>RC</b>T6, some features had to be disabled in the ProUI of <b>UBL</b> and <b>BLT</b> versions, including, but not limited to:</p>
 
 <dl>
 
@@ -149,10 +204,10 @@ Not much has been changed since last release; Misc. fixes and formatting, merges
 </blockquote>
 <br>
 <blockquote>
-<p><span class="color-fg-accent"><svg class="octicon octicon-info mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg><span style="font-size:115%">Note 2:</span></span> The latest releases are promoting UBL versions over ABL (BLT - BL Touch), but ABL/BLT versions will be available. MPC autotune is available for the hot-end as a replacement to PID autotune.</p>
+<p><span class="color-fg-accent"><svg class="octicon octicon-info mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg><span style="font-size:115%"><b>Note 2</b>:</span></span> The latest releases are promoting UBL versions over ABL (BLT - BL Touch), but ABL/BLT versions will be available. MPC autotune is available for the hot-end as a replacement to PID autotune.</p>
 </blockquote>
 <br>
-<p><a href="https://github.com/mriscoc/Ender3V2S1/wiki/How-to-install-the-firmware">How to install the firmware</a></p>
+<p><a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-install-the-firmware">How to install the firmware</a></p>
 <br>
 This is a <b>universal firmware</b> that has been optimized and enhanced for both the Voxelab Aquila and Creality Ender-3 V2/S1.
 <br>
@@ -170,7 +225,7 @@ The newer colorful one has a more rainbow like characteristic</p></p>
 <li><b>[ _Default-NP ]</b>: Use if you have a near stock machine</li><sup>Default No Probe</sup>
 <li><b>[ _MM ]</b>: Create a bed mesh without an auto bed probe</li><sup><a href="https://marlinfw.org/docs/gcode/G029-mbl.html" rel="nofollow">Manual Mesh Bed Leveling</a></sup>
 <li><b>[ _BLT ]</b>: Use if you have a CR/3D/BL-Touch level sensor installed.</li><sup><a href="https://marlinfw.org/docs/features/auto_bed_leveling.html" rel="nofollow">Bilinear Auto Bed Leveling</a></sup>
-<li><b>[ _UBL ]</b>: Similar to both MM and BLT - with more options and the ability to view the mesh</li><sup><a href="https://marlinfw.org/docs/features/unified_bed_leveling.html" rel="nofollow">Unified Bed Leveling</a></sup>
+<li><b>[ _UBL ]</b>: Similar to both MM and BLT - with more options. Recommended over BLT</li><sup><a href="https://marlinfw.org/docs/features/unified_bed_leveling.html" rel="nofollow">Unified Bed Leveling</a></sup>
 </ul>
 <p>You can download the firmware's <b>latest files</b> from the <i>Assets</i> at the bottom of<br>
 the <b><a href="https://github.com/classicrocker883/MRiscoCProUI/releases/latest">release page</a></b>.<br>
@@ -187,11 +242,11 @@ the <b><a href="https://github.com/classicrocker883/MRiscoCProUI/releases/latest
 <ul>
 <li>[ -ProUI ]<br> | ProUI | (ProUI <b>ENABLED</b>)<dt>Toolbar, Gcode model preview, and other special features and options</dt></li>
 <li>[ -NoPro ]<br> | No ProUI | (ProUI <b>DISABLED</b>)<dt>Does not have features listed</dt></li>
-<li>[ -IS ]<br> | Input Shaping | <i>Only</i> if you have means to do the initial calibration
-<dt>(Requires a special breakout board)</dt></li>
+<li>[ -IS ]<br> | Input Shaping | <i>Only</i> if you mean to do the initial calibration
+<dt>(May require a special breakout board, more information below)</dt></li>
 <li>[ -MPC ]<br> | MPC Autotune | (replaces <b>PID</b> for hotend)</li>
 </ul>
-*Reminder: Do not use `Input Shaping` (file ending with <i>-IS</i>) if you <b>do not</b> have the necessary devices for calibration. Prints will be effected.
+*Reminder: Do not use `Input Shaping` (file ending with <i>-IS</i>) <b>unless</b> you do the necessary calibration. Prints will be effected.
 <br>
 <h3>Related Information</h3>
 <ul>
@@ -200,6 +255,13 @@ the <b><a href="https://github.com/classicrocker883/MRiscoCProUI/releases/latest
 <li>MPC is enabled in firmware files containing "<i>-MPC</i>"<dd><a href="https://marlinfw.org/docs/features/model_predictive_control.html">Model Predictive Temperature Control</a></dd></li>
 <dt>MPC has proven to be a better algorithm for keeping the nozzle temperature stable, and is also very useful for high power heaters. It does take some getting used to how it works if you are unfamiliar with it. It's recommended for advanced users, so stick to the default PID versions, especially if your printer is relatively stock</dt>
 </ul>
+<sub>How to calibrate <b>Input Shaping</b> <i>without</i> extra hardware</sub>
+ 
+[Teaching Tech - Input Shaping: Step by Step guide](https://youtu.be/7VLuz3hReYw)
+
+[Chris' Basement - Marlin Input Shaper](https://youtu.be/6zMNwiJX2CQ)
+
+[How to setup Input Shaping](https://youtu.be/1-E-HsOIu3U)
 <br>
 <h1>Firmware features</h1>
 <ul>
@@ -294,8 +356,8 @@ the <b><a href="https://github.com/classicrocker883/MRiscoCProUI/releases/latest
 <li>Creality V<b>4.2.2</b></li>
 <li>Creality V<b>4.2.7</b></li>
 <dd><sup>STM32F103RET6</sup><sub> *some versions may not fit into RCT6</sub></dd>
-<li>BTT SKR Mini E3 <sub><b>V3</b></sub> / <sub><b>V2</b></sub></li>
-<dd><sup>STM32F401RC / STM32G0B1RE / STM32F103RE</sup></dd>
+<li>BTT SKR Mini E3 <sub><b>V3</b></sub> / <sub><b>V2</b></sub> / <sub><b>V3.0.1</b></sub></li>
+<dd><sup>STM32G0B1RE / STM32F103RC / STM32F401RC</sup></dd>
 </ul>
 </body>
 </html>
@@ -315,7 +377,7 @@ the <b><a href="https://github.com/classicrocker883/MRiscoCProUI/releases/latest
 <dd><sup><u>Ender-3 / Pro</u></sup></dd>
 </ul>
 <br>
-<p>Firmware files not yet posted under <b>Assets</b> may be available at a later time. <br>Feel free to make a request for anything specific.</p><p><em> You can still use this source code to compile firmware for other printers, but they will not be able to use the Professional User Interface.
+<p>Firmware files not yet posted under <b>Assets</b> may be available at a later time. <br>Feel free to make a request for anything specific.</p><p><em> You can still use this source code to compile firmware for other printers, but they will not be able to use the Professional User Interface without the specific LCD screen. In that case, you rather use the most current Marlin source code.
 You may also modify your printer to meet these requirements</em>.</p>
 <br>
 <h2>Precompiled firmware</h2>
