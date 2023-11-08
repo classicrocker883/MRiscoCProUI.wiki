@@ -10,11 +10,11 @@ Templates:
 
 <html>
 <body>
-<h1 align="center">OCTOBER 2023 Rev.3</h1>
+<h1 align="center">NOVEMBER 2023</h1>
 <p><a style="float:right" target="_blank"rel="noopener noreferrer nofollow"><img src="https://user-images.githubusercontent.com/18502096/197379769-0ee09e3b-e637-4353-ac5a-e0090256df47.jpg" width="270" height="480" align="right" style="max-width: 100%;"></a></p>
 <h4 align="center">Continually updating with Marlin <b><a href="https://github.com/MarlinFirmware/Marlin">bugfix-2.1.x</a></b></h4>
 <h2 align="center">What's new in this release</h2>
-<h3 align="center">Version: <b>2.1.3e-2-3</b></h3>
+<h3 align="center">Version: <b>2.1.3e-3</b></h3>
 <h4 align="center" ><a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3e-HC32-2">**Currently working fully, HC32 Build linked here**</a></h4>
 <sup>(However, it should be noted that it may not <i>yet</i> be fully available for "<b>H32</b>" labeled printers having the monochrome <b>
 12864</b> LCD screens)</sup>
@@ -51,11 +51,7 @@ This is based on <a href="https://github.com/mriscoc/Ender3V2S1/">MriscoC's Prof
 <br>
 
 ### Please be aware of the following:  
-If you have Gcode Preview Thumbnails enabled, you may run into [this issue](https://github.com/classicrocker883/MRiscoCProUI/issues/64) where after viewing a thumbnail 2 or more times it may freeze and reboot. Until there is a permanent fix, a temporary workaround around is as follows:
->
->   1. Disable Gcode Preview in Control/Advanced Settings  
->    -OR-
->   2. Enter another folder/directory or open a file without an available thumbnail and go back to the file you wish to preview.
+Previous [Gcode Preview Thumbnails issue](https://github.com/classicrocker883/MRiscoCProUI/issues/64) has been FIXED! Thank you @Nazar78 for your help.
 
 While using **_BLT-** or **_MM-** versions, if you encounter the bed Mesh not saving... 
 [This workaround](https://github.com/classicrocker883/MRiscoCProUI/issues/41#issuecomment-1600065609) resolves the issue without having to redo the mesh again.
@@ -81,6 +77,13 @@ Go to **[Slicer Gcode Scripts](https://github.com/classicrocker883/MRiscoCProUI/
 Not much has been changed since last release; Misc. fixes and formatting, merges with Marlin which - more or less - just rearranged the code and optimizing the firmware, but not necessarily to a noticeable extent.
 </h4>
 <ul>
+<li>Change Runout Sensor Endstop Diag. to show "PRESENT" instead of "TRIGGERED"</a></li>
+<li><a href="https://github.com/classicrocker883/MRiscoCProUI/pull/84">Fixes #64 [BUG] Crash and reboot after second time gcode preview</a></li>
+<li>🧑‍💻 Use FLT_MAX for HUGE_VALF</a></li>
+<li>🔨 Fix test of env['PROGNAME']</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/26267">Probe XY Offset value limits</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/26392">Fix Backlash Compensation layer shift</a></li>
+<li>🔨 Minor schema.py updates</a></li>
 <li>🧑‍💻 <a href="https://github.com/MarlinFirmware/Marlin/pull/26374">Improve POSTMORTEM_DEBUGGING</a></li>
 <li>🌐 <a href="https://github.com/MarlinFirmware/Marlin/pull/26378">Fix long Italian string</a></li>
 <li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/26381">Fix MarlinUI UTF-8 chars</a></li>
@@ -333,7 +336,7 @@ The newer colorful one has a more rainbow like characteristic</p>
 <br>
 <p><a target="_blank" rel="noopener noreferrer nofollow" href="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/New-beta.gif"><img src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/New-beta.gif" alt="latest release" style="max-width: 100%;"></a></p>
 <br>
-<p><strong>Select Color Menu</strong><br><a target="_blank" rel="noopener noreferrer nofollow" href="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/themes/Select_Colors.jpg"><img src="https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/2023-October/themes/Select_Colors.jpg" width="270" height="480" style="max-width: 100%;"></a></p>
+<p><strong>Select Color Menu</strong><br><a target="_blank" rel="noopener noreferrer nofollow" href="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/themes/Select_Colors.jpg"><img src="https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/2023-November/themes/Select_Colors.jpg" width="270" height="480" style="max-width: 100%;"></a></p>
 <br>
 <p><strong>Octoprint bed visualizer support</strong><br>
 <a target="_blank" rel="noopener noreferrer nofollow" href="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/Bed-visualizer.png"><img src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/Bed-visualizer.png" width="350" height="225" style="max-width: 100%;"></a></p>
