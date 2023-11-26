@@ -10,11 +10,12 @@ Templates:
 
 <html>
 <body>
-<h1 align="center">OCTOBER 2023 Rev.3</h1>
+<h1 align="center">NOVEMBER 2023 Rev.1</h1>
 <p><a style="float:right" target="_blank"rel="noopener noreferrer nofollow"><img src="https://user-images.githubusercontent.com/18502096/197379769-0ee09e3b-e637-4353-ac5a-e0090256df47.jpg" width="270" height="480" align="right" style="max-width: 100%;"></a></p>
 <h4 align="center">Continually updating with Marlin <b><a href="https://github.com/MarlinFirmware/Marlin">bugfix-2.1.x</a></b></h4>
 <h2 align="center">What's new in this release</h2>
-<h3 align="center">Version: <b>2.1.3e-HC32-2-3</b></h3>
+<h3 align="center">Version: <b>2.1.3e-HC32-3-1</b></h3>
+<h3 align="center"> If you have not yet updated your <i>LCD</i> by flashing the new <i>DWIN_SET</i> (updated since: November Rev.1), please do so now!</h3>
 <h4 align="center" >**Other chip versions of Latest Build Release <a href="https://github.com/classicrocker883/MRiscoCProUI/releases">linked here</a>**</h4>
 
 </body>
@@ -36,17 +37,17 @@ The screen <b>freezes and restarts</b> when SD card is inserted. This means that
 
 <br>
 <p>This is a <b>universal firmware</b> that has been optimized and enhanced for both the Voxelab Aquila and Creality Ender-3 V2/S1.
-This is based on <a href="https://github.com/mriscoc/Ender3V2S1/">MriscoC's Professional Firmware for the Creality Ender-3 V2/S1</a>. This particular build release is for the LCD color displays of <b>Voxelab Aquila</b> or similar variant.</p>
-<p>
-- For <a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3e-HC32b">JyersUI version go here</a>. It may have less issues.</p>
-<p>
-- Use the regular <a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3e-2-1">Aquila build here</a> if you do not have an HC32 chip. </p>
+This is based on <a href="https://github.com/mriscoc/Ender3V2S1/">MriscoC's Professional Firmware for the Creality Ender-3 V2/S1</a>. This particular build release is for the LCD color displays of <b>Voxelab Aquila</b> or similar variant.
+</p>
+<p>- For <a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3e-HC32b">JyersUI version go here</a>. It may have less issues.
 <br>
+- Use the regular <a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3e-2-1">Aquila build here</a> if you <b>DO NOT</b> have an HC32 chip.
+</p>
 <p>To update the firmware, choose the file ending in <i>.bin</i> and place it in your SD card:
 
 <sup>(You may need to rename the file if reinstalling or if it doesn't flash the first time)</sup>
 
-- Put it inside a folder named "<i>firmware</i>"<br>
+- Put it inside a folder named "<i>firmware</i>"
 <sup>Or *unless* otherwise specified</sup>
 </body>
 </html>
@@ -55,7 +56,7 @@ This is based on <a href="https://github.com/mriscoc/Ender3V2S1/">MriscoC's Prof
 1. Choose a <b>DWIN_SET</b> from the "display assets" folder
 2. Copy it to the root of an SD card
 3. Remove the name in ( ) from the folder
-<sup> e.g. "DWIN_SET (Original)" => "DWIN_SET"</sup> 
+<sup> e.g. "DWIN_SET (Original)" => "DWIN_SET"</sup>
 4. Open the back of the LCD, insert the card
 5. Turn on power, wait until the screen goes Blue to Red
 6. Turn off, remove card. Good to go!
@@ -63,20 +64,16 @@ This is based on <a href="https://github.com/mriscoc/Ender3V2S1/">MriscoC's Prof
 <p>* <i>technically you don't have to reflash the new DWIN_SET, but some ICON's will be missing if you do not.</i></p>
 <br>
 
-### Please be aware of the following:  
-If you have Gcode Preview Thumbnails enabled, you may run into [this issue](https://github.com/classicrocker883/MRiscoCProUI/issues/64) where after viewing a thumbnail 2 or more times it may freeze and reboot. Until there is a permanent fix, a temporary workaround around is as follows:
->
->   1. Disable Gcode Preview in Control/Advanced Settings  
->    -OR-
->   2. Enter another folder/directory or open a file without an available thumbnail and go back to the file you wish to preview.
+### Please be aware of the following:
+Previous [Gcode Preview Thumbnails issue](https://github.com/classicrocker883/MRiscoCProUI/issues/64) has been FIXED! Thank you @Nazar78 for your help.
 
-While using **_BLT-** or **_MM-** versions, if you encounter the bed Mesh not saving... 
+While using **_BLT-** or **_MM-** versions, if you encounter the bed Mesh not saving...
 [This workaround](https://github.com/classicrocker883/MRiscoCProUI/issues/41#issuecomment-1600065609) resolves the issue without having to redo the mesh again.
 >
 >   1. Build Mesh (first time)
 >   2. Save Mesh
 >   3. After any time you Power Off and Power On -->
->   3a. Go to Control/Advanced Settings/Load Settings  
+>   3a. Go to Control/Advanced Settings/Load Settings
 >    -OR-
 >   3b. Load this into your Start Gcode
 
@@ -85,7 +82,7 @@ While using **_BLT-** or **_MM-** versions, if you encounter the bed Mesh not sa
 >     M420 S1 ; Pull your mesh bed level
 >     ;(Remaining Gcode / Start Print)>>>
 
-If you experience _[this issue](https://github.com/mriscoc/Ender3V2S1/wiki/Slicer-G-code-Scripts)_ as it starts printing --> **Mesh leveling data is drawing over the printing screen**  
+If you experience _[this issue](https://github.com/mriscoc/Ender3V2S1/wiki/Slicer-G-code-Scripts)_ as it starts printing --> **Mesh leveling data is drawing over the printing screen**
 Go to **[Slicer Gcode Scripts](https://github.com/classicrocker883/MRiscoCProUI/wiki/Slicer-G-code-Scripts)**
 <html>
 <body>
@@ -94,6 +91,43 @@ Go to **[Slicer Gcode Scripts](https://github.com/classicrocker883/MRiscoCProUI/
 Not much has been changed since last release; Misc. fixes and formatting, merges with Marlin which - more or less - just rearranged the code and optimizing the firmware, but not necessarily to a noticeable extent.
 </h4>
 <ul>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/26441">MAX Thermocouples for Heated Bed</a></li>
+<li>🧑‍💻 <a href="https://github.com/MarlinFirmware/Marlin/pull/26462">Use ftpl for item strings</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/26353">BD_SENSOR_PROBE_NO_STOP</a></li>
+<li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/26446">Configurable FR/Flow edit ranges</a></li>
+<li>🐛 Fix expand_u8str_P string substitution</li>
+<li>⚡️ Tiny string optimization</li>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/26453">Fix JyersUI/ProUI narrowing</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/26308">Fixes for ProUI popup, abort</a></li>
+<li>🌐 <a href="https://github.com/MarlinFirmware/Marlin/pull/26428">Regenerate Russian font data</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/26434">Fix, clean up ProUI</a></li>
+<sup>Color values changed to 'rgb_t' struct</sup>
+<li>🧑‍💻 <a href="https://github.com/MarlinFirmware/Marlin/pull/26450">Update pins formatter script</a></li>
+<li>🔨 Fix Ender-5 S1 env</li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/26440">Fix more MarlinUI title centering</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/26439">Fix MarlinUI axis move / UBL strings</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/26445">Minor touch calibration improvement</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/26444">Fix rotational AxisFlags</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/26438">Rotational move items</a></li>
+<li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/26344">Define MarlinUI axis moves with lists</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/26373">Creality STM32F401RC w/out bootloader</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/26410">Fix BTT SKR Mini E3 pins</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/26427">Fix legacy auto_build.py</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/26423"> Fix updated build script (#) </a></li>
+<li>🎨 <a href="https://github.com/MarlinFirmware/Marlin/pull/26426">Python ; cleanup</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/26341">BED_ANNEALING_GCODE</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/26265">Specific package versions</a></li>
+<li>🧑‍💻 <a href="https://github.com/MarlinFirmware/Marlin/pull/26367"> Fix M808 debug (#)</a></li>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/26397">Probe XY Offset followup</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/26401">G27 P3 / P4</a></li>
+<sup>Use G27 P3 - Move up Z (no X/Y), P4 - Park X/Y only (no Z)</sup>
+<li>Change Runout Sensor Endstop Diag. to show "PRESENT" instead of "TRIGGERED"</a></li>
+<li><a href="https://github.com/classicrocker883/MRiscoCProUI/pull/84">Fixes #64 [BUG] Crash and reboot after second time gcode preview</a></li>
+<li>🧑‍💻 Use FLT_MAX for HUGE_VALF</a></li>
+<li>🔨 Fix test of env['PROGNAME']</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/26267">Probe XY Offset value limits</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/26392">Fix Backlash Compensation layer shift</a></li>
+<li>🔨 Minor schema.py updates</a></li>
 <li>🧑‍💻 <a href="https://github.com/MarlinFirmware/Marlin/pull/26374">Improve POSTMORTEM_DEBUGGING</a></li>
 <li>🌐 <a href="https://github.com/MarlinFirmware/Marlin/pull/26378">Fix long Italian string</a></li>
 <li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/26381">Fix MarlinUI UTF-8 chars</a></li>
@@ -143,7 +177,7 @@ Not much has been changed since last release; Misc. fixes and formatting, merges
 <li>Fix Mesh viewer, shows Green for Negative, Red for Positive</li>
 <li><a href="https://github.com/MarlinFirmware/Marlin/pull/25340">Configurable SD card retry/timeout</a></li>
 <li><a href="https://github.com/MarlinFirmware/Marlin/pull/26142">UI Sound off/on with M300 E<0|1> T<0|1></a></li>
-<sup>Use M300 E 0/1 toggle sound, T 0/1 for encoder tick/beep</sup>
+<sup>Use M300 E 0/1 - toggle sound, T 0/1 - for encoder tick/beep</sup>
 <li><a href="https://github.com/MarlinFirmware/Marlin/pull/26141">Fix UBL probe_entire_mesh skips points</a></li>
 <li><a href="https://github.com/MarlinFirmware/Marlin/pull/25341">Option to report temperature on error</a></li>
 <li><a href="https://github.com/MarlinFirmware/Marlin/pull/25758">More endstops refactoring</a></li>
@@ -161,7 +195,7 @@ Not much has been changed since last release; Misc. fixes and formatting, merges
 <li>Enhanced Gcode preview --- Preview QR code removed</li>
 <li>Improved 3D/BL/CR-Touch auto leveling</li>
 <li>Multiple Probing is now Extra Probing</li>
-<li>Improved UBL Mesh viewer</li> 
+<li>Improved UBL Mesh viewer</li>
 <li>Bed Tramming Wizard --- Find average or absolute values</li>
 <li>New <b>C35</b> custom g-code to launch Bed Tramming Wizard</li>
 <li>Added toolbar option for parking head.</li>
@@ -184,8 +218,8 @@ Not much has been changed since last release; Misc. fixes and formatting, merges
 </html>
 
 > [!NOTE]
-The follow may apply to you if the mainboard chip supports 256KB max **and** firmware is *-ProUI*  
-This may **NOT** apply to *-NoPro*
+The follow may apply to you if the mainboard chip supports 256KB max **and** firmware is *-ProUI*
+This may **NOT** apply to *-NoPro* versions
 
 
 <html>
@@ -197,8 +231,8 @@ This may **NOT** apply to *-NoPro*
 
 <dt>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Configuration.h</dt>
 -----------------------------
-<li>PREHEAT_2_LABEL</li>
-<dd><sup>'ABS'</sup></dd>
+<li>HOST_KEEPALIVE_FEATURE</li>
+<dd><sup>Sends a busy status message to the host</sup></dd>
 <li>PREHEAT_3_LABEL</li>
 <dd><sup>'Warmup'</sup></dd>
 <li>G26_MESH_VALIDATION</li>
@@ -273,7 +307,7 @@ the <b><a href="https://github.com/classicrocker883/MRiscoCProUI/releases/latest
 <dt>MPC has proven to be a better algorithm for keeping the nozzle temperature stable, and is also very useful for high power heaters. It does take some getting used to how it works if you are unfamiliar with it. It's recommended for advanced users, so stick to the default PID versions, especially if your printer is relatively stock</dt>
 </ul>
 <sub>How to calibrate <b>Input Shaping</b> <i>without</i> extra hardware</sub>
- 
+
 [Teaching Tech - Input Shaping: Step by Step guide](https://youtu.be/7VLuz3hReYw)
 
 [Chris' Basement - Marlin Input Shaper](https://youtu.be/6zMNwiJX2CQ)
@@ -346,7 +380,7 @@ The newer colorful one has a more rainbow like characteristic</p>
 <br>
 <p><a target="_blank" rel="noopener noreferrer nofollow" href="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/New-beta.gif"><img src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/New-beta.gif" alt="latest release" style="max-width: 100%;"></a></p>
 <br>
-<p><strong>Select Color Menu</strong><br><a target="_blank" rel="noopener noreferrer nofollow" href="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/themes/Select_Colors.jpg"><img src="https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/2023-October/themes/Select_Colors.jpg" width="270" height="480" style="max-width: 100%;"></a></p>
+<p><strong>Select Color Menu</strong><br><a target="_blank" rel="noopener noreferrer nofollow" href="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/themes/Select_Colors.jpg"><img src="https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/2023-November/themes/Select_Colors.jpg" width="270" height="480" style="max-width: 100%;"></a></p>
 <br>
 <p><strong>Octoprint bed visualizer support</strong><br>
 <a target="_blank" rel="noopener noreferrer nofollow" href="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/Bed-visualizer.png"><img src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/Bed-visualizer.png" width="350" height="225" style="max-width: 100%;"></a></p>
