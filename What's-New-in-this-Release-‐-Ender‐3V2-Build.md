@@ -10,11 +10,12 @@ Templates:
 
 <html>
 <body>
-<h1 align="center">NOVEMBER 2023</h1>
+<h1 align="center">NOVEMBER 2023 Rev.1</h1>
 <p><a style="float:right" target="_blank"rel="noopener noreferrer nofollow"><img src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/main.jpg" width="270" height="480" align="right" style="max-width: 100%;"></a></p>
 <h4 align="center">Continually updating with Marlin <b><a href="https://github.com/MarlinFirmware/Marlin">bugfix-2.1.x</a></b></h4>
 <h2 align="center">What's new in this release</h2>
-<h3 align="center">Version: <b>2.1.3e-3-ender3</b></h3>
+<h3 align="center">Version: <b>2.1.3e-3-ender3-1</b></h3>
+<h3 align="center"> If you have not yet updated your <i>LCD</i> by flashing the new <i>DWIN_SET</i> (updated since: November Rev.1), please do so now!</h3>
 <br>
 <p>BTT SKR Mini E3 <i>V3</i> / <i>V2</i> / <i>V3.0.1</i> finally supported for ProUI - (4.3" Stock Aquila/Ender-3V2 Color LCD)<br>
 <sup>If you have a TFT or <b>other</b> display, you can request firmware *<i>.bin</i> files to be made, or compile your own</sup></p>
@@ -25,7 +26,7 @@ Templates:
 
 <br>
 <p>This is a <b>universal firmware</b> that has been optimized and enhanced for both the Voxelab Aquila and Creality Ender-3 V2/S1.
-This is based on <a href="https://github.com/mriscoc/Ender3V2S1/">MriscoC's Professional Firmware for the Creality Ender-3 V2/S1</a>. This particular build release is for the LCD color displays of <b>Creality Ender-3 V2/S1</b> or similar variant. If you are using a <b>Voxelab</b> brand screen or experience the encoder knob direction backwards, you can try the <a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3e-2-3">Aquila build here</a>.</p>
+This is based on <a href="https://github.com/mriscoc/Ender3V2S1/">MriscoC's Professional Firmware for the Creality Ender-3 V2/S1</a>. This particular build release is for the LCD color displays of <b>Creality Ender-3 V2/S1</b> or similar variant. If you are using a <b>Voxelab</b> brand screen or experience the encoder knob direction backwards, you can try the <a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3e-3-1">Aquila build here</a>.</p>
 <p>To update the firmware, choose the file ending in <i>.bin</i> and place it in your SD card:
 
 <sup>(You may need to rename the file if reinstalling or if it doesn't flash the first time)</sup>
@@ -74,6 +75,36 @@ Go to **[Slicer Gcode Scripts](https://github.com/classicrocker883/MRiscoCProUI/
 Not much has been changed since last release; Misc. fixes and formatting, merges with Marlin which - more or less - just rearranged the code and optimizing the firmware, but not necessarily to a noticeable extent.
 </h4>
 <ul>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/26441">MAX Thermocouples for Heated Bed</a></li>
+<li>🧑‍💻 <a href="https://github.com/MarlinFirmware/Marlin/pull/26462">Use ftpl for item strings</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/26353">BD_SENSOR_PROBE_NO_STOP</a></li>
+<li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/26446">Configurable FR/Flow edit ranges</a></li>
+<li>🐛 Fix expand_u8str_P string substitution</li>
+<li>⚡️ Tiny string optimization</li>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/26453">Fix JyersUI/ProUI narrowing</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/26308">Fixes for ProUI popup, abort</a></li>
+<li>🌐 <a href="https://github.com/MarlinFirmware/Marlin/pull/26428">Regenerate Russian font data</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/26434">Fix, clean up ProUI</a></li>
+<sup>Color values changed to 'rgb_t' struct</sup>
+<li>🧑‍💻 <a href="https://github.com/MarlinFirmware/Marlin/pull/26450">Update pins formatter script</a></li>
+<li>🔨 Fix Ender-5 S1 env</li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/26440">Fix more MarlinUI title centering</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/26439">Fix MarlinUI axis move / UBL strings</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/26445">Minor touch calibration improvement</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/26444">Fix rotational AxisFlags</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/26438">Rotational move items</a></li>
+<li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/26344">Define MarlinUI axis moves with lists</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/26373">Creality STM32F401RC w/out bootloader</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/26410">Fix BTT SKR Mini E3 pins</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/26427">Fix legacy auto_build.py</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/26423"> Fix updated build script (#) </a></li>
+<li>🎨 <a href="https://github.com/MarlinFirmware/Marlin/pull/26426">Python ; cleanup</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/26341">BED_ANNEALING_GCODE</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/26265">Specific package versions</a></li>
+<li>🧑‍💻 <a href="https://github.com/MarlinFirmware/Marlin/pull/26367"> Fix M808 debug (#)</a></li>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/26397">Probe XY Offset followup</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/26401">G27 P3 / P4</a></li>
+<sup>Use G27 P3 - Move up Z (no X/Y), P4 - Park X/Y only (no Z)</sup>
 <li>Change Runout Sensor Endstop Diag. to show "PRESENT" instead of "TRIGGERED"</a></li>
 <li><a href="https://github.com/classicrocker883/MRiscoCProUI/pull/84">Fixes #64 [BUG] Crash and reboot after second time gcode preview</a></li>
 <li>🧑‍💻 Use FLT_MAX for HUGE_VALF</a></li>
@@ -129,7 +160,7 @@ Not much has been changed since last release; Misc. fixes and formatting, merges
 <li>Fix Mesh viewer, shows Green for Negative, Red for Positive</li>
 <li><a href="https://github.com/MarlinFirmware/Marlin/pull/25340">Configurable SD card retry/timeout</a></li>
 <li><a href="https://github.com/MarlinFirmware/Marlin/pull/26142">UI Sound off/on with M300 E<0|1> T<0|1></a></li>
-<sup>Use M300 E 0/1 toggle sound, T 0/1 for encoder tick/beep</sup>
+<sup>Use M300 E 0/1 - toggle sound, T 0/1 - for encoder tick/beep</sup>
 <li><a href="https://github.com/MarlinFirmware/Marlin/pull/26141">Fix UBL probe_entire_mesh skips points</a></li>
 <li><a href="https://github.com/MarlinFirmware/Marlin/pull/25341">Option to report temperature on error</a></li>
 <li><a href="https://github.com/MarlinFirmware/Marlin/pull/25758">More endstops refactoring</a></li>
@@ -171,7 +202,7 @@ Not much has been changed since last release; Misc. fixes and formatting, merges
 
 > [!NOTE]
 The follow may apply to you if the mainboard chip supports 256KB max **and** firmware is *-ProUI*  
-This may **NOT** apply to *-NoPro*
+This may **NOT** apply to all *Creality* or *-NoPro* versions
 
 
 <html>
