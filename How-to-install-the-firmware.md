@@ -45,11 +45,7 @@ a size equal to or less than 16GB, format FAT32 and 4096/4K allocation unit
 and put in a **renamed** .bin file. Updating the display firmware is **not mandatory**
 for this release.  
 
-If you did change the DWIN_SET before and got a display as this:  
-  
-![Incompatible DWIN_SET](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/2023-September/display%20assets/Incompatible_DWIN_SET.jpg)
-
-Then you need to update to a **compatible** display firmware and DWIN_SET assets. You will find the instructions to download and install the `display assets` from here: https://github.com/classicrocker883/MRiscoCProUI/tree/2023-September/display%20assets
+You may need to update to a **compatible** display firmware / DWIN_SET. You will find the instructions to download and install the `display assets` from here: https://github.com/classicrocker883/MRiscoCProUI/tree/HEAD/display%20assets
 
 ## Remote install  
 (You must have `BINARY_FILE_TRANSFER` enabled, disabled by default)  
