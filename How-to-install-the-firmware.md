@@ -45,6 +45,7 @@ a size equal to or less than 16GB, format FAT32 and 4096/4K allocation unit
 and put in a **renamed** .bin file. Updating the display firmware is **not mandatory**
 for this release.  
 
+### Display
 You may need to update to a **compatible** display firmware / DWIN_SET. You will find the instructions to download and install the `display assets` from here: https://github.com/classicrocker883/MRiscoCProUI/tree/HEAD/display%20assets
 
 ## Remote install  
