@@ -35,7 +35,7 @@ This firmware allows to show a preview ([DACAI screens may need a firmware upgra
 coded in base64 and automatically embedded using a script by the slicer. **Warning!** if you send
 the g-code file to the µSD using Octoprint, the thumbnail and any other
 information additional to pure g-code could be stripped. For test if your firmware and screen are capable of show a preview
-use this [gcode test file](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/2023-August/slicer%20scripts/cura/SimpleCuraTest.gcode)
+use this [gcode test file](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/cura/SimpleCuraTest.gcode)
 (use right-click and select `save link as...`)
 
 >**Note**: Your G-code file name must have only standard characters, do not use Chinese, Russian or other special characters.
@@ -49,8 +49,8 @@ For be able to generate g-code with thumbnail it is necessary to install
 
 First download the **correct** script/plugin:  
 
-* [Prusa/Super Slicer](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/2023-August/slicer%20scripts/prusa-superslicer/CreateHeaderAndThumbnail.py)
-* [Cura](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/2023-August/slicer%20scripts/cura/CreateJPEGThumbnail.py)
+* [Prusa/Super Slicer](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/prusa-superslicer/CreateHeaderAndThumbnail.py)
+* [Cura](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/cura/CreateJPEGThumbnail.py)
 
 Use right-click and select "**save link as...**" open the file with a text editor, compare with the file posted here and follow the
 procedure described bellow.
@@ -61,22 +61,22 @@ procedure described bellow.
 
 Save the downloaded script in a **known location**  
   
-![Prusa 2](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/2023-August/slicer%20scripts/prusa-superslicer/prusasettings2.png)  
+![Prusa 2](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/prusa-superslicer/prusasettings2.png)  
   
 Write the location of your Python installation and script on the slicer
 **Print settings / Output options:**   
   
-![Prusa 3](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/2023-August/slicer%20scripts/prusa-superslicer/prusasettings3.png)  
+![Prusa 3](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/prusa-superslicer/prusasettings3.png)  
 
 Requires expert mode to be enabled in the upper right corner of the program to see the setting. In **printer settings / General** write **200x200** for the G-code thumbnails.
   
-![Prusa 1](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/2023-August/slicer%20scripts/prusa-superslicer/prusasettings1.png)  
+![Prusa 1](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/prusa-superslicer/prusasettings1.png)  
   
 For Prusa Slicer v2.4+   
 ![PrusaSlicer2.4+](https://user-images.githubusercontent.com/2745567/157301401-044fac88-f27b-45cf-916f-fe929ad3c383.png)
 
 For Prusa Slicer v2.5+  
-![PrusaSlicer2.5+](https://github.com/classicrocker883/MRiscoCProUI/raw/2023-August/slicer%20scripts/prusa-superslicer/PrusaSlicer2.5%2B.jpg)
+![PrusaSlicer2.5+](https://github.com/classicrocker883/MRiscoCProUI/raw/HEAD/slicer%20scripts/prusa-superslicer/PrusaSlicer2.5%2B.jpg)
 
 #### MAC devices
 Most MAC come with python2 installed from factory, install and verify that you have python3. You might need to open a Mac terminal and type "which python3" without quotes. This will output the python3 path, for example: `/Library/Frameworks/Python.framework/Versions/3.9/bin/python3`
@@ -92,16 +92,16 @@ All in one line. Also check that you have the Pillow library installed.
   
 Go to the `Help` menu on **Cura** and select `Show Configuration Folder` in Windows you will get an explorer opened in the path inside of your user profile folder: `C:\Users\NameOfUser\AppData\Roaming\cura\...`, Close **Cura** and save the downloaded script in the `scripts` folder:
   
-![Cura 1](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/2023-August/slicer%20scripts/cura/curacopyscript.jpg)  
+![Cura 1](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/cura/curacopyscript.jpg)  
   
 Open **Cura**, go to menu `Extensions > Post Processing > Modify G-Code` and press `Add a script`, then select the script from the **post
 processing plugin popup**   
 
-![Cura 2](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/2023-August/slicer%20scripts/cura/curasettings1.png)  
+![Cura 2](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/cura/curasettings1.png)  
    
 Pay attention to the name of the selected script `Create JPEG Thumbnail`  
   
-![Cura 3](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/2023-August/slicer%20scripts/cura/curasettings2.png)   
+![Cura 3](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/cura/curasettings2.png)   
 
 ## Octoprint
 Because the printer does not have the preview data if you print from Octoprint, it is not possible to show in the printer display, if you want to see the generated thumbnail in Octoprint, you must to install the plugin [Slicer Thumbnails](https://plugins.octoprint.org/plugins/prusaslicerthumbnails/)  
@@ -190,6 +190,6 @@ this, flashing your screen unit with a compatible display asset: https://github.
 ![QRGlitches](https://user-images.githubusercontent.com/2745567/163877924-c8e3af32-ba6c-4a72-944a-1c3d15870c98.png)
 
 ### DACAI screen units
-The current Ender 3S1 and some new Ender 3V2 that have a [DACAI](https://user-images.githubusercontent.com/2745567/156829472-2c38a4ab-bdde-4c21-b78f-a30692c96500.jpg) screens may need a firmware upgrade, download the firmware from [display assets](https://github.com/classicrocker883/MRiscoCProUI/blob/2023-August/display%20assets/dacai_update.zip?raw=true). Put the **firmware.zlib** file in the root of your µSD card and install it in the screen unit. Versions of DACAI displays known to work with G-Code Preview: v1.1, v1.2, v1.3, v1.4 and v1.5
+The current Ender 3S1 and some new Ender 3V2 that have a [DACAI](https://user-images.githubusercontent.com/2745567/156829472-2c38a4ab-bdde-4c21-b78f-a30692c96500.jpg) screens may need a firmware upgrade, download the firmware from [display assets](https://github.com/classicrocker883/MRiscoCProUI/blob/HEAD/display%20assets/dacai_update.zip?raw=true). Put the **firmware.zlib** file in the root of your µSD card and install it in the screen unit. Versions of DACAI displays known to work with G-Code Preview: v1.1, v1.2, v1.3, v1.4 and v1.5
 
 ![No-preview-in-DACAI](https://user-images.githubusercontent.com/2745567/159108705-46486467-bce8-4719-b7b1-27cb594b0e6d.jpg)
