@@ -8,7 +8,7 @@ Put in the **start Gcode script** of the slicer (Cura, Simplify, Prusaslicer,
 Superslicer, etc.) after the `G28` the commands:  
 ```gcode
 G28 ; Home all axes
-M420 S1 Z2 ; Use mesh level upto 2 mm
+M420 S1 Z5 ; Use mesh level up to 5 mm
 ```
 
 >  **Note**: if you have your printer connected to Octoprint, and you try to
