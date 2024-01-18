@@ -14,20 +14,22 @@ This firmware is based on [Marlin](https://github.com/MarlinFirmware/Marlin), ha
  - [Third party videos](https://github.com/classicrocker883/MRiscoCProUI/wiki/Third-party-videos-and-articles-about-of-Professional-Firmware)
 
 <img align="left" src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/main.jpg" width="270" height="480" />
-<img  src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/main-iconset.jpg" width="270" height="480" />
+<img src="https://github.com/classicrocker883/MRiscoCProUI/assets/18502096/30ed1822-e5d5-4be5-9283-636390933178" width="270" height="480" />
+<img src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/main-iconset.jpg" width="270" height="480" />
+
 
 ## Requirements
 In order to use this firmware, your printer must meet the following requirements:
 - A compatible control board: Voxelab [GD32, N32, HC32, STM32] | Creality [4.2.2, 4.2.3, 4.2.5, 4.2.7, V24S1_301] or BTT SKR Mini E3 V1.1/V1.2/V2.0/V3/V3.0.1 
 - Any series printers with a STM32F103 or STM32F401 SoC or equivalent clone.
-- A DWIN, DACAI, TJC or SYNWIT color display with encoder knob. Touch or legacy monocrome screens are not supported for ProUI features. However 12864 LCD displays can be used.
+- A DWIN, DACAI, TJC or SYNWIT color display with encoder knob. Touch or legacy monochrome screens are not supported for ProUI features. However 12864 LCD displays can be used.
 
 *You can modify your printer to meet these requirements, or ask for any specific options you would like made*. 
 
 ## Versions
 - **Default**(No Probe): this is without any mesh or auto bed level. If you have near to stock then use this version.
 - **MM**(Manual Mesh): use this version if you do not have an bed probe.
-- **BLT**(BL-Touch): also known as Bilinear Bed Leveling.Use this version if you installed a CR/3D/BLTouch level sensor.
+- **BLT**(BL-Touch): also known as Bilinear Bed Leveling. Use this version if you installed a CR/3D/BLTouch level sensor.
 - **UBL**(United Bed Leveling): use this version if you have a bed probe, and want the most out of mesh leveling. This includes multiple slots, tilt mesh, and other options not available in other versions.
 
 You can download the __latest binaries__ from the assets at the bottom of
