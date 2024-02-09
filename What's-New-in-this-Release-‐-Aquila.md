@@ -1,4 +1,3 @@
-
 <!--
 -Hidden from view-
 <body style="background-color:#707070;">
@@ -10,13 +9,13 @@ Templates:
 
 <html>
 <body>
-<h1 align="center">NOVEMBER 2023 Rev.1</h1>
-<p><a style="float:right" target="_blank"rel="noopener noreferrer nofollow"><img src="https://user-images.githubusercontent.com/18502096/197379769-0ee09e3b-e637-4353-ac5a-e0090256df47.jpg" width="270" height="480" align="right" style="max-width: 100%;"></a></p>
+<h1 align="center">JANUARY 2024</h1>
+<p><a style="float:right" target="_blank"rel="noopener noreferrer nofollow"><img src="https://github.com/classicrocker883/MRiscoCProUI/assets/18502096/30ed1822-e5d5-4be5-9283-636390933178" width="270" height="480" align="right" style="max-width: 100%;"></a></p>
 <h4 align="center">Continually updating with Marlin <b><a href="https://github.com/MarlinFirmware/Marlin">bugfix-2.1.x</a></b></h4>
 <h2 align="center">What's new in this release</h2>
-<h3 align="center">Version: <b>2.1.3e-3-1</b></h3>
+<h3 align="center">Version: <b>2.1.3f-1</b></h3>
 <h3 align="center"> If you have not yet updated your <i>LCD</i> by flashing the new <i>DWIN_SET</i> (updated since: November Rev.1), please do so now!</h3>
-<h4 align="center" ><a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3e-HC32-2">**Currently working fully, HC32 Build linked here**</a></h4>
+<h4 align="center" ><a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3e-HC32-4">**Currently working fully, HC32 Build linked here**</a></h4>
 <sup>(However, it should be noted that it may not <i>yet</i> be fully available for "<b>H32</b>" labeled printers having the monochrome <b>
 12864</b> LCD screens)</sup>
 <p>BTT SKR Mini E3 <i>V3</i> / <i>V2</i> / <i>V3.0.1</i> finally supported for ProUI - (4.3" Stock Aquila/Ender-3V2 Color LCD)<br>
@@ -28,56 +27,95 @@ Templates:
 
 <br>
 <p>This is a <b>universal firmware</b> that has been optimized and enhanced for both the Voxelab Aquila and Creality Ender-3 V2/S1.
-This is based on <a href="https://github.com/mriscoc/Ender3V2S1/">MriscoC's Professional Firmware for the Creality Ender-3 V2/S1</a>. This particular build release is for the LCD color displays of <b>Voxelab Aquila</b> or similar variant. If you are using a <b>Creality</b> brand screen or experience the encoder knob direction backwards, you can try the <i>-TJC</i> version, or the<a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3e-3-ender3-1">Ender-3V2 build here</a>.</p>
+This is based on <a href="https://github.com/mriscoc/Ender3V2S1/">MriscoC's Professional Firmware for the Creality Ender-3 V2/S1</a>. This particular build release is for the LCD color displays of <b>Voxelab Aquila</b> or similar variant. If you are using a <b>Creality</b> brand screen or experience the encoder knob direction backwards, you can try the <i>-TJC</i> version, or the <a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3e-3-ender3-1">Ender-3V2 build here</a>.</p>
 <p>To update the firmware, choose the file ending in <i>.bin</i> and place it in your SD card:
 
 <sup>(You may need to rename the file if reinstalling or if it doesn't flash the first time)</sup>
 
 - For an <b>Aquila</b> board, put it inside a folder named "<i>firmware</i>"
-- For a <b>Creality</b> board, put it in the root folder of the drive<br>
+- For a <b>Creality</b> board, put it in the root folder of the drive
 <sup>Or *unless* otherwise specified</sup>
 </body>
 </html>
-<p>To use <i>this</i> version, you must* <a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-update-the-display">update</a> the <b>DWIN_SET</b> to the LCD screen. New ICON's have been added, and others were remastered.</p>
 
-1. Choose a <b>DWIN_SET</b> from the "display assets" folder
-2. Copy it to the root of an SD card
-3. Remove the name in ( ) from the folder
-<sup> e.g. "DWIN_SET (Original)" => "DWIN_SET"</sup> 
-4. Open the back of the LCD, insert the card
-5. Turn on power, wait until the screen goes Blue to Red
-6. Turn off, remove card. Good to go!
-
-<p>* <i>technically you don't have to reflash the new DWIN_SET, but some ICON's will be missing if you do not.</i></p>
+> [!IMPORTANT]
+> To use <i>this</i> version, you must* <a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-update-the-display">update</a> the <b>DWIN_SET</b> to the LCD screen. New ICON's have been added, and others were remastered.
+>
+> 1. Choose a <b>DWIN_SET</b> from the "display assets" folder
+> 2. Copy it to the root of an SD card
+> 3. Remove the name in ( ) from the folder
+> <sup> e.g. "DWIN_SET (Original)" => "DWIN_SET"</sup>
+> 4. Open the back of the LCD, insert the card
+> 5. Turn on power, wait until the screen goes Blue to Red
+> 6. Turn off, remove card. Good to go!
+>
+>> <p>* <i>technically you don't have to reflash the new DWIN_SET, but some ICON's will be missing if you do not.</i></p>
 <br>
 
-### Please be aware of the following:  
-Previous [Gcode Preview Thumbnails issue](https://github.com/classicrocker883/MRiscoCProUI/issues/64) has been FIXED! Thank you @Nazar78 for your help.
-
-While using **_BLT-** or **_MM-** versions, if you encounter the bed Mesh not saving... 
-[This workaround](https://github.com/classicrocker883/MRiscoCProUI/issues/41#issuecomment-1600065609) resolves the issue without having to redo the mesh again.
+> [!NOTE]
+> ### Please be aware of the following:
+> Previous [Gcode Preview Thumbnails issue](https://github.com/classicrocker883/MRiscoCProUI/issues/64) has been FIXED! Thank you @Nazar78 for your help.
+>
+> While using **_BLT-** or **_MM-** versions, if you encounter the bed Mesh not saving...
+> [This workaround](https://github.com/classicrocker883/MRiscoCProUI/issues/41#issuecomment-1600065609) resolves the issue without having to redo the mesh again.
 >
 >   1. Build Mesh (first time)
 >   2. Save Mesh
 >   3. After any time you Power Off and Power On -->
->   3a. Go to Control/Advanced Settings/Load Settings  
+>   3a. Go to Control/Advanced Settings/Load Settings
 >    -OR-
 >   3b. Load this into your Start Gcode
-
->     G28 ; Home
->     M501 ; Load settings
->     M420 S1 ; Pull your mesh bed level
->     ;(Remaining Gcode / Start Print)>>>
-
-If you experience _[this issue](https://github.com/mriscoc/Ender3V2S1/wiki/Slicer-G-code-Scripts)_ as it starts printing --> **Mesh leveling data is drawing over the printing screen**  
-Go to **[Slicer Gcode Scripts](https://github.com/classicrocker883/MRiscoCProUI/wiki/Slicer-G-code-Scripts)**
+>>     G28 ; Home
+>>     M501 ; Load settings
+>>     M420 S1 ; Pull your mesh bed level
+>>     ;(Remaining Gcode / Start Print)>>>
+> If you experience _[this issue](https://github.com/mriscoc/Ender3V2S1/wiki/Slicer-G-code-Scripts)_ as it starts printing --> **Mesh leveling data is drawing over the printing screen**
+> Go to **[Slicer Gcode Scripts](https://github.com/classicrocker883/MRiscoCProUI/wiki/Slicer-G-code-Scripts)**
 <html>
 <body>
 <br>
 <h4>
-Not much has been changed since last release; Misc. fixes and formatting, merges with Marlin which - more or less - just rearranged the code and optimizing the firmware, but not necessarily to a noticeable extent.
+Updates to PID Temp Plot Graph, general small fixes and tweaks, otherwise not much else has been changed since last release; Misc. fixes and formatting, merges with Marlin which - more or less - just rearranging the code and optimizing the firmware, but not necessarily to a noticeable extent. Major changes are listed below.
 </h4>
 <ul>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/26550">Fix string buffer warning</a></li>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/26558">Fix MARKFORGED_INVERSE typos</a></li>
+<li>🩹 Fix some serial chars</li>
+<li>🧑‍💻 DWIN icon updates, etc.</li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/26562">Creality Free Runs fixups</a></li>
+<li>🔨 Remove signature.py debug</li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/26534">Orca 3D Modular Controller</a></li>
+<li>🎨 Whitespace in the rightplace</a></li>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/26551">Jerk correction for LIN_ADVANCE + CLASSIC_JERK</a></li>
+<li>📝 Clean up variant labels</li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/26539">Update ProUI Plot graph</a></li>
+<li>🔨 Build flag tweaks</li>
+<li>🎨 Planner indent</li>
+<li>🔧 Optional FAN_INVERTING</li>
+<li>🔧 Up to 12 PWM fans</li>
+<li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/26556">config.ini / JSON dump by @section</a></li>
+<li>🚸 Just "warn" on SD fail</li>
+<li>🐛⚡️ <a href="https://github.com/MarlinFirmware/Marlin/pull/26074">FT_MOTION improvements</a></li>
+<li>Update - PID Plot graph</li>
+<li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/26533">Fix Creality E3 "Free-runs"</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/25636">Creality E3 Free-runs Silent Motherboard</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/26529">Fix planner jerk limits</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/26517">EDITABLE_DISPLAY_TIMEOUT</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/26328">SERIAL_DMA (for some STM32Fx)</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/26466">Adjust Progress / Completion</a></li>
+<li>⚡️ <a href="https://github.com/MarlinFirmware/Marlin/pull/26513">Use strlcpy with buffer size</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/26470">Voxelab Aquila N32 (via Maple)</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/26494">Fix tool-change E prime</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/26499">Fix thermistor 14 & 60 constexprness</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/26487">UI refresh for some events</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/26500">DOUBLE_LCD_FRAMERATE</a></li>
+<li>🩹 Fix some minor issues</li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/26311">Fix BLTouch HSMode deploy</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/26483">Update config/schema scripts</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/26469">XY_AFTER_HOMING, EVENT_GCODE_AFTER_HOMING</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/26478">Fix ProUI hostui.notify('finished')</a></li>
+<li>🔨Update MinSerial.cpp</li>
+<li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/26446">Configurable FR/Flow edit ranges</a></li>
 <li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/26441">MAX Thermocouples for Heated Bed</a></li>
 <li>🧑‍💻 <a href="https://github.com/MarlinFirmware/Marlin/pull/26462">Use ftpl for item strings</a></li>
 <li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/26353">BD_SENSOR_PROBE_NO_STOP</a></li>
@@ -182,7 +220,7 @@ Not much has been changed since last release; Misc. fixes and formatting, merges
 <li>Enhanced Gcode preview --- Preview QR code removed</li>
 <li>Improved 3D/BL/CR-Touch auto leveling</li>
 <li>Multiple Probing is now Extra Probing</li>
-<li>Improved UBL Mesh viewer</li> 
+<li>Improved UBL Mesh viewer</li>
 <li>Bed Tramming Wizard --- Find average or absolute values</li>
 <li>New <b>C35</b> custom g-code to launch Bed Tramming Wizard</li>
 <li>Added toolbar option for parking head.</li>
@@ -205,7 +243,7 @@ Not much has been changed since last release; Misc. fixes and formatting, merges
 </html>
 
 > [!NOTE]
-The follow may apply to you if the mainboard chip supports 256KB max **and** firmware is *-ProUI*  
+The follow may apply to you if the mainboard chip supports 256KB max **and** firmware is *-ProUI*
 This may **NOT** apply to *-NoPro* versions
 
 
@@ -294,7 +332,7 @@ the <b><a href="https://github.com/classicrocker883/MRiscoCProUI/releases/latest
 <dt>MPC has proven to be a better algorithm for keeping the nozzle temperature stable, and is also very useful for high power heaters. It does take some getting used to how it works if you are unfamiliar with it. It's recommended for advanced users, so stick to the default PID versions, especially if your printer is relatively stock</dt>
 </ul>
 <sub>How to calibrate <b>Input Shaping</b> <i>without</i> extra hardware</sub>
- 
+
 [Teaching Tech - Input Shaping: Step by Step guide](https://youtu.be/7VLuz3hReYw)
 
 [Chris' Basement - Marlin Input Shaper](https://youtu.be/6zMNwiJX2CQ)
