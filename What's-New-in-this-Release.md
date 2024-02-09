@@ -1,12 +1,13 @@
 <br>
 
 > [!NOTE]
-> Here is a list of Updates by Commit. Not every single one is listed, only relevant and major changes are listed below.
+> Here is a list of Updates by Commit. Not every single one is listed, only relevant and major changes are listed below. 
 <html>
 <body>
 <br>
 <h4>
-List of changes throughout all releases.
+List of changes throughout all releases. <br>
+<sub>Starting with Most Recent [in Decending order]</sub>
 </h4>
 <ul>
 <li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/26550">Fix string buffer warning</a></li>
