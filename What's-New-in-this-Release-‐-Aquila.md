@@ -12,7 +12,7 @@ Templates:
 <h1 align="center">JANUARY 2024</h1>
 <p><a style="float:right" target="_blank"rel="noopener noreferrer nofollow"><img src="https://github.com/classicrocker883/MRiscoCProUI/assets/18502096/30ed1822-e5d5-4be5-9283-636390933178" width="270" height="480" align="right" style="max-width: 100%;"></a></p>
 <h4 align="center">Continually updating with Marlin <b><a href="https://github.com/MarlinFirmware/Marlin">bugfix-2.1.x</a></b></h4>
-<h2 align="center">What's new in this release</h2>
+<h2 align="center"><b><a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/What's-New-in-this-Release">What's new in this release</a></b></h2>
 <h3 align="center">Version: <b>2.1.3f-1</b></h3>
 <h3 align="center"> If you have not yet updated your <i>LCD</i> by flashing the new <i>DWIN_SET</i> (updated since: November Rev.1), please do so now!</h3>
 <h4 align="center" ><a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3e-HC32-4">**Currently working fully, HC32 Build linked here**</a></h4>
