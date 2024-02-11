@@ -178,7 +178,7 @@ the <b><a href="https://github.com/classicrocker883/MRiscoCProUI/releases/latest
 <dt>- Support for Linear Advance</dt>
 <dt>- Support for Input Shaping</dt>
 <li>DWIN / DACAI / TJC / SYNWIT display support</li>
-<li>Up to <b>300°c</b> Hotend</li>
+<li>Up to <b>300°c</b> Hotend♨️</li>
 <li>Improved support for Manual Mesh and CR/3D/BL-Touch</li>
 <li><b>Manual</b> and <b>Probe Assisted</b> bed tramming</li>
 <li>Tramming Wizard for Auto Bed Leveling versions</li>
