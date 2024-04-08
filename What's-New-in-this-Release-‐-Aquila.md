@@ -9,24 +9,25 @@ Templates:
 
 <html>
 <body>
-<h1 align="center">FEBRUARY 2024</h1>
+<h1 align="center">APRIL 2024</h1>
 <p><a style="float:right" target="_blank"rel="noopener noreferrer nofollow"><img src="https://github.com/classicrocker883/MRiscoCProUI/assets/18502096/30ed1822-e5d5-4be5-9283-636390933178" width="270" height="480" align="right" style="max-width: 100%;"></a></p>
 <h4 align="center">Continually updating with Marlin <b><a href="https://github.com/MarlinFirmware/Marlin">bugfix-2.1.x</a></b></h4>
 <h3 align="center"><sub>⬂ List of recent updates ⬃</sub></h3>
 <h2 align="center"><a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/What's-New-in-this-Release">What's new in this release</a></h2>
-<h3 align="center">Version: <b>2.1.3f-2</b></h3>
+<h3 align="center">Version: <b>2.1.3f-4</b></h3>
 <h3 align="center">⍟If you have not yet updated your <i>LCD</i> by flashing the new <i>DWIN_SET</i> (updated since: November Rev.1), please do so now!⍟</h3>
-<h4 align="center" ><a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3e-HC32-4">**Currently working fully, HC32 Build linked here**</a></h4>
+<h4 align="center" ><a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3f-3-HC32">**Currently working fully, HC32 Build linked here**</a></h4>
 <sup>(However, it should be noted that it may not <i>yet</i> be fully available for "<b>H32</b>" labeled printers having the monochrome <b>
 12864</b> LCD screens)</sup>
-<p>BTT SKR Mini E3 <i>V3</i> / <i>V2</i> / <i>V3.0.1</i> finally supported for ProUI - (4.3" Stock Aquila/Ender-3V2 Color LCD)<br>
-<sup>If you have a TFT or <b>other</b> display, you can request firmware *<i>.bin</i> files to be made, or compile your own</sup></p>
+<p><li>BTT SKR Mini E3 <i>V3</i> / <i>V2</i> / <i>V3.0.1</i> finally supported for ProUI - (4.3" Stock Aquila/Ender-3V2 Color LCD)</li>
+<sup>If you have a TFT or <b>other</b> display, you can request firmware *<i>.bin</i> files to be made, or compile your own</sup>
+<li><a href="https://biqu.equipment/products/microprobe-v1-0-for-b1-printers-h2-extruders-ender-3">BIQU MicroProbe V2.0</a> is now supported with file ending in "<i>-MP</i>" suffix</li></p>
 <h3><a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-install-the-firmware">How to install the firmware</a></h3>
 
 ---
 
 <p>This is a <b>universal firmware</b> that has been optimized and enhanced for both the Voxelab Aquila and Creality Ender-3 V2/S1.
-This is based on <a href="https://github.com/mriscoc/Ender3V2S1/">MriscoC's Professional Firmware for the Creality Ender-3 V2/S1</a>. This particular build release is for the LCD color displays of <b>Voxelab Aquila</b> or similar variant. If you are using a <b>Creality</b> brand screen or experience the encoder knob direction backwards, you can try the <i>-TJC</i> version, or the <a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3f-2-ender3">Ender-3V2 build here</a>.</p>
+This is based on <a href="https://github.com/mriscoc/Ender3V2S1/">MriscoC's Professional Firmware for the Creality Ender-3 V2/S1</a>. This particular build release is for the LCD color displays of <b>Voxelab Aquila</b> or similar variant. If you are using a <b>Creality</b> brand screen or experience the encoder knob direction backwards, you can try the <i>-TJC</i> version, or the <a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3f-4-ender3">Ender-3V2 build here</a>.</p>
 <br>
 </body>
 </html>
@@ -39,7 +40,7 @@ This is based on <a href="https://github.com/mriscoc/Ender3V2S1/">MriscoC's Prof
 >- For an <b>Aquila</b> board, put it inside a folder named "<i>firmware</i>"
 >- For a <b>Creality</b> board, put it in the root folder of the drive
 ><sup>Or *unless* otherwise specified</sup>
-
+<br>
 
 > [!IMPORTANT]
 > 🚩
@@ -138,6 +139,20 @@ This is based on <a href="https://github.com/mriscoc/Ender3V2S1/">MriscoC's Prof
 <li><b>[ _BLT ]</b>: Use if you have a CR/3D/BL-Touch level sensor installed.</li><sup><a href="https://marlinfw.org/docs/features/auto_bed_leveling.html" rel="nofollow">Bilinear Auto Bed Leveling</a></sup>
 <li><b>[ _UBL ]</b>: Similar to both MM and BLT - with more options. Recommended over BLT</li><sup><a href="https://marlinfw.org/docs/features/unified_bed_leveling.html" rel="nofollow">Unified Bed Leveling</a></sup>
 </ul>
+<h3>Special versions</h3>
+<dt>These are the special configurations offered:</dt>
+<dd><sup>(List of file prefixes and suffixes)</sup></dd>
+<ul>
+<li>[ -ProUI ]<br> | ProUI | (ProUI <b>ENABLED</b>)<dt>Toolbar, Gcode model preview, and other special features and options</dt></li>
+<li>[ -NoPro ]<br> | No ProUI | (ProUI <b>DISABLED</b>)<dt>Does not have some features listed, but may include others not enabled in ProUI - <i>see <b>NOTE</b> above</i></dt></li>
+<li>[ -IS ]<br> | Input Shaping | <i>Only</i> if you mean to do the initial calibration
+<dt>(May require a special breakout board or test prints (similar to Linear Advance), more information below)</dt></li>
+<li>[ -MPC ]<br> | MPC Autotune | (replaces <b>PID</b> for hotend)</li>
+<li>[ -MP ]<br> | BIQU MicroProbe V2.0 | (alternative to <b>CR</b>/<b>3D</b>/<b>BL</b>/-<b>TOUCH</b>)</li>
+<sup>Use <b>ONLY</b> this firmware ending in "<i>-MP</i>" if you <b>DO</b> have this probe</sup>
+<li>[ _Induct ]<br> | Inductive Sensor | (probe used on X3/S2 models having N32 boards <i>only</i>)</li>
+</ul>
+*Reminder: Do not use `Input Shaping` (file ending with <i>-IS</i>) <b>unless</b> you do the necessary calibration. Prints will be effected. <br><sup> See <b>Related Information</b></sup>
 <p>You can download the firmware's <b>latest files</b> from the <i>Assets</i> at the bottom of<br>
 the <b><a href="https://github.com/classicrocker883/MRiscoCProUI/releases/latest">release page</a></b>.<br>
 <h3>UBL Information</h3>
@@ -147,18 +162,6 @@ the <b><a href="https://github.com/classicrocker883/MRiscoCProUI/releases/latest
 <li><a href="https://www.3dmakerengineering.com/blogs/3d-printing/unified-bed-leveling-marlin" rel="nofollow">https://www.3dmakerengineering.com/blogs/3d-printing/unified-bed-leveling-marlin</a></li>
 <li><a href="https://hackaday.com/2022/01/14/3d-printering-getting-started-with-universal-bed-leveling/" rel="nofollow">https://hackaday.com/2022/01/14/3d-printering-getting-started-with-universal-bed-leveling/</a></li>
 </ul>
-<h3>Special versions</h3>
-<dt>These are the special configurations offered:</dt>
-<dd>(List of file prefixes and suffixes)</dd>
-<ul>
-<li>[ -ProUI ]<br> | ProUI | (ProUI <b>ENABLED</b>)<dt>Toolbar, Gcode model preview, and other special features and options</dt></li>
-<li>[ -NoPro ]<br> | No ProUI | (ProUI <b>DISABLED</b>)<dt>Does not have some features listed, but may include others not enabled in ProUI - <i>see <b>NOTE</b> above</i></dt></li>
-<li>[ -IS ]<br> | Input Shaping | <i>Only</i> if you mean to do the initial calibration
-<dt>(May require a special breakout board or test prints (similar to Linear Advance), more information below)</dt></li>
-<li>[ -MPC ]<br> | MPC Autotune | (replaces <b>PID</b> for hotend)</li>
-</ul>
-*Reminder: Do not use `Input Shaping` (file ending with <i>-IS</i>) <b>unless</b> you do the necessary calibration. Prints will be effected.
-<br>
 <h3>Related Information</h3>
 <ul>
 <li>All firmware version types have Linear Advance enabled <dd><a href="https://github.com/mriscoc/Special_Configurations/releases/tag/LinearAdvance">Linear Advance</a> - M900</dd></li>
