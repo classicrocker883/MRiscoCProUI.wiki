@@ -3,6 +3,8 @@ For Ender-3 V2/S1, or if you have used Alex's firmware for Aquila, and used a *D
 
 Some features, such as G-code preview, need updated firmware to work on some DACAI and TJC displays. Custom icon assets such as Giadej icon set are only supported by DWIN and DACAI displays.
 
+You may need to update to a compatible display firmware / DWIN_SET. You will find the instructions to download and install the display assets from here: https://github.com/classicrocker883/MRiscoCProUI/tree/HEAD/display%20assets
+
 ---
 ## How to install
 1. Get an Micro SD card of 8GB or less.
