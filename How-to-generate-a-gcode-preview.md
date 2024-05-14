@@ -32,13 +32,15 @@ C:\Users\User>where python3
 
 ---
 This firmware allows to show a preview ([DACAI screens may need a firmware upgrade](https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-generate-a-gcode-preview#dacai-screen-units)) of g-codes that have a jpeg thumbnail (maximum of 20kbytes)
-coded in base64 and automatically embedded using a script by the slicer. **Warning!** if you send
-the g-code file to the µSD using Octoprint, the thumbnail and any other
-information additional to pure g-code could be stripped. For test if your firmware and screen are capable of show a preview
+coded in base64 and automatically embedded using a script by the slicer.
+
+>[!WARNING]
+>If you send the g-code file to the micro SD card using Octoprint, the thumbnail and any other information additional to pure g-code could be stripped. Test if your firmware and screen are capable to show a preview;
 use this [gcode test file](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/cura/SimpleCuraTest.gcode)
 (use right-click and select `save link as...`)
 
->**Note**: Your G-code file name must have only standard characters, do not use Chinese, Russian or other special characters.
+>[!NOTE]
+>Your G-code file name must have only standard characters, do not use Chinese, Russian or other special characters.
 
 CHEP video review of the g-code preview feature: <https://youtu.be/Q-OA9_t9bGc>   
   
@@ -71,9 +73,6 @@ Write the location of your Python installation and script on the slicer
 Requires expert mode to be enabled in the upper right corner of the program to see the setting. In **printer settings / General** write **200x200** for the G-code thumbnails.
   
 ![Prusa 1](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/prusa-superslicer/prusasettings1.png)  
-  
-For Prusa Slicer v2.4+   
-![PrusaSlicer2.4+](https://user-images.githubusercontent.com/2745567/157301401-044fac88-f27b-45cf-916f-fe929ad3c383.png)
 
 For Prusa Slicer v2.5+  
 ![PrusaSlicer2.5+](https://github.com/classicrocker883/MRiscoCProUI/raw/HEAD/slicer%20scripts/prusa-superslicer/PrusaSlicer2.5%2B.jpg)
@@ -190,6 +189,6 @@ this, flashing your screen unit with a compatible display asset: https://github.
 ![QRGlitches](https://user-images.githubusercontent.com/2745567/163877924-c8e3af32-ba6c-4a72-944a-1c3d15870c98.png)
 
 ### DACAI screen units
-The current Ender 3S1 and some new Ender 3V2 that have a [DACAI](https://user-images.githubusercontent.com/2745567/156829472-2c38a4ab-bdde-4c21-b78f-a30692c96500.jpg) screens may need a firmware upgrade, download the firmware from [display assets](https://github.com/classicrocker883/MRiscoCProUI/blob/HEAD/display%20assets/dacai_update.zip?raw=true). Put the **firmware.zlib** file in the root of your µSD card and install it in the screen unit. Versions of DACAI displays known to work with G-Code Preview: v1.1, v1.2, v1.3, v1.4 and v1.5
+The current Ender 3S1 and some new Ender 3V2 that have a [DACAI](https://user-images.githubusercontent.com/2745567/156829472-2c38a4ab-bdde-4c21-b78f-a30692c96500.jpg) screens may need a firmware upgrade, download the firmware from [display assets](https://github.com/classicrocker883/MRiscoCProUI/blob/HEAD/display%20assets/dacai_update.zip?raw=true). Put the **firmware.zlib** file in the root of your micro SD card and install it in the screen unit. Versions of DACAI displays known to work with G-Code Preview: v1.1, v1.2, v1.3, v1.4 and v1.5
 
 ![No-preview-in-DACAI](https://user-images.githubusercontent.com/2745567/159108705-46486467-bce8-4719-b7b1-27cb594b0e6d.jpg)
