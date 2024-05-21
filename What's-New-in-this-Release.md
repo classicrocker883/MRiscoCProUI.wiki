@@ -1,7 +1,7 @@
 <br>
 
 > [!NOTE]
-> Here is a list of Updates by Commit. Not every single one is listed, only relevant and major changes are listed below. 
+> Here is a list of Updates by Commit. Not every single one is listed, only relevant and major changes are listed below.
 <html>
 <body>
 <br>
@@ -10,6 +10,49 @@ List of changes throughout all releases. <br>
 <sub>Starting with Most Recent [in Decending order]</sub>
 </h4>
 <ul>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/27003">Ender-3 V3 board CR4NS200320C13</a></li>
+<li>🎨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27028">Decimal TMC address</a></li>
+<li>🧑‍💻 <a href="https://github.com/MarlinFirmware/Marlin/pull/27108">Address trailing spaces</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/27073">INPUT_SHAPING_Z</a></li>
+<li>📝 <a href="https://github.com/MarlinFirmware/Marlin/pull/27034">Update some G-code and other comments</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/27090">M110 Get Command Line Number</a></li>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/27037">Return 0 for bad index in Temperature::getHeaterPower</a></li>
+<li>🔨 Sim pins / INI cleanup</a></li>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/27029">Solid background for DWIN_MARLINUI text</a></li>
+<li>🎨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27046">Fix MarlinUI "untyped" string args</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27051">Warn about Input Shaping + I2S_STEPPER_STREAM</a></li>
+<li>✅ <a href="https://github.com/MarlinFirmware/Marlin/pull/27060">Fix CI badge</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/27061">Ender-3 V2 LCD with SKR 3[EZ]</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/27064">Quickly apply touch screen fan/laser edit</a></li>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/27105">Fix cutter power extra '%'</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/26793">SHOW_CUSTOM_BOOTSCREEN for HD44780</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/27100">Fix multi-byte menu string buffer overrun</a></li>
+<li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/27107">Ensure distinct languages</a></li>
+<li>🔨 Sim needs GLM_ENABLE_EXPERIMENTAL</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/27063">Fix FT_MOTION block reference</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27092">Windows Simulator needs -DGLM_ENABLE_EXPERIMENTAL</a></li>
+<li>⚡ <a href="https://github.com/MarlinFirmware/Marlin/pull/27013">️Fix motion smoothness</a></li>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/27074">Fix Ender 2 Pro EXP1-7 pin</a></li>
+<li>⏪ <a href="https://github.com/MarlinFirmware/Marlin/pull/27088">️Revert DELTA Z endstop homing patch</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/27031">Move LASER_POWER_TRAP cruise to cruise block</a></li>
+<li>🐛 Reorder `FLOAT_SQ`</a></li>
+<li>🧑‍💻 <a href="https://github.com/MarlinFirmware/Marlin/pull/27086">Define, apply F_CPU on HC32</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/27085">Fix HC32 temperature ADC</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/27084">Fix HC32 watchdog timeout</a></li>
+<li>🎨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27036">Apply TERN0/1 for some contexts</a></li>
+<li>🧑‍💻 FLOAT_SQ macro</a></li>
+<li>⚡ <a href="https://github.com/MarlinFirmware/Marlin/pull/27089">️Add / enforce min_entry_speed_sqr</a></li>
+<li>📝 <a href="https://github.com/MarlinFirmware/Marlin/pull/27075">MPCTEMP is tested</a></li>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/27087">Motor PWM followup</a></li>
+<li>🧑‍💻 Controller warning as macro</a></li>
+<li>📝 <a href="https://github.com/MarlinFirmware/Marlin/pull/26998">Use "based on" for partial ProUI</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/26962">LCD Bed Tramming fixes</a></li>
+<li>🔧 Undef motor current PWM for unused axes</a></li>
+<li>🎨 Apply MUL_TERN</a></li>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/27070">Fix AT90USB1286 PIO upload</a></li>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/27071">Fix Nextion cstr/fstr typo</a></li>
+<li>⚡ <a href="https://github.com/MarlinFirmware/Marlin/pull/26720">️FT_MOTION : Core and other refinements</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/26723">New encoder logic & debounce</a></li>
 <li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/27032">Fix printf et.al. expecting F-strings</a></li>
 <li>🧑‍💻 <a href="https://github.com/MarlinFirmware/Marlin/pull/27040">Improve make tests-all-local</a></li>
 <li>🎨 <a href="https://github.com/MarlinFirmware/Marlin/pull/26949">Clarify some string parameters</a></li>

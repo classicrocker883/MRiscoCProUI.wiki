@@ -9,22 +9,23 @@ Templates:
 
 <html>
 <body>
-<h1 align="center">FEBRUARY 2024</h1>
+<h1 align="center">MAY 2024 Rev.2</h1>
 <p><a style="float:right" target="_blank"rel="noopener noreferrer nofollow"><img src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/main.jpg" width="270" height="480" align="right" style="max-width: 100%;"></a></p>
 <h4 align="center">Continually updating with Marlin <b><a href="https://github.com/MarlinFirmware/Marlin">bugfix-2.1.x</a></b></h4>
 <h3 align="center"><sub>⬂ List of recent updates ⬃</sub></h3>
 <h2 align="center"><a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/What's-New-in-this-Release">What's new in this release</a></h2>
-<h3 align="center">Version: <b>2.1.3f-2-ender3</b></h3>
+<h3 align="center">Version: <b>2.1.3f-5-ender3-2</b></h3>
 <h3 align="center">⍟If you have not yet updated your <i>LCD</i> by flashing the new <i>DWIN_SET</i> (updated since: November Rev.1), please do so now!⍟</h3>
 <br>
-<p>BTT SKR Mini E3 <i>V3</i> / <i>V2</i> / <i>V3.0.1</i> finally supported for ProUI - (4.3" Stock Aquila/Ender-3V2 Color LCD)<br>
-<sup>If you have a TFT or <b>other</b> display, you can request firmware *<i>.bin</i> files to be made, or compile your own</sup></p>
+<p><li>BTT SKR Mini E3 <i>V3</i> / <i>V2</i> / <i>V3.0.1</i> finally supported for ProUI - (4.3" Stock Aquila/Ender-3V2 Color LCD)</li>
+<sup>If you have a TFT or <b>other</b> display, you can request firmware *<i>.bin</i> files to be made, or compile your own</sup>
+<li><a href="https://biqu.equipment/products/microprobe-v1-0-for-b1-printers-h2-extruders-ender-3">BIQU MicroProbe V2.0</a> is now supported with file ending in "<i>-MP</i>" suffix</li></p>
 <h3><a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-install-the-firmware">How to install the firmware</a></h3>
 
 ---
 
 <p>This is a <b>universal firmware</b> that has been optimized and enhanced for both the Voxelab Aquila and Creality Ender-3 V2/S1.
-This is based on <a href="https://github.com/mriscoc/Ender3V2S1/">MriscoC's Professional Firmware for the Creality Ender-3 V2/S1</a>. This particular build release is for the LCD color displays of <b>Creality Ender-3 V2/S1</b> or similar variant. If you are using a <b>Voxelab</b> brand screen or experience the encoder knob direction backwards, you can try the <a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3f-2">Aquila build here</a>.</p>
+This is based on <a href="https://github.com/mriscoc/Ender3V2S1/">MriscoC's Professional Firmware for the Creality Ender-3 V2/S1</a>. This particular build release is for the LCD color displays of <b>Creality Ender-3 V2/S1</b> or similar variant. If you are using a <b>Voxelab</b> brand screen or experience the encoder knob direction backwards, you can try the <a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3f-5-2">Aquila build here</a>.</p>
 <br>
 </body>
 </html>
@@ -36,7 +37,7 @@ This is based on <a href="https://github.com/mriscoc/Ender3V2S1/">MriscoC's Prof
 >
 >- For a <b>Creality</b> board, put it in the root folder of the drive
 ><sup>Or *unless* otherwise specified</sup>
-
+<br>
 
 > [!IMPORTANT]
 > 🚩
@@ -153,6 +154,8 @@ the <b><a href="https://github.com/classicrocker883/MRiscoCProUI/releases/latest
 <li>[ -IS ]<br> | Input Shaping | <i>Only</i> if you mean to do the initial calibration
 <dt>(May require a special breakout board or test prints (similar to Linear Advance), more information below)</dt></li>
 <li>[ -MPC ]<br> | MPC Autotune | (replaces <b>PID</b> for hotend)</li>
+<li>[ -MP]<br> | BIQU MicroProbe V2.0 | (alternative to <b>CR</b>/<b>3D</b>/<b>BL</b>/-<b>TOUCH</b>)</li>
+<sup>Use <b>ONLY</b> this firmware ending in "<i>-MP</i>" if you <b>DO</b> have this probe</sup>
 </ul>
 *Reminder: Do not use `Input Shaping` (file ending with <i>-IS</i>) <b>unless</b> you do the necessary calibration. Prints will be effected.
 <br>
@@ -292,6 +295,12 @@ The newer colorful one has a more rainbow like characteristic</p>
 <br>
 <p>Firmware files not yet posted under <b>Assets</b> may be available at a later time. <br>Feel free to make a request for anything specific.</p><p><em> You can still use this source code to compile firmware for other printers, but they will not be able to use the Professional User Interface without the specific LCD screen. In that case, you rather use the most current Marlin source code.
 You may also modify your printer to meet these requirements</em>.</p>
+<br>
+<h3>Special Contributions:</h3>
+
+@Nazar78
+@gcardoso22
+@wlkmanist
 <br>
 <h2>Precompiled Firmware⤵️</h2>
 </body>

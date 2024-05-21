@@ -9,12 +9,12 @@ Templates:
 
 <html>
 <body>
-<h1 align="center">FEBRUARY 2024 Rev.1</h1>
+<h1 align="center">MAY 2024 Rev.2</h1>
 <p><a style="float:right" target="_blank"rel="noopener noreferrer nofollow"><img src="https://github.com/classicrocker883/MRiscoCProUI/assets/18502096/30ed1822-e5d5-4be5-9283-636390933178" width="270" height="480" align="right" style="max-width: 100%;"></a></p>
 <h4 align="center">Continually updating with Marlin <b><a href="https://github.com/MarlinFirmware/Marlin">bugfix-2.1.x</a></b></h4>
 <h3 align="center"><sub>⬂ List of recent updates ⬃</sub></h3>
 <h2 align="center"><a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/What's-New-in-this-Release">What's new in this release</a></h2>
-<h3 align="center">Version: <b>2.1.3f-2-1</b></h3>
+<h3 align="center">Version: <b>2.1.3f-5-HC32-2</b></h3>
 <h3 align="center">⍟If you have not yet updated your <i>LCD</i> by flashing the new <i>DWIN_SET</i> (updated since: November Rev.1), please do so now!⍟</h3>
 </body>
 </html>
@@ -35,7 +35,7 @@ The screen <b>freezes and restarts</b> when SD card is inserted. This means that
 ---
 
 <p>This is a <b>universal firmware</b> that has been optimized and enhanced for both the Voxelab Aquila and Creality Ender-3 V2/S1.
-This is based on <a href="https://github.com/mriscoc/Ender3V2S1/">MriscoC's Professional Firmware for the Creality Ender-3 V2/S1</a>. This particular build release is for the LCD color displays of <b>Voxelab Aquila</b> or similar variant. If you are using a <b>Creality</b> brand screen or experience the encoder knob direction backwards, you can try the <i>-TJC</i> version, or the <a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3f-2-ender3">Ender-3V2 build here</a>.</p>
+This is based on <a href="https://github.com/mriscoc/Ender3V2S1/">MriscoC's Professional Firmware for the Creality Ender-3 V2/S1</a>. This particular build release is for the LCD color displays of <b>Voxelab Aquila</b> or similar variant. If you are using a <b>Creality</b> brand screen or experience the encoder knob direction backwards, you can try the <i>-TJC</i> version, or the <a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3f-5-ender3-2">Ender-3V2 build here</a>.</p>
 <br>
 </body>
 </html>
@@ -47,7 +47,7 @@ This is based on <a href="https://github.com/mriscoc/Ender3V2S1/">MriscoC's Prof
 >
 >- For <a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3e-HC32b">JyersUI version go here</a>.
 ><sup>It may have less issues.</sup>
->- Use the regular <a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3f-2-1">Aquila build here</a>.
+>- Use the regular <a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3f-5-2">Aquila build here</a>.
 ><sup>If you <b>DO NOT</b> have an HC32 chip.</sup>
 <br>
 
@@ -306,6 +306,12 @@ The newer colorful one has a more rainbow like characteristic</p>
 <br>
 <p>Firmware files not yet posted under <b>Assets</b> may be available at a later time. <br>Feel free to make a request for anything specific.</p><p><em> You can still use this source code to compile firmware for other printers, but they will not be able to use the Professional User Interface without the specific LCD screen. In that case, you rather use the most current Marlin source code.
 You may also modify your printer to meet these requirements</em>.</p>
+<br>
+<h3>Special Contributions:</h3>
+
+@Nazar78
+@gcardoso22
+@wlkmanist
 <br>
 <h2>Precompiled Firmware⤵️</h2>
 </body>
