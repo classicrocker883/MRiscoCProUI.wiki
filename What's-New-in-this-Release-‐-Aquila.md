@@ -9,44 +9,43 @@ Templates:
 
 <html>
 <body>
-<h1 align="center">MAY 2024 Rev.2</h1>
-<h3 align="center">Version: <b>2.1.3f-5-2</b></h3>
-<p><a style="float:right" target="_blank"rel="noopener noreferrer nofollow"><img src="https://github.com/classicrocker883/MRiscoCProUI/assets/18502096/30ed1822-e5d5-4be5-9283-636390933178" width="270" height="480" align="right" style="max-width: 100%;"></a></p>
+<h1 align="center">JUNE 2024</h1>
+<h3 align="center">Version: <b>2.1.3f-6</b></h3>
+<p><a style="float: right;" target="_blank" rel="noopener noreferrer nofollow"><img src="https://github.com/classicrocker883/MRiscoCProUI/assets/18502096/30ed1822-e5d5-4be5-9283-636390933178" width="270" height="480" align="right" style="max-width: 100%;"></a></p>
 <h4 align="center">Continually updating with Marlin <b><a href="https://github.com/MarlinFirmware/Marlin">bugfix-2.1.x</a></b></h4>
 <h3 align="center"><sub>⬂ List of recent updates ⬃</sub></h3>
 <h3 align="center"><sup><a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/What's-New-in-this-Release">What's new in this release</a></sup></h3>
-<h3 align="center">⍟<a href="https://classicrocker883.github.io/about/"> Firmware Selector </a>⍟</h3>
+<h3 align="right">⍟<a href="https://classicrocker883.github.io/firmware-selector"> Firmware Selector </a>⍟</h3><a href="https://classicrocker883.netlify.app/firmware-selector"><img src="https://classicrocker883.github.io/assets/img/firmware-selector.gif" width="200" height="200" align="right"></a>
 </body>
 </html>
 
 > [!TIP]
-> You can use the [Firmware Selector](https://classicrocker883.github.io/about/) to help choose your file to download.
+> You can use the [Firmware Selector](https://classicrocker883.github.io/firmware-selector) to help choose which file to download.
 ><h3><a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-install-the-firmware">How to install the firmware</a></h3>
 ><p>To update the firmware, choose the file ending in <i>.bin</i> and place it in your SD card:</p>
 ><sup>(You may need to rename the file if reinstalling or if it doesn't flash the first time)</sup>
 >
 >- For an <b>Aquila</b> board, put it inside a folder named "<i>firmware</i>"
->- For a <b>Creality</b> board, put it in the root folder of the drive
+>- For a <b>Creality</b> board, put it in the <i>root</i> folder of the drive
 ><sup>Or *unless* otherwise specified</sup>
 ><p></p>If you have not yet updated your LCD (since: November Rev.1),
 >
-> please by flash the new <i>DWIN_SET</i> now!
+> please flash the new <i>DWIN_SET</i> now!
 
 ---
 
 <html>
 <body>
 <p>This is a <b>universal firmware</b> that has been optimized and enhanced for both the Voxelab Aquila and Creality Ender-3 V2/S1.
-    This is based on <a href="https://github.com/mriscoc/Ender3V2S1/">MriscoC's Professional Firmware for the Creality Ender-3 V2/S1</a>. This particular build release is for the LCD color displays of <b>Voxelab Aquila</b> or similar variant. If you are using a <b>Creality</b> brand screen you can try the <i>-TJC</i> version, or the <a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3f-5-ender3-2">Ender-3V2 build here</a>.</p>
-<br>
+<br>This is based on <a href="https://github.com/mriscoc/Ender3V2S1/">MriscoC's Professional Firmware for the Creality Ender-3 V2/S1</a>. This particular build release is for the LCD color displays of <b>Voxelab Aquila</b> or similar variant. However, firmware for Aquila C2 monochrome LCD (128x64) are available. If you are using a <b>Creality</b> brand screen you can try the <i>-TJC</i> version, or the <a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3f-6-ender3">Ender-3V2 build here</a>.</p>
 
 <h3>**Recent Updates**</a></h3>
 <ul>
-<p><li><a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3f-5-HC32-2">HC32 Build linked here</a></li>
+<li><a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3f-6-HC32">HC32 Build linked here</a></li>
 <li>Aquila C2 w/ monochrome 12864 LCD is supported having standard UI</li>
 <li>BTT SKR Mini E3 <i>V3</i> / <i>V2</i> / <i>V3.0.1</i> finally supported for ProUI - (4.3" Stock Aquila/Ender-3V2 Color LCD)</li>
 <dd><sup>If you have a TFT or <b>other</b> display, you can request firmware *<i>.bin</i> files to be made, or compile your own</sup></dd>
-<li><a href="https://biqu.equipment/products/microprobe-v1-0-for-b1-printers-h2-extruders-ender-3">BIQU MicroProbe V2.0</a> is now supported with "<i>_BMP</i>" prefix</li></p>
+<li><a href="https://biqu.equipment/products/microprobe-v1-0-for-b1-printers-h2-extruders-ender-3">BIQU MicroProbe V2.0</a> is now supported with <i>_BMP</i> prefix</li>
 </ul>
 <br>
 
@@ -71,9 +70,9 @@ Templates:
 
 > [!WARNING]
 > ### 🚧Please be aware of the following:
-> ⚠️Previous [Gcode Preview Thumbnails issue](https://github.com/classicrocker883/MRiscoCProUI/issues/64) has been FIXED! Thank you @Nazar78 for your help.
+> ⚠️Previous [Gcode Preview Thumbnails Issue](https://github.com/classicrocker883/MRiscoCProUI/issues/64) has been FIXED! Thank you @Nazar78 for your help.
 >
-> While using **_BLT-** or **_MM-** versions, if you encounter the bed Mesh not saving...
+> While using *_BLT* or *_MM* versions, if you encounter the bed Mesh not saving...
 > [This workaround](https://github.com/classicrocker883/MRiscoCProUI/issues/41#issuecomment-1600065609) resolves the issue without having to redo the mesh again.
 >
 >   1. Build Mesh (first time)
@@ -86,8 +85,8 @@ Templates:
 >>     M501 ; Load settings
 >>     M420 S1 ; Pull your mesh bed level
 >>     ;(Remaining Gcode / Start Print)>>>
-> If you experience _[this issue](https://github.com/mriscoc/Ender3V2S1/wiki/Slicer-G-code-Scripts)_ as it starts printing --> **Mesh leveling data is drawing over the printing screen**
-> Go to **[Slicer Gcode Scripts](https://github.com/classicrocker883/MRiscoCProUI/wiki/Slicer-G-code-Scripts)**
+> If you experience _[this issue](https://github.com/mriscoc/Ender3V2S1/issues/1009)_ as it starts printing --> **Mesh leveling data is drawing over the printing screen**
+> Go to **[Slicer Gcode Scripts](https://github.com/mriscoc/Ender3V2S1/wiki/Slicer-G-code-Scripts)**
 
 <br>
 
@@ -143,28 +142,44 @@ Templates:
 </blockquote>
 <br>
 <h2>📚Versions</h2>
+<dl>
+<dt>These are the configurations offered:</dt>
+</dl>
+<h3>Bed Leveling Options</h3>
 <ul>
 <li><b>[ _Default-NP ]</b>: Use if you have a near stock machine</li><sup>Default No Probe</sup>
 <li><b>[ _MM ]</b>: Create a bed mesh without an auto bed probe</li><sup><a href="https://marlinfw.org/docs/gcode/G029-mbl.html" rel="nofollow">Manual Mesh Bed Leveling</a></sup>
 <li><b>[ _BLT ]</b>: Use if you have a CR/3D/BL-Touch level sensor installed.</li><sup><a href="https://marlinfw.org/docs/features/auto_bed_leveling.html" rel="nofollow">Bilinear Auto Bed Leveling</a></sup>
 <li><b>[ _UBL ]</b>: Similar to both MM and BLT - with more options. Recommended over BLT</li><sup><a href="https://marlinfw.org/docs/features/unified_bed_leveling.html" rel="nofollow">Unified Bed Leveling</a></sup>
 </ul>
-<h3>Special versions</h3>
-<dt>These are the special configurations offered:</dt>
-<dd><sup>(List of file prefixes and suffixes)</sup></dd>
+<h3>Special Versions</h3>
+<dl>
+<dt><sup>(List of file prefixes and suffixes)</sup></dt>
+</dl>
 <ul>
 <li>[ -ProUI-EX ]<br> | ProUI Extra Features | <dt>Toolbar, change bed physical dimensions, and other special features and options</dt></li>
-<li>[ -IS ]<br> | Input Shaping | (similar to Linear Advance)
-<dt>Use <b>ONLY</b> if you mean to do the initial calibration</dt>
-<dt>✶May require a special breakout board or test prints, more information below</dt></li>
-<li>[ -MPC ]<br> | MPC Autotune | (replaces <b>PID</b> for hotend)</li>
-<li>[ -PLR ]<br> | Power-Loss Recovery | (resumes where a print job left off when there is a <i>power outage</i>)</li>
-<li>[ _SPRT13 ]<br> | Sprite Extruder | (uses thermistor # 13)</li>
-<li>[ _IND ]<br> | Inductive Sensor | (probe used on X3/S2 models)</li>
-<li>[ _BMP ]<br> | BIQU MicroProbe V2.0 | (alternative to <b>CR</b>/<b>3D</b>/<b>BL</b>/-<b>TOUCH</b>)</li>
-<sup>Use <b>ONLY</b> this firmware with "<i>_BMP</i>" if you <b>DO</b> have this probe</sup>
+<p></p>
+<dd><ins><b>LCD Displays</b></ins></dd>
+<li>[ DWIN ]<br> | Stock DWIN LCD | (No actual prefix)</li>
+<li>[ TJC- ]<br> | Creality TJC LCD | (As aftermarket or sometimes used in stock Creality machines)</li>
+<li>[ C2- ]<br> | Monochrome 128x64 LCD | (Used in Aquila C2 and original Ender-3/CR-10)</li>
+<sup>This has <b>NO</b> ProUI capabilities</sup>
+<p></p>
+<dd><ins><b>Features</b></ins></dd>
+<li>[ _SPRT13 ]<br> | Sprite Extruder | (Uses thermistor # 13)</li>
+<li>[ _IND ]<br> | Inductive Sensor | (Probe used on X3/S2 models)</li>
+<li>[ _BMP ]<br> | BIQU MicroProbe V2.0 | (Alternative to <b>CR</b>/<b>3D</b>/<b>BL</b>/-<b>Touch</b>)</li>
+<sup>Use <b>ONLY</b> this firmware with <i>_BMP</i> if you <b>DO</b> have this probe</sup>
+<p></p>
+<dd><ins><b>Options</b></ins></dd>
+<li>[ -IS ]<br> | Input Shaping | (Similar to <b>Linear Advance</b>)</li>
+<sup>Use <b>ONLY</b> if you mean to do the initial calibration✶</sup>
+<li>[ -MPC ]<br> | MPC Autotune | (Replaces <b>PID</b> for hotend)</li>
+<li>[ -PLR ]<br> | Power-Loss Recovery | (Resumes where a print job left off when there is a <i>power outage</i>)</li>
 </ul>
-✶Reminder: Do not use `Input Shaping` (file ending with <i>-IS</i>) <b>unless</b> you do the necessary calibration. Prints will be effected. <br><sup> See <b>Related Information</b></sup>
+<sup>✶Reminder: Do not use `Input Shaping` (file suffix <i>-IS</i>) <b>unless</b> you do the necessary calibration.<br>
+Prints will be effected regardless. May require a special breakout board or test prints to calibrate.<br>
+See <a href="#information"><b>Related Information below</b></a></sup>
 <br>
 <h3>UBL Information</h3>
 <p>Binaries with UBL in their filename are similar to the bilinear leveling of <i>BLT</i>, but with extra features to provide users with more control and information. There are multiple guides about UBL, it's recommend reading about it before using this type of leveling system.</p>
@@ -173,7 +188,7 @@ Templates:
 <li><a href="https://www.3dmakerengineering.com/blogs/3d-printing/unified-bed-leveling-marlin" rel="nofollow">https://www.3dmakerengineering.com/blogs/3d-printing/unified-bed-leveling-marlin</a></li>
 <li><a href="https://hackaday.com/2022/01/14/3d-printering-getting-started-with-universal-bed-leveling/" rel="nofollow">https://hackaday.com/2022/01/14/3d-printering-getting-started-with-universal-bed-leveling/</a></li>
 </ul>
-<h3>Related Information</h3>
+<h3 id="information">Related Information</h3>
 <ul>
 <li>All firmware version types have Linear Advance enabled <dd><a href="https://github.com/mriscoc/Special_Configurations/releases/tag/LinearAdvance">Linear Advance</a> - M900</dd></li>
 <li>Input Shaping is enabled with files ending with "<i>-IS</i>"<dd><a href="https://github.com/mriscoc/Special_Configurations/releases/tag/InputShaping">Input Shaping</a> - M593</dd>
@@ -247,8 +262,8 @@ Templates:
 <li>Toolbar with 12 configurable shortcut actions.</li>
 </ul>
 <br>
-<p>This shows the two types of meshviewer as an example<br>
-The newer colorful one has a more rainbow like characteristic</p>
+<p>This shows the two types of meshviewer as an example;<br>
+the newer colorful one has a more rainbow like characteristic:</p>
 <p><a target="_blank" rel="noopener noreferrer nofollow"><img align="left" src="https://firebasestorage.googleapis.com/v0/b/vsix-e2247.appspot.com/o/20230601_024101.jpg?alt=media&token=e3e4d698-c94e-45e7-a737-40cc7cee8a9c&_gl=1*avq7fv*_ga*MTE1MDg0NDQ3My4xNjg1ODIwMDE3*_ga_CW55HF8NVT*MTY4NTgyMDAxNi4xLjEuMTY4NTgyMTQyMC4wLjAuMA.." width="270" height="480" style="max-width: 100%;"></a></p>
 <p><a target="_blank" rel="noopener noreferrer nofollow"><img src="https://firebasestorage.googleapis.com/v0/b/vsix-e2247.appspot.com/o/20230601_024312.jpg?alt=media&token=cbf0e249-625c-4b53-ba59-3c3d9baae963&_gl=1*1u5bnq0*_ga*MTE1MDg0NDQ3My4xNjg1ODIwMDE3*_ga_CW55HF8NVT*MTY4NTgyMDAxNi4xLjEuMTY4NTgyMTU2OS4wLjAuMA.." width="270" height="480" style="max-width: 100%;"></a></p>
 <br>
@@ -310,10 +325,13 @@ The newer colorful one has a more rainbow like characteristic</p>
 
 ### Special Contributions:
 
-@Nazar78  
-@gcardoso22  
+@Nazar78
+@gcardoso22
 @wlkmanist
 
+<br>
+
+<p>You can try the <b>Firmware Selector</b> if you need help choosing the right firmware for your printer.</p><a href="https://classicrocker883.netlify.app/firmware-selector"><img src="https://classicrocker883.github.io/assets/img/firmware-selector.png" width="200" height="200"></a>
 <br>
 
 ## Precompiled Firmware⤵️

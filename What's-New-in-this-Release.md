@@ -10,6 +10,61 @@ List of changes throughout all releases. <br>
 <sub>Starting with Most Recent [in Decending order]</sub>
 </h4>
 <ul>
+<li>🩹⚡ <a href="https://github.com/MarlinFirmware/Marlin/pull/27035">️Fix judder, optimize planner</a></li>
+<li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/27219">Simplify sensitive pins</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/27222">Skip REINIT_NOISY_LCD for I2C OLED</a></li>
+<li>🩹 LCD_CONTRAST => LCD_CONTRAST_INIT</a></li>
+<li>🩹 Fix/Add Malyan M300 E0_AUTO_FAN_PIN</a></li>
+<li>⚡ <a href="https://github.com/MarlinFirmware/Marlin/pull/27199">️Load/init settings after showing boot-screen</a></li>
+<li>🩹 Set color 1 on DOGM clear</a></li>
+<li>✅ <a href="https://github.com/MarlinFirmware/Marlin/pull/27215">Add `fail-fast: true` default strategy to build test CI</a></li>
+<li>🚸 MarlinUI:: clear_for_drawing</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27209">TMC2100 is STANDALONE</a></li>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/27194">Don't reinit i2c LCDs</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/27201">PLR: Add FR and Flow</a></li>
+<li>⚡ <a href="https://github.com/MarlinFirmware/Marlin/pull/27204">️Implement CALIBRATION_GCODE as endstop</a></li>
+<li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/27200">Warning for ZV Shaping on CoreQZ</a></li>
+<li>🔨 Fatal error for wrong GCC on macOS Native Sim</a></li>
+<li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/27175">Nonlinear Extrusion optional Adaptive Smoothing</a></li>
+<li>♻️ <a href="https://github.com/MarlinFirmware/Marlin/pull/27180">DISABLE_ENCODER => NO_BACK_MENU_ITEM</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/27177">Mount media early for POWER_LOSS_RECOVERY</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/27179">Fix homing when FT Motion exists</a></li>
+<li>🧑‍💻 <a href="https://github.com/MarlinFirmware/Marlin/pull/27112">Adjust pulse_phase_isr code guards</a></li>
+<li>⚡ <a href="https://github.com/MarlinFirmware/Marlin/pull/27178">️Optimize LPC176x set_pwm_duty</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27157">Build scripts cleanup</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/27171">Fix step oversampling with NONLINEAR_EXTRUSION</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/27158">AnyCubic Vyper LCD improvements</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27167">Rename AnyCubic Vyper binary</a></li>
+<li>🚸🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/26261">Anycubic Vyper fixes</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/27162">Nonlinear Extrusion polynomial Av^2+Bv+C</a></li>
+<li>🚸 Prefer friendly Power Off over Auto-unalive</a></li>
+<li>🔧 Assume RAMPS_CREALITY is not CR2020</a></li>
+<li>📝 "Boards Manager"</a></li>
+<li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/27143">Overridable SUICIDE_PIN for RAMPS_CREALITY</a></li>
+<li>🚸🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/27111">SW SPI Mode 3 for U8G on STM32</a></li>
+<li>🎨 Misc. SPI cleanup</a></li>
+<li>🧑‍💻 USE_SOFTWARE_SPI => SDFAT_USE_SOFTWARE_SPI</a></li>
+<li>🧑‍💻 U8G_SPI_USE_MODE_3 for *_MINI_12864</a></li>
+<li>⚡ <a href="https://github.com/MarlinFirmware/Marlin/pull/27149">️Optimize LPC176x pin toggle</a></li>
+<li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/27137">Fix Z_MULTI_ENDSTOPS pin post-process</a></li>
+<li>✏️ <a href="https://github.com/MarlinFirmware/Marlin/pull/27138">Fix comma typo</a></li>
+<li>📝 Remove dead video links</a></li>
+<li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/27113">Minimum Stepper Pulse in Nanoseconds</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/26754">ExtUI: Shaping, Probing limits</a></li>
+<li>🧑‍💻 Fix test STM32F103RC_btt_USB</a></li>
+<li>🔨 Update SAMD51 build deps</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/27132">Fix NONE, ALL, EVAL macro collision</a></li>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/27129">Longer3D LK has ONBOARD_SDIO</a></li>
+<li>🚸 Fix SD nav after "one click print" (2)</a></li>
+<li>🚸 Fix SD nav after "one click print"</a></li>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/27119">Even more Z input shaper followup</a></li>
+<li>📝 <a href="https://github.com/MarlinFirmware/Marlin/pull/27116">Update Input Shaping comments</a></li>
+<li>🧑‍💻 More language cleanup</a></li>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/27118">Z input shaper followup</a></li>
+<li>🧑‍💻 Remove unused strings, label some</a></li>
+<li>🩹 Fix LCD getFreeTxBuffer typo</a></li>
+<li>🎨 PGM => _P rename</a></li>
+<li>🧑‍💻 Clarify media "mounted"</a></li>
 <li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/27003">Ender-3 V3 board CR4NS200320C13</a></li>
 <li>🎨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27028">Decimal TMC address</a></li>
 <li>🧑‍💻 <a href="https://github.com/MarlinFirmware/Marlin/pull/27108">Address trailing spaces</a></li>
@@ -77,7 +132,7 @@ List of changes throughout all releases. <br>
 <li>🎨 <a href="https://github.com/MarlinFirmware/Marlin/pull/26990">Match unit test folder structure to code</a></li>
 <li>✅ <a href="https://github.com/MarlinFirmware/Marlin/pull/26991">Skip compile tests when editing unit tests</a></li>
 <li>📝 <a href="https://github.com/MarlinFirmware/Marlin/pull/26959">Improve Freeze Feature comment</a></li>
-<li> <a href="https://github.com/MarlinFirmware/Marlin/pull/26977">add ui_api.h include</a></li>
+<li><a href="https://github.com/MarlinFirmware/Marlin/pull/26977">add ui_api.h include</a></li>
 <li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/26979">Fix auto-assignment errors for J and U axis</a></li>
 <li>🚨 <a href="https://github.com/MarlinFirmware/Marlin/pull/26984">Fix buffer overrun warning in UBL</a></li>
 <li>🎨 <a href="https://github.com/MarlinFirmware/Marlin/pull/26981">Rename some G-code files</a></li>
@@ -289,7 +344,7 @@ List of changes throughout all releases. <br>
 <li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/26556">config.ini / JSON dump by @section</a></li>
 <li>🚸 Just "warn" on SD fail</a></li>
 <li>🐛⚡ <a href="https://github.com/MarlinFirmware/Marlin/pull/26074">️ FT_MOTION improvements</a></li>
-<li> <a href="https://github.com/MarlinFirmware/Marlin/pull/26533">Fix Creality E3 "Free-runs"</a></li>
+<li><a href="https://github.com/MarlinFirmware/Marlin/pull/26533">Fix Creality E3 "Free-runs"</a></li>
 <li>🔧 Fix IDEX home check</a></li>
 <li>🔧 Update fan 0 conflict check</a></li>
 <li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/25636">Creality E3 Free-runs Silent Motherboard</a></li>
