@@ -10,6 +10,58 @@ List of changes throughout all releases. <br>
 <sub>Starting with Most Recent [in Decending order]</sub>
 </h4>
 <ul>
+<li>👷 Use char in binary send</a></li>
+<li>🔨 Suggest gcc14 for macOS Sim</a></li>
+<li>🔨 Use -g2 for macOS Sim build to fix warnings</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27301">Rename BTT SKR V2.0 PIO envs</a></li>
+<li>📝 Config section reorganization</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/27303">Optional thermistors in Info Menu</a></li>
+<li>👷 <a href="https://github.com/MarlinFirmware/Marlin/pull/26975">Local URL checking script</a></li>
+<li>🔨 No CONFIG_EXAMPLES_DIR in config signature</a></li>
+<li>👷 <a href="https://github.com/MarlinFirmware/Marlin/pull/27293">Add optimal `stepper.set_e_position`</a></li>
+<li>👷 ATOMIC_SECTION macros</a></li>
+<li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/27292">Assert EDGE_STEPPING with TMC drivers</a></li>
+<li>👷 <a href="https://github.com/MarlinFirmware/Marlin/pull/27288">Add Simulator CI test</a></li>
+<li>🧑‍💻 <a href="https://github.com/MarlinFirmware/Marlin/pull/27283">Update HC32 CRITICAL_SECTION macros</a></li>
+<li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/27284">Prevent LCD_PINS_EN false pin conflict</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27285">Fix preflight checks order</a></li>
+<li>🎨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27286">fix endif comment</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/27279">FT Motion tune menu</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27276">MarlinSimUI updates</a></li>
+<li>🚸 Revert FT Motion tune menu</a></li>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/27272">Fix _MAX type warning</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/27146">Fix UI behavior for G29 with retry</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/26555">Improved menu responsiveness with MarlinUI + U8Glib.</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/26785">FT Motion: Linear Advance adjustments</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/26670">FT_MOTION Menu available in situ</a></li>
+<li>🧑‍💻 <a href="https://github.com/MarlinFirmware/Marlin/pull/26848">FT Motion: Individual axis shaping, new buffer management</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/27260">XTLW boards</a></li>
+<li>🩹 Fix PINS_EXIST usage</a></li>
+<li>🧑‍💻 <a href="https://github.com/MarlinFirmware/Marlin/pull/27261">Fix pins debug / FastIO issues</a></li>
+<li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/27262">USART6 for STM32, expand port range</a></li>
+<li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/27263">Fix MKS Base default 1.4 RGB pins</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/27190">Fix NUM_ENDSTOP_STATES with Z_MIN_PROBE = Z_MIN</a></li>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/26881">Clock-based planner trapezoidal nominal_rate</a></li>
+<li>🔧 Fallback STRING_CONFIG_H_AUTHOR</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/27255">Fix ERR_EEPROM_NOPROM result</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/25680">RS485 support with G-code M485</a></li>
+<li>Update preflight-checks.py for windows</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/27186">Fix G33 display precision</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/27248">Edit IS frequency while moving</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27249">Auto-replace BOTH / EITHER in configs</a></li>
+<li>Update README.md with hotlink to all supported boards</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/27197">SD card wake on insert, status screen on remove</a></li>
+<li>🧑‍💻 Conditional HAS_LED_POWEROFF_TIMEOUT</a></li>
+<li>🧑‍💻 Use "enum class"</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/27072">FAN_KICKSTART_LINEAR</a></li>
+<li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/27218">English as default on MKS H43</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/27211">Fix E3S1PRO DGUS builds</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/27210">Fix YHCB2004 builds</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/27208">Fix backlash intial direction</a></li>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/27207">Fix "calibration" endstop report</a></li>
+<li>🔥 <a href="https://github.com/MarlinFirmware/Marlin/pull/27240">Drop BTT Manta XFER environments</a></li>
+<li>🔥 <a href="https://github.com/MarlinFirmware/Marlin/pull/27230">Drop BOARD_BIGTREE_SKR_V1_2 "renamed" reference</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/27220">Update Zonestar OLEDs to SPI</a></li>
 <li>🩹⚡ <a href="https://github.com/MarlinFirmware/Marlin/pull/27035">️Fix judder, optimize planner</a></li>
 <li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/27219">Simplify sensitive pins</a></li>
 <li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/27222">Skip REINIT_NOISY_LCD for I2C OLED</a></li>
@@ -144,7 +196,7 @@ List of changes throughout all releases. <br>
 <li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/26874">Add Dagoma D6 as found in DiscoUltimate v2 TMC</a></li>
 <li>✨🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/26845">HC32 - Add SERIAL_DMA, fix SDIO and MEATPACK</a></li>
 <li>✅ <a href="https://github.com/MarlinFirmware/Marlin/pull/26968">Add unit tests for macros.h</a></li>
-<li>⏪ <a href="https://github.com/MarlinFirmware/Marlin/pull/26967">️ Revert unintended README changes</a></li>
+<li>⏪ <a href="https://github.com/MarlinFirmware/Marlin/pull/26967">Revert unintended README changes</a></li>
 <li>✅ <a href="https://github.com/MarlinFirmware/Marlin/pull/26965">Unit test improvements</a></li>
 <li>✅ <a href="https://github.com/MarlinFirmware/Marlin/pull/26948">Add unit testing framework</a></li>
 <li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/26957">Fix M936 in features.ini</a></li>
@@ -293,7 +345,7 @@ List of changes throughout all releases. <br>
 <li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/26052">Fix SPI TFT for STM32F1/F4</a></li>
 <li>🎨 Clean up ws</a></li>
 <li>✏️ Fix CTC_A10S_A13 typo</a></li>
-<li>⚡ <a href="https://github.com/MarlinFirmware/Marlin/pull/26615">️ Slimmer null T command</a></li>
+<li>⚡ <a href="https://github.com/MarlinFirmware/Marlin/pull/26615">Slimmer null T command</a></li>
 <li>🎨 <a href="https://github.com/MarlinFirmware/Marlin/pull/26626">Followup to optional M111/M115</a></li>
 <li>🎨 Clean up some checks & includes</a></li>
 <li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/26572">Fix hangs in DUE native USB</a></li>
@@ -312,7 +364,7 @@ List of changes throughout all releases. <br>
 <li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/26591">Fix, extend FAN / AUTOFAN confict check</a></li>
 <li>🩹 Restore usleep for native / sim</a></li>
 <li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/26578">BigTreeTech Manta M8P V2.0</a></li>
-<li>⚡ <a href="https://github.com/MarlinFirmware/Marlin/pull/26557">️ Optimize FT_MOTION</a></li>
+<li>⚡ <a href="https://github.com/MarlinFirmware/Marlin/pull/26557">Optimize FT_MOTION</a></li>
 <li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/26586">TriGorilla Pro default to ONBOARD_SDIO</a></li>
 <li>📌 <a href="https://github.com/MarlinFirmware/Marlin/pull/26582">Specify U8glib-HAL@0.5.4</a></li>
 <li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/26585">Newer Platform & Toolchain for STM32G0</a></li>
@@ -343,7 +395,7 @@ List of changes throughout all releases. <br>
 <li>🔧 Up to 12 PWM fans</a></li>
 <li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/26556">config.ini / JSON dump by @section</a></li>
 <li>🚸 Just "warn" on SD fail</a></li>
-<li>🐛⚡ <a href="https://github.com/MarlinFirmware/Marlin/pull/26074">️ FT_MOTION improvements</a></li>
+<li>🐛⚡ <a href="https://github.com/MarlinFirmware/Marlin/pull/26074">FT_MOTION improvements</a></li>
 <li><a href="https://github.com/MarlinFirmware/Marlin/pull/26533">Fix Creality E3 "Free-runs"</a></li>
 <li>🔧 Fix IDEX home check</a></li>
 <li>🔧 Update fan 0 conflict check</a></li>
@@ -357,7 +409,7 @@ List of changes throughout all releases. <br>
 <li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/26466">Adjust Progress / Completion</a></li>
 <li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/26501">Encoder improvements</a></li>
 <li>🩹  Fix UBL debug output</a></li>
-<li>⚡ <a href="https://github.com/MarlinFirmware/Marlin/pull/26513">️ Use strlcpy with buffer size</a></li>
+<li>⚡ <a href="https://github.com/MarlinFirmware/Marlin/pull/26513">Use strlcpy with buffer size</a></li>
 <li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/26512">Use PIO versioning</a></li>
 <li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/26470">Voxelab Aquila N32</a></li>
 <li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/26494">Fix tool-change E prime</a></li>
@@ -394,12 +446,12 @@ List of changes throughout all releases. <br>
 <li>🧑‍💻 <a href="https://github.com/MarlinFirmware/Marlin/pull/26462">Use ftpl for item strings</a></li>
 <li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/26353">BD_SENSOR_PROBE_NO_STOP</a></li>
 <li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/26460">Fix PANDA ZHU missing #endif</a></li>
-<li>👽 <a href="https://github.com/MarlinFirmware/Marlin/pull/26457">️ Update Teensy 4.0/4.1 Serial</a></li>
+<li>👽 <a href="https://github.com/MarlinFirmware/Marlin/pull/26457">Update Teensy 4.0/4.1 Serial</a></li>
 <li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/26446">Configurable FR/Flow edit ranges</a></li>
 <li>🧑‍💻 <a href="https://github.com/MarlinFirmware/Marlin/pull/26456">Add sim launch example for Windows</a></li>
 <li>🐛 Fix expand_u8str_P string substitution</a></li>
 <li>⚡️ Tiny string optimization</a></li>
-<li>⚡ <a href="https://github.com/MarlinFirmware/Marlin/pull/26449">️ Fix MMU2 sscanf bug, optimize</a></li>
+<li>⚡ <a href="https://github.com/MarlinFirmware/Marlin/pull/26449">Fix MMU2 sscanf bug, optimize</a></li>
 <li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/26453">Fix JyersUI/ProUI narrowing</a></li>
 <li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/26308">Fixes for ProUI popup, abort</a></li>
 <li>🌐 <a href="https://github.com/MarlinFirmware/Marlin/pull/26428">Regenerate Russian font data</a></li>
@@ -453,7 +505,7 @@ List of changes throughout all releases. <br>
 <li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/26266">Move Debug menu down</a></li>
 <li>🧑‍💻 <a href="https://github.com/MarlinFirmware/Marlin/pull/26264">Update .editorconfig settings</a></li>
 <li>🌐 <a href="https://github.com/MarlinFirmware/Marlin/pull/26208">Update Italian language</a></li>
-<li>⚡ <a href="https://github.com/MarlinFirmware/Marlin/pull/26153">️ Faster COMPACT_MARLIN_BOOT_LOGO</a></li>
+<li>⚡ <a href="https://github.com/MarlinFirmware/Marlin/pull/26153">Faster COMPACT_MARLIN_BOOT_LOGO</a></li>
 <li>🔥 <a href="https://github.com/MarlinFirmware/Marlin/pull/26198">Automatic minimum planner junction speed</a></li>
 <li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/26167">Fix Input Shaping max_isr_rate with Distinct E factors</a></li>
 <li>🧑‍💻 Misc. LCD / string updates</a></li>
