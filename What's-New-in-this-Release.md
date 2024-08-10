@@ -10,6 +10,17 @@ List of changes throughout all releases. <br>
 <sub>Starting with Most Recent [in Decending order]</sub>
 </h4>
 <ul>
+<li>🎨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27275">Improve LulzBot FTDI Eve Touch UI</a></li>
+<li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/27302">BIQU MicroProbe + FT_MOTION sanity-check</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/27274">Fix MPC differential tuning</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27319">Rename "BTT" things, MCU-based SKR 2</a></li>
+<li>⏪ <a href="https://github.com/MarlinFirmware/Marlin/pull/27307">️Hold BTT renaming for later</a></li>
+<li>📝 <a href="https://github.com/MarlinFirmware/Marlin/pull/27310">Tweak G26 O description</a></li>
+<li>🎨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27312">Python style tweaks</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27314">Use Adafruit NeoPixel 1.12.3</a></li>
+<li>🚸 G42 P as flag (not bool)</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/27281">Implement G60 / G61 to spec</a></li>
+<li>👷 <a href="https://github.com/MarlinFirmware/Marlin/pull/27309">Smarter Flags<N> templates</a></li>
 <li>👷 Use char in binary send</a></li>
 <li>🔨 Suggest gcc14 for macOS Sim</a></li>
 <li>🔨 Use -g2 for macOS Sim build to fix warnings</a></li>
