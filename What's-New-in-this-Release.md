@@ -10,6 +10,79 @@ List of changes throughout all releases. <br>
 <sub>Starting with Most Recent [in Decending order]</sub>
 </h4>
 <ul>
+<li>🧑‍💻 Ignores for Aider AI</a></li>
+<li>🎨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27497">Planner cosmetics</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/27499">Fix SHAPING_MENU X frequency edit</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/27501">Restore Object Cancel info on Power-Loss Recovery</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27494">Pins Debugging fix and cleanup</a></li>
+<li>🧑‍💻 Update log_machine_info</a></li>
+<li>🎨 Arduino IDE pins comments, generate version</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/27469">EDITABLE_HOMING_FEEDRATE for ProUI</a></li>
+<li>📝 Config end block comments</a></li>
+<li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/27471">Better BABYSTEP_MULTIPLICATOR_Z sanity-checks</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/27482">MKS UI long filename WiFi upload</a></li>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/27474">Fix FT Motion LPC176x build</a></li>
+<li>🌐 <a href="https://github.com/MarlinFirmware/Marlin/pull/27476">Update Italian translation</a></li>
+<li>📌 <a href="https://github.com/MarlinFirmware/Marlin/pull/27484">Pin Ubuntu Runner to 22.04</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/27480">Fix LCD SPI on DUE</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27483">Python config helpers</a></li>
+<li>🧑‍💻 Fix Zed LSP setting</a></li>
+<li>🚸 LED menu tweaks</a></li>
+<li>🚸 EEPROM reset messages</a></li>
+<li>🚸 Ignore first click on asleep LCD</a></li>
+<li>🚸 Strings MSG_ZPROBE_[XYZ[OFFSET</a></li>
+<li>🎨 Outdent, adjust comments</a></li>
+<li>📝 Clarify STRING_CONFIG_H_AUTHOR</a></li>
+<li>🧑‍💻 Language import adjustments</a></li>
+<li>🔨 Update legacy Makefile</a></li>
+<li>📝 Star History</a></li>
+<li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/27110">Fix LIN_ADVANCE + Extra Axes sanity check</a></li>
+<li>♻️ BTT_SKR_3 => BTT_SKR_V3_0</a></li>
+<li>📝 <a href="https://github.com/MarlinFirmware/Marlin/pull/27325">Fix comment missing ')'</a></li>
+<li>🐛 Keep DMA2_Channel1 for STM32F1xx</a></li>
+<li>🎨 Apply some #ifndef</a></li>
+<li>♻️ BTT_SKR_V3_0 => BTT_SKR_3</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/27334">PELTIER_BED</a></li>
+<li>🔧 Fix Z3_USE_ENDSTOP check</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/27456">EDITABLE_HOMING_FEEDRATE / M210</a></li>
+<li>✨ Rename @ strings _A => _N</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/27409">CONTROLLER_FAN_BED_HEATING</a></li>
+<li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/27455">Sort out MMU2 / MMU3</a></li>
+<li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/27416">FT Motion Linear Advance K factor nnnn.nn</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/27361">BigTreeTech SKRat V1.0</a></li>
+<li>✅ Remove extra config restore</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/27449">GCODE_CASE_INSENSITIVE for Emergency Parser</a></li>
+<li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/27454">Retain LCD_LANGUAGE for TFT_COLOR_UI</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/25652">G28 / G30 return for failed probe deploy</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/25864">Sovol SV06 Plus Touchscreen</a></li>
+<li>🧑‍💻 Remove CREALITY_RTS refs</a></li>
+<li>🔨 Suppress variant build warnings</a></li>
+<li>🔨 Use env[PLATFORM]</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27433">Update platform for MKS Tinybee and others</a></li>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/27439">Fix missing _lcd_toggle_bed_leveling</a></li>
+<li>🧑‍💻 More compatible opt helpers</a></li>
+<li>🔨 Skip bad compilers</a></li>
+<li>✏️ <a href="https://github.com/MarlinFirmware/Marlin/pull/27437">Assisted Tramming threads followup</a></li>
+<li>🧑‍💻 Make sha256sum for archived binary</a></li>
+<li>🧑‍💻 Fix mftest using disabled MOTHERBOARD</a></li>
+<li>🧑‍💻 More compatible Build Scripts</a></li>
+<li>📝 README shorten links, logo credit</a></li>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/27375">Fix E3V2 non-TJC font size</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/27393">Probe / Level Menu</a></li>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/27289">HC32: pin package versions</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/27382">G425 - Compute primary axes before others</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/27381">Fix Dual Servo Toolchange Z Creep</a></li>
+<li>✅ <a href="https://github.com/MarlinFirmware/Marlin/pull/27415">CI check boards.h, pins.h</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/27404">Fix alert level after Stow Z-Probe</a></li>
+<li>✅ mfconfig => Configurations repo</a></li>
+<li>🎨 LCD pins cleanup - Sept 8</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27353">Put Tronxy CXY products in build folder</a></li>
+<li>🔧 No "base" needed for minimal config (2)</a></li>
+<li>🔧 Tramming screw threads</a></li>
+<li>🔧 Config adjustments</a></li>
+<li>🔧 Use string manglers in scripts</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/27395">Fix extra Z raises</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/27385">Fix STM32 SDIO/FSMC DMA overlap</a></li>
 <li>🎨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27275">Improve LulzBot FTDI Eve Touch UI</a></li>
 <li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/27302">BIQU MicroProbe + FT_MOTION sanity-check</a></li>
 <li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/27274">Fix MPC differential tuning</a></li>
