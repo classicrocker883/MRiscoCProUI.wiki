@@ -2,19 +2,49 @@ Read this FIRST:
 ---
 ### You should use `200x200` for thumbnail size!
 - Ignore anything that says *230x180* and use **200x200** instead.
+---
+This firmware allows to show a preview ([DACAI screens may need a firmware upgrade](https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-generate-a-gcode-preview#dacai-screen-units)) of G-code that have a jpeg thumbnail (maximum of 20kbytes) coded in base64 and automatically embedded using a script by the slicer.
+
+>[!WARNING]
+>If you send the G-code file to the micro SD card using Octoprint, the thumbnail and any other information additional to pure G-code could be stripped.  
+Test if your firmware and screen are capable to show a preview; use this [G-code test file](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/cura/SimpleCuraTest.gcode) (use right-click and select "`save link as...`")
+
+>[!NOTE]
+>Your G-code file name must have only standard characters, do not use Chinese, Russian or other special characters.
+
+CHEP video review of the G-code preview feature: <https://youtu.be/Q-OA9_t9bGc>
+
+[![CHEP video review of the G-code preview](https://img.youtube.com/vi/Q-OA9_t9bGc/sddefault.jpg)](https://youtu.be/Q-OA9_t9bGc)
+
+## Prerequisites 
+To be able to generate G-code with thumbnail it is necessary to install **[Python 3](https://www.python.org/downloads/)** and a script/plugin in your slicer.  
+Prusa/Super Slicer also requires the Python <a href="#check">`Pillow`</a> library.  
+The scripts are only tested with the latest stable slicer version.  
+There is no guarantee of support for unstable versions (Alpha, Beta, etc.)
+
+First download the **correct** script/plugin:
+
+* [Prusa/Super Slicer](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/prusa-superslicer/CreateHeaderAndThumbnail.py)
+* [Cura](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/cura/CreateJPEGThumbnail.py)
+
+Use right-click and select "`save link as...`" open the file with a text editor, compare with the file posted here and follow the procedure described bellow.
+
+## Install the script/plugin
+
+### For Prusa/Super Slicer
 - Find which Python version you have and it's directory location.  
 <sub>Open **CMD** *Command Prompt* and type</sub>  
-<sup>`python --version`</sup> or <sup>`python3 --version`</sup>    
-<sup>`where python`</sup> or <sup>`where python3`</sup>  
+<sup>`python --version`</sup> or <sup>`python3 --version`</sup>  
+<sup>`where python`</sup> or <sup>`where python3`</sup>
 
-```q
+```r
 C:\Users\User>python --version
 --> Python 3.11.4
 
 C:\Users\User>python3 --version
 --> Python 3.10.12
 ```
-```shell
+```sh
 C:\Users\User>where python
 --> C:\Program Files\Python311\python.exe
 --> C:\Program Files\msys64\mingw64\bin\python.exe
@@ -25,166 +55,140 @@ C:\Users\User>where python3
 --> C:\Users\User\AppData\Local\Microsoft\WindowsApps\python3.exe
 ```
 
-- Then take that information and enter it into PrusaSlicer like so
+- Then take that information and enter it into PrusaSlicer like so:
 
 <img src="https://github.com/classicrocker883/MRiscoCProUI/assets/18502096/1d73e6ba-08ba-4a92-9a05-65174bdb94c9" width="756" height="312">
 
+Save the downloaded script in a **known location**
 
----
-This firmware allows to show a preview ([DACAI screens may need a firmware upgrade](https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-generate-a-gcode-preview#dacai-screen-units)) of g-codes that have a jpeg thumbnail (maximum of 20kbytes)
-coded in base64 and automatically embedded using a script by the slicer.
+![Prusa 2](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/prusa-superslicer/prusasettings2.png)
 
->[!WARNING]
->If you send the g-code file to the micro SD card using Octoprint, the thumbnail and any other information additional to pure g-code could be stripped. Test if your firmware and screen are capable to show a preview;
-use this [gcode test file](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/cura/SimpleCuraTest.gcode)
-(use right-click and select `save link as...`)
+Write the location of your Python installation and script on the slicer.  
+**Print settings > Output options > Post-processing scripts**
 
->[!NOTE]
->Your G-code file name must have only standard characters, do not use Chinese, Russian or other special characters.
+![Prusa 3](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/prusa-superslicer/prusasettings3.png)
 
-CHEP video review of the g-code preview feature: <https://youtu.be/Q-OA9_t9bGc>   
-  
-[![CHEP video review of the g-code preview](https://img.youtube.com/vi/Q-OA9_t9bGc/sddefault.jpg)](https://youtu.be/Q-OA9_t9bGc)
+Requires expert mode to be enabled in the upper right corner of the program to see the setting.  
+In **Printers > General > Firmware**, write **200x200/JPG** for the G-code thumbnails.
 
-For be able to generate g-code with thumbnail it is necessary to install
-**[Python 3](https://www.python.org/downloads/)** and a script/plugin in your slicer. Prusa/Super Slicer also requires the Python `Pillow` library. The scrips are only tested with the latest stable slicer version. There is no guarantee of support for unstable versions (Alpha, Beta, etc.)
-
-First download the **correct** script/plugin:  
-
-* [Prusa/Super Slicer](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/prusa-superslicer/CreateHeaderAndThumbnail.py)
-* [Cura](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/cura/CreateJPEGThumbnail.py)
-
-Use right-click and select "**save link as...**" open the file with a text editor, compare with the file posted here and follow the
-procedure described bellow.
-
-## Install the script/plugin  
-
-### For Prusa/Super Slicer
-
-Save the downloaded script in a **known location**  
-  
-![Prusa 2](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/prusa-superslicer/prusasettings2.png)  
-  
-Write the location of your Python installation and script on the slicer
-**Print settings / Output options:**   
-  
-![Prusa 3](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/prusa-superslicer/prusasettings3.png)  
-
-Requires expert mode to be enabled in the upper right corner of the program to see the setting. In **printer settings / General** write **200x200** for the G-code thumbnails.
-  
-![Prusa 1](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/prusa-superslicer/prusasettings1.png)  
-
-For Prusa Slicer v2.5+  
-![PrusaSlicer2.5+](https://github.com/classicrocker883/MRiscoCProUI/raw/HEAD/slicer%20scripts/prusa-superslicer/PrusaSlicer2.5%2B.jpg)
+![Prusa 1](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/prusa-superslicer/prusasettings1.png)
 
 #### MAC devices
-Most MAC come with python2 installed from factory, install and verify that you have python3. You might need to open a Mac terminal and type "which python3" without quotes. This will output the python3 path, for example: `/Library/Frameworks/Python.framework/Versions/3.9/bin/python3`
+Most MAC come with python2 installed from factory, install and verify that you have python3.  
+You might need to open a Mac terminal and type `which python3`. This will output the python3 path, for example:  
+`/Library/Frameworks/Python.framework/Versions/3.9/bin/python3`
 
-This path will then need to be copied into the post processing section of PrusaSlicer, followed by a space, then the path to the python script. Like this:
+This path will then need to be copied into the **Post-processing scripts** section of PrusaSlicer, followed by a space, then the path to the python script.  
+All in one line, like this:
 
-```shell
+```sh
 /Library/Frameworks/Python.framework/Versions/3.9/bin/python3 /Users/username/Desktop/GCodePreview/PrusaSlicer_JPEG_Preview.py;
 ```
-All in one line. Also check that you have the Pillow library installed.
+<a href="#check">Also check that you have the Pillow library installed.</a>
 
 ### For Cura
-  
-Go to the `Help` menu on **Cura** and select `Show Configuration Folder` in Windows you will get an explorer opened in the path inside of your user profile folder: `C:\Users\NameOfUser\AppData\Roaming\cura\...`, Close **Cura** and save the downloaded script in the `scripts` folder:
-  
-![Cura 1](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/cura/curacopyscript.jpg)  
-  
-Open **Cura**, go to menu `Extensions > Post Processing > Modify G-Code` and press `Add a script`, then select the script from the **post
-processing plugin popup**   
 
-![Cura 2](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/cura/curasettings1.png)  
-   
-Pay attention to the name of the selected script `Create JPEG Thumbnail`  
-  
-![Cura 3](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/cura/curasettings2.png)   
+Go to the `Help` menu on **Cura** and select `Show Configuration Folder` in Windows you will get an explorer opened in the path inside of your user profile folder: `C:\Users\<User>\AppData\Roaming\cura\...`, Close **Cura** and save the downloaded script in the `scripts` folder:
+
+![Cura 1](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/cura/curacopyscript.jpg)
+
+Open **Cura**, go to menu **Extensions > Post Processing > Modify G-Code** and press `Add a script`, then select the script from the `Post Processing Plugin` **popup**:
+
+![Cura 2](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/cura/curasettings1.png)
+
+Pay attention to the name of the selected script `Create JPEG Thumbnail`.  
+You may need to add the value `200` like so:
+
+![Cura 3](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/cura/curasettings2.png)
 
 ## Octoprint
-Because the printer does not have the preview data if you print from Octoprint, it is not possible to show in the printer display, if you want to see the generated thumbnail in Octoprint, you must to install the plugin [Slicer Thumbnails](https://plugins.octoprint.org/plugins/prusaslicerthumbnails/)  
+Because the printer does not have the preview data if you print from Octoprint, it is not possible to show in the printer display, if you want to see the generated thumbnail in Octoprint, you must to install the plugin [Slicer Thumbnails](https://plugins.octoprint.org/plugins/prusaslicerthumbnails/)
 
 ![Slicer Thumbnails](https://plugins.octoprint.org/assets/img/plugins/prusaslicerthumbnails/screenshot_thumbnail.png)
 
 ## Troubleshooting
+### Remove cache
+Try removing the **pycache** folder from the path where you saved the script.
 
-Open your script file with a text editor and compare with the posted file maybe it is corrupt.
-Check if the extension of the file is `*.py` and not `*.py.txt` (some computers could hide the file extension)
+### Check Python
+In Windows, open a **CMD** window to check where Python is installed with
+these commands:
 
-**Header from the Prusa / Super Slicer script**:
-```python
-#!/usr/bin/env python3
-
-# ------------------------------------------------------------------------------
-# Prusa / Super Slicer post-processor script for the Professional Firmware
-# URL: https://github.com/mriscoc/Ender3V2S1
-# Miguel A. Risco-Castillo
-# version: 1.5
-# date: 2022/05/29
-#
-# Contains code from the jpg re-encoder thumbnail post processor script:
-# github.com/alexqzd/Marlin/blob/Gcode-preview/Display%20firmware/gcode_thumb_to_jpg.py
-# ------------------------------------------------------------------------------
-...
+```sh
+>python -V
+Python 3.10.4   <-- Could be other 3.1.X version (V is in uppercase)
 ```
 
-**Header from the Cura script**:
-```python
-#------------------------------------------------------------------------------
-# Cura JPEG Thumbnail creator
-# Professional firmware for Ender3v2
-# Miguel A. Risco-Castillo
-# version: 1.4
-# date: 2022-05-18
-#
-# Contains code from:
-# https://github.com/Ultimaker/Cura/blob/master/plugins/PostProcessingPlugin/scripts/CreateThumbnail.py
-#------------------------------------------------------------------------------
-...
-```
-
-Remove the pycache folder from the path where you saved the script.  
-
-In Windows it is possible to check where is Python installed with
-the command (open a cmd window)
-
-```
+```sh
 >where python
 C:\Python\python.exe   <-- It is an example and depends on your Python installation
 ```
 
-Open a terminal and confirm that your Python installation is ok:
-```
->python -V
-Python 3.10.4   <-- Could be other 3.1.X version (V is in uppercase)
-```
-Check if you have Pillow installed:
-```
->pip3 list Pillow
+### Check if you have Pillow installed
+```sh
+>pip list Pillow
 Package Version
 ------- -------
 Pillow  9.1.1   <-- Pillow must be on the list!
 ```
 
-### Installing the Pillow Python library
+### Check Headers
+Open your script file with a text editor and compare with the posted file maybe it is corrupt.  
+Check if the extension of the file is `*.py` and not `*.py.txt` (some computers could hide the file extension)
 
-Some systems come with python2 installed from factory, which does not incorporate pip. Users are required to install python3, which ships with pip3.
+#### Header from the Prusa / Super Slicer script
+```python
+#!/usr/bin/env python3
 
-Also, Pillow library could be missing, to install it use:
+# ------------------------------------------------------------------------------
+# Orca / Prusa / Super Slicer post-processor script for the Professional Firmware
+# URL: https://github.com/mriscoc/Ender3V2S1
+# Miguel A. Risco-Castillo
+# version: 2.2
+# date: 2023/12/10
+#
+# Contains code from the jpg re-encoder thumbnail post processor script:
+# github.com/alexqzd/Marlin/blob/Gcode-preview/Display%20firmware/gcode_thumb_to_jpg.py
+# ------------------------------------------------------------------------------
+```
 
-```shell
->pip install Pillow
+#### Header from the Cura script
+```python
+#------------------------------------------------------------------------------
+# Cura JPEG Thumbnail creator post processing script
+# MRiscoCProUI firmware
+# Miguel A. Risco-Castillo
+# ClassicRocker883
+# version: 2.2
+# date: 2024-05-25
+#
+# Contains thumbnail code from:
+# https://github.com/Ultimaker/Cura/blob/master/plugins/PostProcessingPlugin/scripts/CreateThumbnail.py
+#------------------------------------------------------------------------------
+```
+
+<h3 id=check>Installing the Pillow Python library</h3>
+
+Some systems come with python2 installed from factory, which does not incorporate pip.
+Install *pip* using:
+```sh
+python3 -m ensurepip --upgrade
 ```
 -OR-
-```shell
->pip3 install Pillow
+```sh
+python3 get-pip.py
 ```
-You may also add `python3 -m` as prefix before *pip* or *pip3* command to suppress any warnings.
+
+Pillow library could be missing, to install it use:
+```sh
+pip install --upgrade Pillow
+```
+
+You may also add `python3 -m` as prefix before *pip* to suppress any warnings.
 
 ### QR code screen glitches
 If you get a screen as the image then you have an incompatible font in your screen unit. You can try to correct
-this, flashing your screen unit with a compatible display asset: https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-update-the-display 
+this, flashing your screen unit with a compatible display asset: https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-update-the-display
 
 ![QRGlitches](https://user-images.githubusercontent.com/2745567/163877924-c8e3af32-ba6c-4a72-944a-1c3d15870c98.png)
 
