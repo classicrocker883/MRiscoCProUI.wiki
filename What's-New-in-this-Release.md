@@ -10,6 +10,68 @@ List of changes throughout all releases. <br>
 <sub>Starting with Most Recent [in Decending order]</sub>
 </h4>
 <ul>
+<li>🚸 Filter 'G29 S0' in ABL</a></li>
+<li>🧑‍💻 Comment temperature methods, fix error spam</a></li>
+<li>🎨 Remove extra hotend temp update</a></li>
+<li>⚡ <a href="https://github.com/MarlinFirmware/Marlin/pull/27131">️ Improve pulse timing, fix LPC176x jitter</a></li>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/26278">Advance tone queue when muted, tuning</a></li>
+<li>🎨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27539">LCD conditional cleanup</a></li>
+<li>🔨 More informative probe conflict message (2)</a></li>
+<li>🎨 Servo angles tweaks</a></li>
+<li>🔨 More informative probe conflict message</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27570">Fix ESP32 build</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27488">Reduce some 256KB Maple builds</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/27567">G34 Z-align in ProUI Home menu</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/27099">Fix HC32 Clock Configuration</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27550">Update hc32.ini</a></li>
+<li>📝 <a href="https://github.com/MarlinFirmware/Marlin/pull/27563">TinyBee note: 5V out-only pins!</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27561">Fix ESP32 build</a></li>
+<li>📝 <a href="https://github.com/MarlinFirmware/Marlin/pull/27560">Add Bluesky badge</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27562">Update config.ini, move undefs</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27549">Improve build script compatibility</a></li>
+<li>🎨 #include cleanup</a></li>
+<li>📝 Delete extra Ender-3 V2 README</a></li>
+<li>📌 <a href="https://github.com/MarlinFirmware/Marlin/pull/27554">Update, pin LPC PIO framework</a></li>
+<li>🔨 Improve build scripts</a></li>
+<li>🔨 Fix schema.py ; Add build_example --index=N</a></li>
+<li>🎨 Trinamic cleanup</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/27531">Fix/improve Sovol SV06 Plus</a></li>
+<li>🧑‍💻 <a href="https://github.com/MarlinFirmware/Marlin/pull/27533">Python scripts cleanup, improve</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/27540">Adapt runout distance for FILAMENT_MOTION_SENSOR</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/27466">Mellow/Fly RRF E3 V1.0</a></li>
+<li>📝 Update HAL documentation, README</a></li>
+<li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/27515">Update Octopus EXP-2-10, WiFi pins</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/27532">Show probe/level menu for tramming</a></li>
+<li>🧑‍💻 <a href="https://github.com/MarlinFirmware/Marlin/pull/27542">Fix some ExtUI return types</a></li>
+<li>🧑‍💻 Fix up APPLY_STEP macros</a></li>
+<li>📝 Update README.md</a></li>
+<li>🧑‍💻 Fix archive clean for build_example</a></li>
+<li>🔥 Drop support for DevIoT, Atom</a></li>
+<li>🩹 Update RP2040 pins debugging</a></li>
+<li>✅ Use Marlin-maintained TMCStepper</a></li>
+<li>🩹 Daily cleanup Nov 18</a></li>
+<li>🧑‍💻 Improve scripts to build examples</a></li>
+<li>📝 Describe more codes in gcode.h</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/27520">Fix BLTouch, Runout pins for Ender 2P v2.4 S4</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/27516">G34 fail safely</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27528">Fix path handling for generic variant</a></li>
+<li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/27522">Direct Stepping sanity checks</a></li>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/27507">Fix E3V2 types, other warnings</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/27518">Fix menu homing feedrate display</a></li>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/27521">Fix G61 with no extruders</a></li>
+<li>🔧 *_ENABLE_ON is LOW/HIGH</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/27473">Set hybrid edit range to 999</a></li>
+<li>🧑‍💻 Fix pinsformat.py pin pattern recognition</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/27458">M820 Report temporary M810-M819 macros</a></li>
+<li>🔧 Extra axis serial RX pins</a></li>
+<li>🔧 Automatic Trinamic RX pins</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/27504">Fix Thermocouple flags, allow bed only</a></li>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/27495">Update Ender-3 V3 SE pins</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/24042">RP2040 HAL with BTT SKR Pico</a></li>
+<li>🔧 Config @ section adjustments</a></li>
+<li>🔧 Longer LK prefer Onboard SD</a></li>
+<li>🔧 More Quick Sensorless Homing warning</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27502">Simplify generic variants, update DFU tool</a></li>
 <li>🧑‍💻 Ignores for Aider AI</a></li>
 <li>🎨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27497">Planner cosmetics</a></li>
 <li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/27499">Fix SHAPING_MENU X frequency edit</a></li>
