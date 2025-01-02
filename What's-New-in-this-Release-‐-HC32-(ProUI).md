@@ -9,8 +9,8 @@ Templates:
 
 <html>
 <body>
-<h1 align="center">JUNE 2024</h1>
-<h3 align="center">Version: <b>2.1.3f-6-HC32</b></h3>
+<h1 align="center">DECEMBER 2024</h1>
+<h3 align="center">Version: <b>2.1.3f-12-HC32</b></h3>
 <p><a style="float: right;" target="_blank" rel="noopener noreferrer nofollow"><img src="https://github.com/classicrocker883/MRiscoCProUI/assets/18502096/30ed1822-e5d5-4be5-9283-636390933178" width="270" height="480" align="right" style="max-width: 100%;"></a></p>
 <h4 align="center">Continually updating with Marlin <b><a href="https://github.com/MarlinFirmware/Marlin">bugfix-2.1.x</a></b></h4>
 <h3 align="center"><sub>⬂ List of recent updates ⬃</sub></h3>
@@ -37,11 +37,13 @@ Templates:
 <html>
 <body>
 <p>This is a <b>universal firmware</b> that has been optimized and enhanced for both the Voxelab Aquila and Creality Ender-3 V2/S1.
-<br>This is based on <a href="https://github.com/mriscoc/Ender3V2S1/">MriscoC's Professional Firmware for the Creality Ender-3 V2/S1</a>. This particular build release is for the LCD color displays of <b>Voxelab Aquila</b> or similar variant. However, firmware for Aquila C2 monochrome LCD (128x64) are available. If you are using a <b>Creality</b> brand screen you can try the <i>-TJC</i> version, or the <a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3f-6-ender3">Ender-3V2 build here</a>.</p>
+<br>This is based on <a href="https://github.com/mriscoc/Ender3V2S1/">MriscoC's Professional Firmware for the Creality Ender-3 V2/S1</a>. This particular build release is for the LCD color displays of <b>Voxelab Aquila</b> or similar variant. However, firmware for <b>Aquila C2</b> monochrome LCD (128x64) are available. If you are using a <b>Creality</b> brand screen you can try the <i>-TJC</i> version, or the <a id="versions" href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3f-12-ender3">Ender-3V2 build here</a>.</p>
 
 <h3>**Recent Updates**</a></h3>
 <ul>
-<li><a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3f-6">Other Aquila Builds linked here</a></li>
+<li><code>POWER_LOSS_RECOVERY</code> and <code>EDITABLE_HOMING_FEEDRATE</code> is now available in most, if not <b>all</b>, builds</li>
+<dd><sup>Firmware with this <i>prefix</i> (<i>-PLR</i>) is not showing, but this feature <b>is</b> available</sup></dd>
+<li><a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3f-12">Other Aquila Builds linked here</a></li>
 <li>Aquila C2 w/ monochrome 12864 LCD is supported having standard UI</li>
 <li>BTT SKR Mini E3 <i>V3</i> / <i>V2</i> / <i>V3.0.1</i> finally supported for ProUI - (4.3" Stock Aquila/Ender-3V2 Color LCD)</li>
 <dd><sup>If you have a TFT or <b>other</b> display, you can request firmware *<i>.bin</i> files to be made, or compile your own</sup></dd>
@@ -89,7 +91,8 @@ Templates:
 >>     M420 S1 ; Pull your mesh bed level
 >>     ;(Remaining Gcode / Start Print)>>>
 > If you experience _[this issue](https://github.com/mriscoc/Ender3V2S1/issues/1009)_ as it starts printing --> **Mesh leveling data is drawing over the printing screen**
-> Go to **[Slicer Gcode Scripts](https://github.com/mriscoc/Ender3V2S1/wiki/Slicer-G-code-Scripts)**
+> The correct way of set the start G-code script is detailed in: **[Slicer Gcode Scripts](https://github.com/mriscoc/Ender3V2S1/wiki/Slicer-G-code-Scripts)**
+> Otherwise I would advice just **not** using `G29` to build a mesh in the Gcode, but instead manually make one before printing, or just make one mesh for all prints.
 
 <br>
 
@@ -105,19 +108,19 @@ Templates:
 -----------------------------
 </dl>
 <ul>
-<li>HOST_KEEPALIVE_FEATURE</li>
+<li><code>HOST_KEEPALIVE_FEATURE</code></li>
 <dd><sup>Sends a busy status message to the host</sup></dd>
-<li>PREHEAT_2_LABEL</li>
+<li><code>PREHEAT_2_LABEL</code></li>
 <dd><sup>'ABS'</sup></dd>
-<li>PREHEAT_3_LABEL</li>
+<li><code>PREHEAT_3_LABEL</code></li>
 <dd><sup>'Warmup'</sup></dd>
-<li>G26_MESH_VALIDATION</li>
+<li><code>G26_MESH_VALIDATION</code></li>
 <dd><sup>G26</sup></dd>
-<li>NOZZLE_CLEAN_FEATURE</li>
+<li><code>NOZZLE_CLEAN_FEATURE</code></li>
 <dd><sup>G12 P&lt;#&gt; S&lt;#&gt; T&lt;#&gt;</sup></dd>
-<li>HAS_LOCKSCREEN</li>
+<li><code>HAS_LOCKSCREEN</code></li>
 <dd><sup>Simple lockscreen</sup></dd>
-<li>ACTIVATE_MESH_ITEM</li>
+<li><code>ACTIVATE_MESH_ITEM</code></li>
 <dd><sup>Active Mesh Leveling menu option</sup></dd>
 </ul>
 <br>
@@ -126,18 +129,18 @@ Templates:
 -----------------------------
 </dl>
 <ul>
-<li>POWER_LOSS_RECOVERY</li>
+<li><code>POWER_LOSS_RECOVERY</code></li>
 <dd><sup>Continue Print after Power-Loss</sup></dd>
-<li>M114_DETAIL</li>
+<li><code>M114_DETAIL</code></li>
 <dd><sup>Use 'M114' for details to check planner calculations</sup></dd>
-<li>CANCEL_OBJECTS</li>
+<li><code>CANCEL_OBJECTS</code></li>
 <dd><sup>Use 'M486' to allow Marlin to skip objects</sup></dd>
-<li>AUTO_REPORT_POSITION</li>
+<li><code>AUTO_REPORT_POSITION</code></li>
 <dd><sup>M154 S&lt;seconds&gt;</sup></dd>
-<li>EXTENDED_CAPABILITIES_REPORT</li>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&gt; M115_GEOMETRY_REPORT
-<dd><sup>M115 output</sup></dd>
-<li>REALTIME_REPORTING_COMMANDS</li>
+<li><code>EXTENDED_CAPABILITIES_REPORT</code></li>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&gt; <code>M115_GEOMETRY_REPORT</code>
+<dd><sup>'M115' outputs Firmware Capabilities (enabled features)</sup></dd>
+<li><code>REALTIME_REPORTING_COMMANDS</code></li>
 <dd><sup>Report position and state of the machine</sup></dd>
 </ul>
 <br>
@@ -160,25 +163,41 @@ Templates:
 <dt><sup>(List of file prefixes and suffixes)</sup></dt>
 </dl>
 <ul>
-<li>[ -ProUI-EX ]<br> | ProUI Extra Features | <dt>Toolbar, change bed physical dimensions, and other special features and options</dt></li>
+<dd><ins><b>ProUI Extra Features</b></ins></dd>
+<li><b>[ -ProUI-EX ]</b><br> | Toolbar, change bed physical dimensions | (Change other special features and options without having to reflash)</li>
+<p></p>
+<dd><ins><b>Alternative Boards</b></ins></dd>
+<sub>See under Aquila Model</sub>
+<li><b>[ _SKR-Mini-E3- ]</b><br> | BTT SKR Mini E3 | (V2.0, V3.0, V3.0.1)</li>
+<dd>
+<i>V2</i>: <code>STM32F103RC</code> chip<br>
+<i>V3</i>: <code>STM32G0B1RE</code> chip<br>
+<i>V3_0_1</i>: <code>STM32F401RC</code> chip</dd>
+<sub>See under Ender Model</sub>
+<li><b>[ _E3-Free-runs ]</b><br> | Creality E3 Free-runs | (Creality board - TMC2209 drivers)</li>
+<li><b>[ -S1&lt;F1/F4&gt; ]</b><br> | Creality Ender-3 S1 | (Check to see whether you have F1 or F4)</li>
+<dd>
+<i>-S1-F1</i>: <code>STM32F103RC</code> chip and <code>CREALITY_V24S1_301</code> board<br>
+<i>-S1-F4</i>: <code>STM32F401RC</code> chip and <code>CREALITY_V24S1_301F4</code> board
+</dd>
 <p></p>
 <dd><ins><b>LCD Displays</b></ins></dd>
-<li>[ DWIN ]<br> | Stock DWIN LCD | (No actual prefix)</li>
-<li>[ TJC- ]<br> | Creality TJC LCD | (As aftermarket or sometimes used in stock Creality machines)</li>
-<li>[ C2- ]<br> | Monochrome 128x64 LCD | (Used in Aquila C2 and original Ender-3/CR-10)</li>
+<li><b>[ DWIN ]</b><br> | Stock DWIN LCD | (No actual prefix)</li>
+<li><b>[ TJC- ]</b><br> | Creality TJC LCD | (As aftermarket or sometimes used in stock Creality machines)</li>
+<li><b>[ C2- ]</b><br> | Monochrome 128x64 LCD | (Used in Aquila C2 and original Ender-3/CR-10)</li>
 <sup>This has <b>NO</b> ProUI capabilities</sup>
 <p></p>
 <dd><ins><b>Features</b></ins></dd>
-<li>[ _SPRT13 ]<br> | Sprite Extruder | (Uses thermistor # 13)</li>
-<li>[ _IND ]<br> | Inductive Sensor | (Probe used on X3/S2 models)</li>
-<li>[ _BMP ]<br> | BIQU MicroProbe V2.0 | (Alternative to <b>CR</b>/<b>3D</b>/<b>BL</b>/-<b>Touch</b>)</li>
+<li><b>[ _SPRT13 ]</b><br> | Sprite Extruder | (Uses thermistor # 13)</li>
+<li><b>[ _SPDY5 ]</b><br> | Spider Speedy Ceramic Hotend | (Uses thermistor # 5)</li>
+<li><b>[ _IND ]</b><br> | Inductive Sensor | (Probe used on X3/S2 models)</li>
+<li><b>[ _BMP ]</b><br> | BIQU MicroProbe V2.0 | (Alternative to <b>CR</b>/<b>3D</b>/<b>BL</b>/-<b>Touch</b>)</li>
 <sup>Use <b>ONLY</b> this firmware with <i>_BMP</i> if you <b>DO</b> have this probe</sup>
 <p></p>
 <dd><ins><b>Options</b></ins></dd>
-<li>[ -IS ]<br> | Input Shaping | (Similar to <b>Linear Advance</b>)</li>
+<li><b>[ -IS ]</b><br> | Input Shaping | (Similar to <b>Linear Advance</b>)</li>
 <sup>Use <b>ONLY</b> if you mean to do the initial calibration✶</sup>
-<li>[ -MPC ]<br> | MPC Autotune | (Replaces <b>PID</b> for hotend)</li>
-<li>[ -PLR ]<br> | Power-Loss Recovery | (Resumes where a print job left off when there is a <i>power outage</i>)</li>
+<li><b>[ -MPC ]</b><br> | MPC Autotune | (Replaces <b>PID</b> for hotend)</li>
 </ul>
 <sup>✶Reminder: Do not use `Input Shaping` (file suffix <i>-IS</i>) <b>unless</b> you do the necessary calibration.<br>
 Prints will be effected regardless. May require a special breakout board or test prints to calibrate.<br>
@@ -299,16 +318,7 @@ the newer colorful one has a more rainbow like characteristic:</p>
 </ul>
 <br>
 <h2>Requirements</h2>
-<p>Compatible main boards with the following chips:</p>
-<ul>
-<li>GD32F103R<b>C</b>T6</li>
-<li>N32F103R<b>C</b>T6 / N32G455REL7</li>
-<li>Creality V<b>4.2.2</b></li>
-<li>Creality V<b>4.2.7</b></li>
-<dd><sup>STM32F103RET6</sup><sub> ✶some versions may not fit into RCT6</sub></dd>
-<li>BTT SKR Mini E3 <sub><b>V3</b></sub> / <sub><b>V2</b></sub> / <sub><b>V3.0.1</b></sub></li>
-<dd><sup>STM32G0B1RE / STM32F103RC / STM32F401RC</sup></dd>
-</ul>
+<br>
 <p>Compatible LCD Screens:</p>
 <em>
     <p>You will not be able to use the Professional User Interface without the specific LCD screen.<br>

@@ -4,7 +4,11 @@
 import requests
 import re
 from datetime import datetime, timedelta
-import emoji
+
+try:
+    import emoji
+except ImportError:
+    exit("Failed to install the 'emoji' module. Please try running 'pip install emoji' manually.")
 
 def fetch_commits(url, params):
     commits = []

@@ -10,10 +10,23 @@ List of changes throughout all releases. <br>
 <sub>Starting with Most Recent [in Decending order]</sub>
 </h4>
 <ul>
+<li>✏️ <a href="https://github.com/MarlinFirmware/Marlin/pull/27594">Fix variant.h comment typo</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/27595">Fix S6 V2 TMC communication error</a></li>
+<li>🔨 Fix and improve schema exports</a></li>
+<li>📝 Config feedrate units</a></li>
+<li>🔥 Remove obsolete support files</a></li>
+<li>🩹 Fix build with Color UI touch items</a></li>
+<li>🔨 Scripted build/archive multiple envs (2)</a></li>
+<li>🔨 Scripted build/archive multiple envs</a></li>
+<li>📝 @section calibration => calibrate</a></li>
+<li>🚸 Limited number of DGUS fans</a></li>
+<li>🔨 Versioned ststm32 for BLACKBEEZMINI_V1</a></li>
+<li>🔨 Add offset_address for convenience</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/27579">Prevent very slow 'G29 S{value}'</a></li>
 <li>🚸 Filter 'G29 S0' in ABL</a></li>
 <li>🧑‍💻 Comment temperature methods, fix error spam</a></li>
 <li>🎨 Remove extra hotend temp update</a></li>
-<li>⚡ <a href="https://github.com/MarlinFirmware/Marlin/pull/27131">️ Improve pulse timing, fix LPC176x jitter</a></li>
+<li>⚡ <a href="https://github.com/MarlinFirmware/Marlin/pull/27131">️Improve pulse timing, fix LPC176x jitter</a></li>
 <li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/26278">Advance tone queue when muted, tuning</a></li>
 <li>🎨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27539">LCD conditional cleanup</a></li>
 <li>🔨 More informative probe conflict message (2)</a></li>
@@ -554,7 +567,7 @@ List of changes throughout all releases. <br>
 <li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/26328">SERIAL_DMA</a></li>
 <li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/26466">Adjust Progress / Completion</a></li>
 <li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/26501">Encoder improvements</a></li>
-<li>🩹  Fix UBL debug output</a></li>
+<li>🩹 Fix UBL debug output</a></li>
 <li>⚡ <a href="https://github.com/MarlinFirmware/Marlin/pull/26513">Use strlcpy with buffer size</a></li>
 <li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/26512">Use PIO versioning</a></li>
 <li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/26470">Voxelab Aquila N32</a></li>
@@ -571,7 +584,7 @@ List of changes throughout all releases. <br>
 <li>✅ <a href="https://github.com/MarlinFirmware/Marlin/pull/26490">Fix some action labels</a></li>
 <li>🧑‍💻 <a href="https://github.com/MarlinFirmware/Marlin/pull/26343">More num-to-string digits / precisions</a></li>
 <li>✅ Temporary CI Tests for 2.1.x</a></li>
-<li>✅  Temporarily allow PR against 2.1.x</a></li>
+<li>✅ Temporarily allow PR against 2.1.x</a></li>
 <li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/26311">Fix BLTouch HSMode deploy</a></li>
 <li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/26455">Touch fixes</a></li>
 <li>✅ Auto-label older open [BUG] issues</a></li>
