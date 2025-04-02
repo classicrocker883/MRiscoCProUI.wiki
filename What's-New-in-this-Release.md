@@ -10,6 +10,84 @@ List of changes throughout all releases. <br>
 <sub>Starting with Most Recent [in Decending order]</sub>
 </h4>
 <ul>
+<li>🚸 Disable MIN_CHAMBER_POWER</a></li>
+<li>📝 Informative PID comments</a></li>
+<li>🎨 GD32 MFL followup</a></li>
+<li>🧑‍💻 Menu code cleanup</a></li>
+<li>🔨🩹 Drop old ULTIPANEL sanity check</a></li>
+<li>🔨🩹 Pass Ultipanel with HAS_SLOW_BUTTONS</a></li>
+<li>🔨🩹 Pass Ultipanel with HAS_TOUCH_BUTTONS</a></li>
+<li>🔨🩹 Pass Ultipanel with TOUCH_SCREEN</a></li>
+<li>🧑‍💻 HAS_MOTOR_CURRENT_PWM_Z</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27768">Fix GCC14 / C++23 volatile warnings</a></li>
+<li>🔨🩹 Pass Ultipanel with ADC_KEYPAD</a></li>
+<li>🔨🩹 Misc. code corrections, notes</a></li>
+<li>🧑‍💻 Digipot settings cleanup</a></li>
+<li>🧑‍💻 Move ENABLE to indirection.h</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/27770">Fix E DIR init</a></li>
+<li>🚀 <a href="https://github.com/MarlinFirmware/Marlin/pull/27744">HAL for GD32 MFL</a></li>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/27755">MKS_TINYBEE ADC reference voltage warning</a></li>
+<li>🧑‍💻 Allow for tests on macOS / Windows</a></li>
+<li>🧑‍💻 Tweak MAX7219 test pattern</a></li>
+<li>♻️ ELAPSED / PENDING (ms, start, duration)</a></li>
+<li>🔨 Reduce warnings on types</a></li>
+<li>🎨 Comment long functions end</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/27760">EDITABLE_HOMING_CURRENT</a></li>
+<li>🧑‍💻 Language tweaks</a></li>
+<li>🧑‍💻 Individual TMC flags</a></li>
+<li>🧑‍💻 More robust TERN_ macro</a></li>
+<li>🩹 Cleanup (for STM32 I2C LCD)</a></li>
+<li>🔥 DELTA_MAX_RADIUS</a></li>
+<li>🧑‍💻 Some millis() 'unsigned long'</a></li>
+<li>📌 <a href="https://github.com/MarlinFirmware/Marlin/pull/27672">Clean up ESP32 build</a></li>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/27668">Fix Simulator KILL pin overlap</a></li>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/27667">Fix TOUCH_UI_FTDI_EVE build</a></li>
+<li>🩹 Cleanup (for STM32 I2C LCD)</a></li>
+<li>🧑‍💻 Silence findMissingTranslations grep output</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/26181">ProUI "View Mesh" item</a></li>
+<li>🧑‍💻 ProUI: pre-calculate menu sizes</a></li>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/27748">BTT Manta M8P V2.0 fixes</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/27745">Fix RAMPS AUX1 RX/TX pins</a></li>
+<li>🧑‍💻 Reuse MarlinUI::apply_preheat</a></li>
+<li>🧑‍💻 Lambda for MarlinUI media items</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/26820">Move About / Games to menu bottom</a></li>
+<li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/27700">LCD_PINS_ENABLE => LCD_PINS_EN</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/27551">MAG_MOUNTED_PROBE_SERVO_NR</a></li>
+<li>🧑‍💻 More extensible Temperature::lcd_preheat</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/26864">Chamber Preheat completion</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27720">PowerShell compatibility</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/26713">LCD_DOUBLE_BUFFER</a></li>
+<li>📝 Some config comment updates</a></li>
+<li>🎨 cosmetics</a></li>
+<li>🩹 Update some SD SS pins</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/26200">Improve TFT touch calibrate</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/27731">M550 CONFIGURABLE_MACHINE_NAME</a></li>
+<li>🩹 Fix max Y/Z endstop pins on GMARSH X6 REV1</a></li>
+<li>🔧 BOARD_LCD_SERIAL_PORT</a></li>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/27721">Fix color game compile</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27122">Rename FYSETC S6/Spider envs</a></li>
+<li>🩹🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/27729">Fix LCD_LANGUAGE for HD44780</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/27742">MIN_POWER</a></li>
+<li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/27736">More serial ports for Teensy HALs</a></li>
+<li>📝 Document planner modifier methods</a></li>
+<li>📝 Config comments with units</a></li>
+<li>🔨 Fix CONFIG_EXPORT 1, (embed = 101)</a></li>
+<li>🧑‍💻 Probe Wizard comments</a></li>
+<li>🐛 Fix quoted string value detection</a></li>
+<li>⚡ <a href="https://github.com/MarlinFirmware/Marlin/pull/27718">️ FT Motion: Fill window in makeVector</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/27580">FLY_D5, FLY_DP5, FLY_D7, FLY_D8, FLY_D8_PRO, FLY_SUPER8_PRO, FLY_CDY_V3</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/27590">BUILD_INFO_MENU_ITEM</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/27674">Fix extra echo: in M218 report</a></li>
+<li>📝 Update MAX31865 comment</a></li>
+<li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/27701">Static assert Dual X min/max</a></li>
+<li>💚 <a href="https://github.com/MarlinFirmware/Marlin/pull/27712">Fix Simulator CI build</a></li>
+<li>🎨 Wrap BABYSTEP_SIZE_*</a></li>
+<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/27687">Fix MKS boards runout sensor pins</a></li>
+<li>⚡ <a href="https://github.com/MarlinFirmware/Marlin/pull/27692">️ Always "optimize" FT Motion DIR states</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27693">Fix pioarduino path check for xtensa-esp32</a></li>
+<li>🔨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27655">mac_gcc: Use configured brew/port paths</a></li>
+<li>🎨 Standard logical FLIP(X)</a></li>
+<li>🧑‍💻 More binary file types</a></li>
 <li>✏️ <a href="https://github.com/MarlinFirmware/Marlin/pull/27594">Fix variant.h comment typo</a></li>
 <li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/27595">Fix S6 V2 TMC communication error</a></li>
 <li>🔨 Fix and improve schema exports</a></li>
