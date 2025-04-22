@@ -10,6 +10,49 @@ List of changes throughout all releases. <br>
 <sub>Starting with Most Recent [in Decending order]</sub>
 </h4>
 <ul>
+<li>🐛🔧 Move extra volume flags</a></li>
+<li>🧑‍💻 <a href="https://github.com/MarlinFirmware/Marlin/pull/27806">GD32 fast write non-bool</a></li>
+<li>🧑‍💻 Add stepper/control.cpp (2)</a></li>
+<li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/27808">Malyan M300 / Monoprice Mini alternate orientation</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/27710">SMOOTH_LIN_ADVANCE</a></li>
+<li>🧑‍💻 Add stepper/control.cpp</a></li>
+<li>🧑‍💻 Planner::max_jerk always xyze_pos_t</a></li>
+<li>📌 <a href="https://github.com/MarlinFirmware/Marlin/pull/27801">GD32 platform v1.0.3</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/27800">Fix GD32 ignoring SERIAL_DMA on init</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/27779">Simulator: Virtual servos, BLTouch</a></li>
+<li>🎨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27799">Binary Stream cleanup</a></li>
+<li>🧑‍💻 Clarify DEPLOY_ALARM</a></li>
+<li>🎨 Cosmetic updates, fix alias warning</a></li>
+<li>🩹 Fix Linear Advance edit item</a></li>
+<li>🔨 Suppress generate_version (for now)</a></li>
+<li>🎨 Delete libsam_sam3x8e_gcc_rel.a.txt</a></li>
+<li>🎨 Fix and/or warning</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/27794">Fix missing "echo:" in some reports</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/27797">More frequent button polling</a></li>
+<li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/27791">Fix Servos in GD32 HAL</a></li>
+<li>⚡ <a href="https://github.com/MarlinFirmware/Marlin/pull/27740">️ Optimize PID, increase PID range</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/27759">DEFAULT_ACCELERATION_SPINDLE</a></li>
+<li>🩹 Fix DWIN_CREALITY_LCD_STD_ICONS</a></li>
+<li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/27790">Raise MBL grid size limit</a></li>
+<li>🚸 Some default filament runout pins</a></li>
+<li>🎨 Misc. serial echo/char</a></li>
+<li>🧑‍💻 <a href="https://github.com/MarlinFirmware/Marlin/pull/27789">DGUSScreenHandler hack for MKS</a></li>
+<li>🚸 FT Motion menu fix, neaten</a></li>
+<li>🩹 Fix i2c encoder report</a></li>
+<li>📝 <a href="https://github.com/MarlinFirmware/Marlin/pull/27781">Malyan LCD uses encoders</a></li>
+<li>🎨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27784">Whitespace cleanups</a></li>
+<li>🩹 TFT_BUFFER_SIZE => _WORDS</a></li>
+<li>✅ Tweak pip/PIO caching</a></li>
+<li>✨ <a href="https://github.com/MarlinFirmware/Marlin/pull/27765">Native GD32 support for Aquila v1.0.1</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/27786">Fix FT Motion Linear Advance MarlinUI edit item</a></li>
+<li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/27764">Max Stepper Rate sanity-checks</a></li>
+<li>🧑‍💻 Misc. dgus/mks comments</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/27780">Refactor MKS H43 LCD</a></li>
+<li>🧑‍💻 Add Parser::has_string</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/26286">Report M48 Max Delta</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/27776">Refactor MKS H43 LCD</a></li>
+<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/27730">Fix MKS UI print done state</a></li>
+<li>🎨 DGUS/MKS cosmetic fixes, most</a></li>
 <li>🚸 Disable MIN_CHAMBER_POWER</a></li>
 <li>📝 Informative PID comments</a></li>
 <li>🎨 GD32 MFL followup</a></li>

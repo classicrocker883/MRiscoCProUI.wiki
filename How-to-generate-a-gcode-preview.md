@@ -1,16 +1,30 @@
 Read this FIRST:
 ---
 ### You should use `200x200` for thumbnail size!
-- Ignore anything that says *230x180* and use **200x200** instead.
+- Ignore any other value and use **200x200** instead.
+- For the TJC display insert **180x180**.
 ---
-This firmware allows to show a preview ([DACAI screens may need a firmware upgrade](https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-generate-a-gcode-preview#dacai-screen-units)) of G-code that have a jpeg thumbnail (maximum of 20kbytes) coded in base64 and automatically embedded using a script by the slicer.
+This firmware allows to show a preview ([DACAI screens may need a firmware upgrade](https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-generate-a-gcode-preview#dacai-screen-units)) of G-code  
+that have a jpeg thumbnail (maximum of 20kbytes) coded in base64 and automatically embedded using a script by the slicer.
 
 >[!WARNING]
->If you send the G-code file to the micro SD card using Octoprint, the thumbnail and any other information additional to pure G-code could be stripped.  
-Test if your firmware and screen are capable to show a preview; use this [G-code test file](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/cura/SimpleCuraTest.gcode) (use right-click and select "`save link as...`")
+>If you send the G-code file to the micro SD card using Octoprint, the thumbnail  
+and any other information additional to pure G-code could be stripped.  
+>Test if your firmware and screen are capable to show a preview; use this:
+>- [Cura G-code test file](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/cura/SimpleCuraTest.gcode)
+>- [Orca/Prusa/Super Slicer G-code test file](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/orca-prusa-super|slicer/SimpleSlicerTest.gcode)  
+(use right-click and select "`save link as...`")
 
->[!NOTE]
+>[!IMPORTANT]
+>In order to see the thumbnail preview, 2 requirements must be met:
+>1. The slicer must embed the thumbnail data in the G-code file using the provided `.py` script.
+>2. The printer firmware must support thumbnail.  
+>("G-code Preview" must be enabled in "Advanced Settings" and`HAS_GCODE_PREVIEW` must be enabled in source code).
+
+>[!CAUTION]
 >Your G-code file name must have only standard characters, do not use Chinese, Russian or other special characters.
+
+---
 
 CHEP video review of the G-code preview feature: <https://youtu.be/Q-OA9_t9bGc>
 
@@ -18,20 +32,24 @@ CHEP video review of the G-code preview feature: <https://youtu.be/Q-OA9_t9bGc>
 
 ## Prerequisites 
 To be able to generate G-code with thumbnail it is necessary to install **[Python 3](https://www.python.org/downloads/)** and a script/plugin in your slicer.  
-Prusa/Super Slicer also requires the Python <a href="#check">`Pillow`</a> library.  
+For Windows, **Python** can be installed through the Microsoft Store.  
+*Remember to update your `PATH`!*  
+Orca/Prusa/Super Slicer also requires the Python <a href="#check">`Pillow`</a> library.  
+- To install: `pip install Pillow`
+
 The scripts are only tested with the latest stable slicer version.  
 There is no guarantee of support for unstable versions (Alpha, Beta, etc.)
 
 First download the **correct** script/plugin:
 
-* [Prusa/Super Slicer](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/prusa-superslicer/CreateHeaderAndThumbnail.py)
 * [Cura](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/cura/CreateJPEGThumbnail.py)
+* [Orca/Prusa/Super Slicer](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/prusa-superslicer/CreateHeaderAndThumbnail.py)
 
-Use right-click and select "`save link as...`" open the file with a text editor, compare with the file posted here and follow the procedure described bellow.
+Use right-click and select "`save link as...`".
 
 ## Install the script/plugin
 
-### For Prusa/Super Slicer
+### For Orca/Prusa/Super Slicer
 - Find which Python version you have and it's directory location.  
 <sub>Open **CMD** *Command Prompt* and type</sub>  
 <sup>`python --version`</sup> or <sup>`python3 --version`</sup>  
@@ -61,17 +79,28 @@ C:\Users\User>where python3
 
 Save the downloaded script in a **known location**
 
-![Prusa 2](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/prusa-superslicer/prusasettings2.png)
+![Prusa 2](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/orca-prusa-super|slicer/prusasettings2.png)
 
 Write the location of your Python installation and script on the slicer.  
 **Print settings > Output options > Post-processing scripts**
 
-![Prusa 3](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/prusa-superslicer/prusasettings3.png)
+![Prusa 3](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/orca-prusa-super|slicer/prusasettings3.png)
+
+For Orca the location of the **Post-processing-Scripts** box is at `Prepare / Process / Others`, you may need to enable the `Advanced` switch:
+
+![Orca Scripts](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/orca-prusa-super|slicer/Orca-PostProcessingScript.png)  
 
 Requires expert mode to be enabled in the upper right corner of the program to see the setting.  
-In **Printers > General > Firmware**, write **200x200/JPG** for the G-code thumbnails.
+In **Printers > General > Firmware**, write **200x200/JPG** (**180x180** for TJC display) for the G-code thumbnails.
+ 
+For Prusa Slicer v2.4+   
+![PrusaSlicer2.4+](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/orca-prusa-super|slicer/prusasettings1.png)
 
-![Prusa 1](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/prusa-superslicer/prusasettings1.png)
+For Prusa Slicer v2.5+  
+![PrusaSlicer2.5+](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/orca-prusa-super|slicer/prusasettings4.png)
+
+For Orca Slicer  
+![Orca thumbnails](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/orca-prusa-super|slicer/Orca-PrinterSettings.png)
 
 #### MAC devices
 Most MAC come with python2 installed from factory, install and verify that you have python3.  
@@ -82,7 +111,7 @@ This path will then need to be copied into the **Post-processing scripts** secti
 All in one line, like this:
 
 ```sh
-/Library/Frameworks/Python.framework/Versions/3.9/bin/python3 /Users/username/Desktop/GCodePreview/PrusaSlicer_JPEG_Preview.py;
+/Library/Frameworks/Python.framework/Versions/3.11/bin/python3 /Users/<User>/Desktop/GCodePreview/PrusaSlicer_JPEG_Preview.py;
 ```
 <a href="#check">Also check that you have the Pillow library installed.</a>
 
