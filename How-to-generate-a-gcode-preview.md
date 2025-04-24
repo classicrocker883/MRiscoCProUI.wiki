@@ -43,7 +43,7 @@ There is no guarantee of support for unstable versions (Alpha, Beta, etc.)
 First download the **correct** script/plugin:
 
 * [Cura](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/cura/CreateJPEGThumbnail.py)
-* [Orca/Prusa/Super Slicer](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/prusa-superslicer/CreateHeaderAndThumbnail.py)
+* [Orca/Prusa/Super Slicer](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/orca-prusa-super|slicer/CreateHeaderAndThumbnail.py)
 
 Use right-click and select "`save link as...`".
 
