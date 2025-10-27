@@ -7,12 +7,12 @@
 Consult a guide to update the firmware of your board, some have specific requirements, the SKR Mini for example,
 requires the firmware name to be changed to "firmware.bin".
 
-## Manual installation for Aquila or Ender-3V2/S1 with STM32F1 SoC  
+## Manual installation for Aquila or Ender-3 V2/S1 with the STM32F1 SoC
 
 1. Format a 8GB or less Micro SD card to FAT32 with a 4k/4096 sector allocation size
 2. Copy the .bin file to a folder "firmware" (Aquila), or root of the drive (Creality Boards/Ender-3)
 3. Ensure that the name of the file was not previously used to update the printer.
-   If so, it may be necessary to rename the file. A single character change will do.
+   If necessary, rename the file. A single character change will do.
 4. Turn off the printer, disconnect any USB cable and insert the SD card.
 5. Turn on the printer, the upgrade firmware process will start automatically.
 6. The display will be blank until the upgrade is finished (about 15 seconds).
@@ -36,19 +36,20 @@ Sometimes old configuration values stored in the EEPROM can produce unexpected
 behaviors, if you have troubles go to the control menu and select `restore defaults`
 and `store settings`. Also, some users reported that flashing the firmware again
 or flashing an Official firmware version and then the updated firmware will
-solve some issues, remember to change the name of the bin file between attempts.  
+solve some issues, remember to change the name of the bin file between attempts.
 
-Try renaming the firmware file to a shorter filename.  
+Try renaming the firmware file to a shorter filename like **F123.bin**.
 
 If your display remains blank or the printer doesn't boot try with another SD card with
 a size equal to or less than 16GB, format FAT32 and 4096/4K allocation unit
 and put in a **renamed** .bin file. Updating the display firmware is **not mandatory**
-for this release.  
+for this release.
 
 ### Display
-You may need to update to a **compatible** display firmware / DWIN_SET. You will find the instructions to download and install the `display assets` from here: https://github.com/classicrocker883/MRiscoCProUI/tree/HEAD/display%20assets
+You may need to update to a **compatible** display firmware / DWIN_SET. You will find the instructions to download and install the `display assets` from here: https://github.com/classicrocker883/MRiscoCProUI/tree/HEAD/display%20assets  
+Make sure the screen is actually updating firmware. Please refer to the topic "[how to update the display](https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-update-the-display)" for more instructions.
 
-## Remote install  
+## Remote install
 (You must have `BINARY_FILE_TRANSFER` enabled, disabled by default)  
 If you have Octoprint, install the plugin [Firmware Updater](https://plugins.octoprint.org/plugins/firmwareupdater/), with this plugin you be able to transfer and flash the firmware automatically. Check the [requisites](https://github.com/OctoPrint/OctoPrint-FirmwareUpdater/blob/master/doc/marlinbft.md) of the plugin.  
   

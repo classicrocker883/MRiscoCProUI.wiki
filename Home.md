@@ -39,7 +39,7 @@ the __[release page](https://github.com/classicrocker883/MRiscoCProUI/releases/l
 precompiled binaries of all the versions.
 
 ### UBL versions
-Binaries with `_UBL` in their filename have support for [Marlin Unified Bed Leveling](https://marlinfw.org/docs/features/unified_bed_leveling.html), this system is similar to the bilinear leveling but with a few extra features to provide users with more control. There are multiple guides on the web about UBL, we recommend reading about it before using this new leveling system.
+Binaries with *_UBL* in their filename have support for [Marlin Unified Bed Leveling](https://marlinfw.org/docs/features/unified_bed_leveling.html), this system is similar to the bilinear leveling but with a few extra features to provide users with more control. There are multiple guides on the web about UBL, we recommend reading about it before using this new leveling system.
 
 * https://marlinfw.org/docs/features/unified_bed_leveling.html
 * https://all3dp.com/2/marlin-ubl-unified-bed-levelin-simply-explained/

@@ -1,4 +1,4 @@
-#### This is only a general suggestion; the exact parameters depend on your hardware setup and preferences. These scripts assume a standard Aquila / Ender 3 V2/S1 with a bed of 220x220 mm or similar.
+#### This is only a general suggestion; the exact parameters depend on your hardware setup and preferences. These scripts assume a standard Aquila / Ender-             3 V2/S1 with a bed of 220x220 mm or similar.
 
 <blockquote>
 <p><span class="color-fg-accent"><svg class="octicon octicon-info mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg><span style="font-size:115%"><b>Note 1</b>:</span></span> To enable the leveling system, a valid mesh must be loaded into memory. Verify if you have a valid mesh in memory by opening the mesh viewer.</p>
@@ -11,7 +11,7 @@
 ## Cura G-code scripts
 
 ### Start script:
-```g-code
+```gcode
 M201 X500.00 Y500.00 Z100.00 E5000.00 ;Setup machine max acceleration
 M203 X500.00 Y500.00 Z20.00 E50.00 ;Setup machine max feedrate
 M204 P500.00 R1000.00 T500.00 ;Setup Print/Retract/Travel acceleration
@@ -33,7 +33,7 @@ G1 X5 Y20 Z0.3 F5000.0 ; Move over to prevent blob squish
 ```
 
 ### End script
-```g-code
+```gcode
 G91 ;Relative positioning
 G1 E-2 F2700 ;Retract a bit
 G1 E-2 Z0.2 F2400 ;Retract and raise Z
@@ -51,7 +51,7 @@ M84 ;Disable steppers
 ## Prusa/Super Slicer G-code scripts
 
 ### Start script:
-```g-code
+```gcode
 M201 X500.00 Y500.00 Z100.00 E5000.00 ;Setup machine max acceleration
 M203 X500.00 Y500.00 Z20.00 E50.00 ;Setup machine max feedrate
 M204 P500.00 R1000.00 T500.00 ;Setup Print/Retract/Travel acceleration
@@ -79,7 +79,7 @@ G92 E0
 ```
 
 ### End script
-```g-code
+```gcode
 {if max_layer_z < max_print_height}G1 Z{z_offset+min(max_layer_z+2, max_print_height)} F600{endif} ; Move print head up
 G1 X5 Y170 F{travel_speed*60} ; present print
 {if max_layer_z < max_print_height-10}G1 Z{z_offset+min(max_layer_z+70, max_print_height-10)} F600{endif} ; Move print head further up
@@ -101,5 +101,14 @@ M420 S1 L0 Z5; Activate (S1). (optional): Load mesh from slot 0 (L0). Fade Heigh
 To build a mesh before each print, use:
 ```gcode
 G29 P1 ; Home automatically and run mesh leveling on every print
+G29 A ; Activate UBL
 C108 ; Close the mesh viewer (optional)
 ```
+
+### Show layer number
+To show layer number in the printer screen use this script in your slicer:
+```gcode
+;AFTER_LAYER_CHANGE
+;[layer_z]
+M117 Layer {layer_num + 1} of {total_layer_count}
+``` 
