@@ -27,7 +27,7 @@ It is important that you disable the +V pins as indicated in the next picture.
 
 ![USB +V disabling](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/USB-disable-V.png)
 
-## Octoprint gcode scripts
+## Octoprint G-code scripts
 For propper use of this firmware and [Octoprint](https://docs.octoprint.org/en/master/features/gcode_scripts.html), use these G-code scripts to configure your Octoprint installation.
 
 ![Octoprint-settings](https://github.com/mriscoc/Ender3V2S1/raw/Ender3V2S1-Released/screenshots/Octoprint-settings.jpg)

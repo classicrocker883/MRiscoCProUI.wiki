@@ -110,7 +110,7 @@
 
 ### Support for special [nonstandard custom C G-Codes](https://github.com/mriscoc/Ender3V2S1/wiki/Custom-C-gcodes)
 * C10 marks a G-code file as a [configuration file](https://github.com/mriscoc/Ender3V2S1/wiki/Configuration-files) to avoid confirm to print and print done dialogs.
-* C11 En Rn Gn Bn gcode for colorize UI elements
+* C11 En Rn Gn Bn G-code for colorize UI elements
 * C29 F### B### L### R### N# T#:  Mesh insets, amount of grid points and bed temperature of the mesh leveling
 * C35 Launch the bed tramming wizard.
 * C100 X### Y###: to sets minimum limits

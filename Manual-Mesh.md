@@ -4,7 +4,7 @@ It is possible to launch the manual mesh from the screen and allows you precisel
 
 ### Enable Mesh level compensation
 
-Put in the **start Gcode script** of the slicer (Cura, Simplify, Prusaslicer, Superslicer, etc.) after the `G28` the commands:
+Put in the **start G-code script** of the slicer (Cura, Simplify, Prusaslicer, Superslicer, etc.) after the `G28` the commands:
 ```gcode
 G28 ; Home all axes
 M420 S1 Z5 ; Use mesh level up to 5 mm

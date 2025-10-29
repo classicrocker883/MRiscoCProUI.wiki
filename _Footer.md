@@ -2,7 +2,7 @@ Get the latest **firmware** <sub>[![Build Configs](https://github.com/classicroc
 Use the [Firmware Selector](https://classicrocker883.github.io/firmware-selector)
 
 ### Quick Links
-1. [Generate a Gcode image preview](How-to-generate-a-gcode-preview)
+1. [Generate a G-code image preview](How-to-generate-a-gcode-preview)
 <br><sup>- Slicer post processing scripts</sup>
 1. [Update LCD Display ICON's](How-to-update-the-display)
 <br><sup>- How to install the **DWIN_SET**
