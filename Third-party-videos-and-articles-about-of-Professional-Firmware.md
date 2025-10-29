@@ -1,6 +1,6 @@
 There are some videos about the Professional Firmware which show some aspects of the firmware or use of it.  
 However, not all the videos are correct and are included here just for reference.  
-The most accurate information will always be on the Wiki. 
+The most accurate information will always be on the Wiki.  
 You can also find answers to your questions in the [discussion section](https://github.com/classicrocker883/MRiscoCProUI/discussions) of this repository.  
 As well as other 3D Printing forums on Reddit, Facebook, Discord, Telegram, ect.
 

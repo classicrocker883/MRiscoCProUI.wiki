@@ -18,7 +18,7 @@
 * Configurable park-head position (default x=240 y=220)
 * Filament change support
 * Filament management (load/unload/park head) in prepare menu
-* Print Flow on Motion and Tune menu 
+* Print Flow on Motion and Tune menu
 * Home axis after motor disabling
 * Fastest Z feed rate
 * Live move for all motors but extruder
@@ -58,7 +58,7 @@
 * Toolbar with 5 configurable shortcuts actions.
 * Support in source code of control menus for LED lights as the Neopixel
 * Support up to 10 Preheat settings (needs own compile)
-* Support for Linear Advance and Input Shaping in the [Special Configuration repository](https://github.com/mriscoc/Special_Configurations)
+* Support for Linear Advance and Input Shaping
 * TMC Trinamic driver current editor menu when it is supported (not for standalone)
 * Menu item for enable/disable Adaptive Step Smoothing when it is supported
 * Extrude 100 mm to Move menu for aid with extruder calibration
@@ -82,7 +82,7 @@
 * Mesh viewer
 * Assisted tramming
 * Selectable mesh points from 2x2 to 9x9
-* Allows the user to cancel an auto leveling process 
+* Allows the user to cancel an auto leveling process
 * Increase Max Probe Offset and Probing Margin to 60 mm
 * M48 Probe Test to Probe Settings menu
 * Probe Stow/Deploy in Probe Settings menu
@@ -95,8 +95,8 @@
 * Editable multiple probing
 * Leveling mesh creation progress view
 
-<a href="https://youtu.be/qzYJC2AHbW8"><img src="https://img.youtube.com/vi/qzYJC2AHbW8/maxresdefault.jpg" width="640" height="400" /></a>  
-  
+<a href="https://youtu.be/qzYJC2AHbW8"><img src="https://img.youtube.com/vi/qzYJC2AHbW8/maxresdefault.jpg" width="640" height="400" /></a>
+
 ### G-Codes enhanced support
 * Filament Load Unload G-codes (M701/M702)
 * Support for M600 filament change
@@ -116,11 +116,11 @@
 * C100 X### Y###: to sets minimum limits
 * C101 X### Y### z###: sets maximum limits
 * C102 X### Y###: sets bed size
-* C104 U1 T###: unlocks the hotend maximum temperature to ###°C (CAUTION) 
+* C104 U1 T###: unlocks the hotend maximum temperature to ###°C (CAUTION)
 * C108: Cancels screens waiting for user simple confirmation
 * C115: Shows ProUI details
 * C125 X### Y### z###: sets the park position
-* C250 P#: enable or disable preview screen (needs PREVIEW_MENU_ITEM)  
+* C250 P#: enable or disable preview screen (needs PREVIEW_MENU_ITEM)
 * C412 M#: sets run-out sensor active state (M0:LOW, M1:HIGH, M2:MOTION)
 * C510: locks/unlocks the screen (C510 U1 to unlock)
 * C562 E#: inverts the Extruder (E1 to invert)
@@ -128,7 +128,7 @@
 * C851 S#### [Z###] Mn: sets probe Z feed rate (S) and set Multiple probing (Mn>1) or disables it (M0), in manual mesh
 version, Z parameter can be used to set a manual Z-offset.
 
-<img src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/themes/Select_Colors.jpg" width="270" height="480" /> 
+<img src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/themes/Select_Colors.jpg" width="270" height="480" />
 
 ### Advanced settings menu
 * Advanced mesh leveling editing features
@@ -149,7 +149,7 @@ version, Z parameter can be used to set a manual Z-offset.
 
 ### Special Octoprint / Host print support
 * High speed (250000 baud) serial communication
-* In screen control of host printing (M73, M75-M77) 
+* In screen control of host printing (M73, M75-M77)
 * Display messages on status line (M117)
 * Color change of UI elements for visual status report (C11)
 * Binary file transfer for remote firmware upgrade

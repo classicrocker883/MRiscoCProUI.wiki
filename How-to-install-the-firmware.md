@@ -2,7 +2,7 @@
 1. Check if your printer meets the firmware requirements here: https://github.com/classicrocker883/MRiscoCProUI/wiki#requirements
 2. Choose the correct firmware version according to: https://github.com/classicrocker883/MRiscoCProUI/wiki#versions
 3. Download the latest binary at the bottom of the **[release page](https://github.com/classicrocker883/MRiscoCProUI/releases/latest)**.
-4. Shorter the firmware filename to something unique as: fw20221226.bin use a different filename each time.  
+4. Shorter the firmware filename to something unique as: fw20221226.bin use a different filename each time.
 
 Consult a guide to update the firmware of your board, some have specific requirements, the SKR Mini for example,
 requires the firmware name to be changed to "firmware.bin".
@@ -21,15 +21,16 @@ requires the firmware name to be changed to "firmware.bin".
 8. Make the MPC/PID adjust and put the other [calibration parameters](https://github.com/classicrocker883/MRiscoCProUI/wiki/Calibration-Guides)
 
 ## Manual installation for Ender-3 S1 with the STM32F4 SoC
-If the printer ignores the .bin file at the root of the SD card then try the same as for the F1 version but:  
-1. ... 
-2. Copy the .bin file to a folder named STM32F4_UPDATE at the root of the card  
+If the printer ignores the .bin file at the root of the SD card then try the same as for the F1 version but:
+1. ...
+2. Copy the .bin file to a folder named STM32F4_UPDATE at the root of the card
 3. ...
-> Note: Some F4s have problems with the CR-Touch, currently the only solution is using the CR-Touch to create a mesh as reference and edit it manually.
+>[!WARNING]
+>Some _-F4_'s have problems with the CR-Touch, currently the only solution is using the CR-Touch to create a mesh as reference and edit it manually.
 
 ## Manual installation for Ender-3 V2/S1 with the BTT SRK Mini E3 V3
 Caution, the BTT SKR Mini E3 V3 board needs a [screen adapter](https://oshwlab.com/mackj12345/skr-mini-to-ender-3-v2-dwin-dispaly-adapter).  
-To flash the firmware to this board you need to rename the firmware file to `firmware.bin` 
+To flash the firmware to this board you need to rename the firmware file to `firmware.bin`
 
 ## Troubleshooting
 Sometimes old configuration values stored in the EEPROM can produce unexpected
@@ -46,16 +47,10 @@ and put in a **renamed** .bin file. Updating the display firmware is **not manda
 for this release.
 
 ### Display
-You may need to update to a **compatible** display firmware / DWIN_SET. You will find the instructions to download and install the `display assets` from here: https://github.com/classicrocker883/MRiscoCProUI/tree/HEAD/display%20assets  
+You may need to update to a **compatible** display firmware / DWIN_SET. You will find the instructions to download and install the `display assets` from here:  
+https://github.com/classicrocker883/MRiscoCProUI/tree/HEAD/display%20assets  
 Make sure the screen is actually updating firmware. Please refer to the topic "[how to update the display](https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-update-the-display)" for more instructions.
 
 ## Remote install
-(You must have `BINARY_FILE_TRANSFER` enabled, disabled by default)  
-If you have Octoprint, install the plugin [Firmware Updater](https://plugins.octoprint.org/plugins/firmwareupdater/), with this plugin you be able to transfer and flash the firmware automatically. Check the [requisites](https://github.com/OctoPrint/OctoPrint-FirmwareUpdater/blob/master/doc/marlinbft.md) of the plugin.  
-  
-![](https://raw.githubusercontent.com/mriscoc/Ender3V2S1/screenshots/octoprint-firmware-update.jpg)
 
-[![Watch the video](https://img.youtube.com/vi/Zv4aY6ALNLk/0.jpg)](https://youtu.be/Zv4aY6ALNLk)
-
-
-<https://youtu.be/Zv4aY6ALNLk>
+### See [Octoprint - Remote Firmware Update](Octoprint#remote-firmware-update)
