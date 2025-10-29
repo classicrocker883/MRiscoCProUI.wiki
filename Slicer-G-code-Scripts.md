@@ -1,11 +1,16 @@
-This is only a general suggestion; the exact parameters depend on your hardware setup and preferences. These scripts assume a standard Ender-3 V2/S1 with a bed of 220x220 mm or similar.
-  
-**Note**: to enable the leveling system, a valid mesh must be loaded into memory. Verify if you have a valid mesh in memory by opening the mesh viewer.
+#### This is only a general suggestion; the exact parameters depend on your hardware setup and preferences. <br> These scripts assume a standard Aquila / Ender-3 V2/S1 with a bed of 220x220 mm or similar.
+
+>[!NOTE]Note 1:
+>To enable the leveling system, a valid mesh must be loaded into memory.  
+>Verify if you have a valid mesh in memory by opening the mesh viewer.
+
+>[!NOTE]Note 2:
+>This is a useful fix if the [following issue](https://github.com/mriscoc/Ender3V2S1/issues/1009) is experienced.
 
 ## Cura G-code scripts
 
 ### Start script:
-```g-code
+```gcode
 M201 X500.00 Y500.00 Z100.00 E5000.00 ;Setup machine max acceleration
 M203 X500.00 Y500.00 Z20.00 E50.00 ;Setup machine max feedrate
 M204 P500.00 R1000.00 T500.00 ;Setup Print/Retract/Travel acceleration
@@ -27,7 +32,7 @@ G1 X5 Y20 Z0.3 F5000.0 ; Move over to prevent blob squish
 ```
 
 ### End script
-```g-code
+```gcode
 G91 ;Relative positioning
 G1 E-2 F2700 ;Retract a bit
 G1 E-2 Z0.2 F2400 ;Retract and raise Z
@@ -45,14 +50,7 @@ M84 ;Disable steppers
 ## Prusa/Super Slicer G-code scripts
 
 ### Start script:
-```g-code
-;
-; First layer print x min = [first_layer_print_min_0]
-; First layer print y min = [first_layer_print_min_1]
-; First layer print x max = [first_layer_print_max_0]
-; First layer print y max = [first_layer_print_max_1]
-; Total layer count = [total_layer_count]
-;
+```gcode
 M201 X500.00 Y500.00 Z100.00 E5000.00 ;Setup machine max acceleration
 M203 X500.00 Y500.00 Z20.00 E50.00 ;Setup machine max feedrate
 M204 P500.00 R1000.00 T500.00 ;Setup Print/Retract/Travel acceleration
@@ -80,7 +78,7 @@ G92 E0
 ```
 
 ### End script
-```g-code
+```gcode
 {if max_layer_z < max_print_height}G1 Z{z_offset+min(max_layer_z+2, max_print_height)} F600{endif} ; Move print head up
 G1 X5 Y170 F{travel_speed*60} ; present print
 {if max_layer_z < max_print_height-10}G1 Z{z_offset+min(max_layer_z+70, max_print_height-10)} F600{endif} ; Move print head further up
@@ -92,34 +90,24 @@ M84 ; disable motors
 ```
 
 ## Optional
-For run a mesh leveling on each print replace the lines:
+### For using mesh leveling on each print
+
+To load a saved valid mesh, use:
 ```gcode
-G28 ; home all
-M420 S1 Z2; Use a mesh leveling up to 2mm (a valid mesh must be loaded into RAM);
+G28 ; Home all
+M420 S1 L0 Z5; Activate (S1). (optional): Load mesh from slot 0 (L0). Fade Height of 5mm (Z5)
 ```
-For non UBL version with:
-```gcode
-G28 ; home all
-G29 ; Run mesh leveling on every print
-C108 ; Close the mesh viewer (optional)
-```
-### UBL
-For load the mesh leveling in UBL, use:
-```gcode
-G28 ; home all
-G29 L0 ; Load mesh from slot 0 (or use any other previously saved slot)
-G29 A ; Activate UBL
-```
-For run a UBL mesh leveling on each print:
+To build a mesh before each print, use:
 ```gcode
 G29 P1 ; Home automatically and run mesh leveling on every print
 G29 A ; Activate UBL
 C108 ; Close the mesh viewer (optional)
 ```
-## Show layer number
-To show layer number in the printer screen use this script in your Orca/Prusa/Super slicer:
+
+### Show layer number
+To show layer number in the printer screen use this script in your slicer:
 ```gcode
 ;AFTER_LAYER_CHANGE
 ;[layer_z]
 M117 Layer {layer_num + 1} of {total_layer_count}
-``` 
+```
