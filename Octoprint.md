@@ -4,7 +4,8 @@ This can be toggled in `Control > Advanced Settings > 250K baud`.
 Please change the **Baudrate** to AUTO or 250000 bps in host software such as Octoprint, Pronterface, etc.  
 This firmware should compatibility for the plugin [*Meatpack*](https://plugins.octoprint.org/plugins/meatpack/) when running at lower baud.
 
->[!NOTE]The default baud is 115200.
+>[!NOTE]
+The default baud is 115200.  
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/octoprint-serialconnection.png)
 
 ## Display print progress

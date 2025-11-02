@@ -13,7 +13,7 @@ When tuning retractions, you can play with these parameters in the `Tune` menu:
 ![Firmware retract menu](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/firmware-retract.jpg)
 
 >[!NOTE]
->It may take a few moments for any changes to take effect. It is possible to preset the retractions in the `Filament Settings` menu.
+It may take a few moments for any changes to take effect. It is possible to preset the retractions in the `Filament Settings` menu.
 
 For use **Firmware Retract** you must to instruct to your **slicer** to use G10/G11 G-codes instead the usual extruder movement commands. Some good information about how to enable firmware retract can be found here:  
 - [Marlin documentation about firmware retract](https://marlinfw.org/docs/features/fwretract.html)

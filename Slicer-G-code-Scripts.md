@@ -1,11 +1,11 @@
 #### This is only a general suggestion; the exact parameters depend on your hardware setup and preferences. <br> These scripts assume a standard Aquila / Ender-3 V2/S1 with a bed of 220x220 mm or similar.
 
->[!NOTE]Note 1:
->To enable the leveling system, a valid mesh must be loaded into memory.  
->Verify if you have a valid mesh in memory by opening the mesh viewer.
+>[!NOTE]
+To enable the leveling system, a valid mesh must be loaded into memory.  
+Verify if you have a valid mesh in memory by opening the mesh viewer.
 
->[!NOTE]Note 2:
->This is a useful fix if the [following issue](https://github.com/mriscoc/Ender3V2S1/issues/1009) is experienced.
+>[!NOTE]
+This is a useful fix if the [following issue](https://github.com/mriscoc/Ender3V2S1/issues/1009) is experienced.
 
 ## Cura G-code scripts
 

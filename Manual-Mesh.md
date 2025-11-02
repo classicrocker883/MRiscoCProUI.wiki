@@ -11,7 +11,7 @@ M420 S1 Z5 ; Use mesh level up to 5 mm
 ```
 
 >[!NOTE]
->If you have your printer connected to Octoprint, and you try to print a g-code with the `M420` without a valid mesh you can get an `M112` error.  
+If you have your printer connected to Octoprint, and you try to print a g-code with the `M420` without a valid mesh you can get an `M112` error.  
 Please follow [this guide](https://github.com/mriscoc/Marlin_Ender3v2/wiki/Octoprint#error-handling)
 to change the error handing in Octoprint.
 

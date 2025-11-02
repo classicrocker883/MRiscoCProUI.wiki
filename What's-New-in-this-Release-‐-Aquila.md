@@ -19,8 +19,8 @@ Templates:
 </body>
 </html>
 
-> [!TIP]
-> You can use the [Firmware Selector](https://classicrocker883.github.io/firmware-selector) to help choose which file to download.
+>[!TIP]
+You can use the [Firmware Selector](https://classicrocker883.github.io/firmware-selector) to help choose which file to download.
 ><h3><a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-install-the-firmware">How to install the firmware</a></h3>
 ><p>To update the firmware, choose the file ending in <i>.bin</i> and place it in your SD card:</p>
 ><sup>(You may need to rename the file if reinstalling or if it doesn't flash the first time)</sup>
@@ -28,9 +28,7 @@ Templates:
 >- For an <b>Aquila</b> board, put it inside a folder named "<i>firmware</i>"
 >- For a <b>Creality</b> board, put it in the <i>root</i> folder of the drive
 ><sup>Or *unless* otherwise specified</sup>
-><p></p>If you have not yet updated your LCD (since: November Rev.1),
->
-> please flash the new <i>DWIN_SET</i> now!
+><p></p>If you have not yet updated your LCD (since: November Rev.1), please flash the new <i>DWIN_SET</i> now!
 
 ---
 
@@ -60,45 +58,45 @@ Templates:
 
 <br>
 
-> [!IMPORTANT]
-> 🚩To use <i>this</i> version, you must✶ <a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-update-the-display">update</a> the <b>DWIN_SET</b> to the LCD screen. New ICON's have been added, and others were remastered.
+>[!IMPORTANT]
+🚩To use <i>this</i> version, you must✶ <a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-update-the-display">update</a> the <b>DWIN_SET</b> to the LCD screen. New ICON's have been added, and others were remastered.
 >
-> 1. Choose a <b>DWIN_SET</b> from the "display assets" folder
-> 2. Copy it to the root of an SD card
-> 3. Remove the name in ( ) from the folder
-> <sup> e.g. "DWIN_SET (Original)" => "DWIN_SET"</sup>
-> 4. Open the back of the LCD, insert the card📲
-> 5. Turn on power, wait until the screen goes Blue🔵 to Red🔴
-> 6. Turn off, remove card⤵. Good to go!✅
+>1. Choose a <b>DWIN_SET</b> from the "display assets" folder
+>2. Copy it to the root of an SD card
+>3. Remove the name in ( ) from the folder
+><sup> e.g. "DWIN_SET (Original)" => "DWIN_SET"</sup>
+>4. Open the back of the LCD, insert the card📲
+>5. Turn on power, wait until the screen goes Blue🔵 to Red🔴
+>6. Turn off, remove card⤵. Good to go!✅
 >
->> <p>✶ <i>Technically you don't have to reflash the new DWIN_SET, but some ICON's will be missing if you do not.</i></p>
+>><p>✶ <i>Technically you don't have to reflash the new DWIN_SET, but some ICON's will be missing if you do not.</i></p>
 <br>
 
-> [!WARNING]
-> ### 🚧Please be aware of the following:
-> ⚠️Previous [Gcode Preview Thumbnails Issue](https://github.com/classicrocker883/MRiscoCProUI/issues/64) has been FIXED! Thank you @Nazar78 for your help.
+>[!WARNING]
+>### 🚧Please be aware of the following:
+>⚠️Previous [Gcode Preview Thumbnails Issue](https://github.com/classicrocker883/MRiscoCProUI/issues/64) has been FIXED! Thank you @Nazar78 for your help.
 >
-> While using *_BLT* or *_MM* versions, if you encounter the bed Mesh not saving...
-> [This workaround](https://github.com/classicrocker883/MRiscoCProUI/issues/41#issuecomment-1600065609) resolves the issue without having to redo the mesh again.
+>While using *_BLT* or *_MM* versions, if you encounter the bed Mesh not saving...
+>[This workaround](https://github.com/classicrocker883/MRiscoCProUI/issues/41#issuecomment-1600065609) resolves the issue without having to redo the mesh again.
 >
->   1. Build Mesh (first time)
->   2. Save Mesh
->   3. After any time you Power Off and Power On -->
->   3a. Go to Control/Advanced Settings/Load Settings
->    -OR-
->   3b. Load this into your Start Gcode
+>1. Build Mesh (first time)
+>2. Save Mesh
+>3. After any time you Power Off and Power On -->  
+>3a. Go to Control/Advanced Settings/Load Settings  
+>-OR-  
+>3b. Load this into your Start Gcode
 >>     G28 ; Home
 >>     M501 ; Load settings
 >>     M420 S1 ; Pull your mesh bed level
 >>     ;(Remaining Gcode / Start Print)>>>
-> If you experience _[this issue](https://github.com/mriscoc/Ender3V2S1/issues/1009)_ as it starts printing --> **Mesh leveling data is drawing over the printing screen**
-> The correct way of set the start G-code script is detailed in: **[Slicer Gcode Scripts](https://github.com/mriscoc/Ender3V2S1/wiki/Slicer-G-code-Scripts)**
-> Otherwise I would advice just **not** using `G29` to build a mesh in the Gcode, but instead manually make one before printing, or just make one mesh for all prints.
+>If you experience _[this issue](https://github.com/mriscoc/Ender3V2S1/issues/1009)_ as it starts printing --> **Mesh leveling data is drawing over the printing screen**
+>The correct way of set the start G-code script is detailed in: **[Slicer Gcode Scripts](https://github.com/mriscoc/Ender3V2S1/wiki/Slicer-G-code-Scripts)**
+>Otherwise I would advice just **not** using `G29` to build a mesh in the Gcode, but instead manually make one before printing, or just make one mesh for all prints.
 
 <br>
 
-> [!NOTE]
-> ⍰ The follow may apply to you if the mainboard chip supports 256KB max
+>[!NOTE]
+The follow may apply to you if the mainboard chip supports 256KB max
 >
 ><html>
 ><body>

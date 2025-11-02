@@ -1,7 +1,7 @@
 <br>
 
-> [!NOTE]
-> Here is a list of Updates by Commit. Not every single one is listed, only relevant and major changes are listed below.
+>[!NOTE]
+Here is a list of Updates by Commit. Not every single one is listed, only relevant and major changes are listed below.
 <html>
 <body>
 <br>

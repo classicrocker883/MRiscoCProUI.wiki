@@ -21,9 +21,9 @@ Please don't confuse the bed tramming wizard values with mesh leveling values, t
 
 ![279850689_3081613732168674_622025523347939854_n](https://user-images.githubusercontent.com/2745567/182062198-37848324-42c6-4375-a66a-ce0f5cea6f5f.jpg)
 
->[!NOTE]Note 1:
->If your BLTouch doesn't go to some points, you have unreachable points because your mesh insets, probe/home offsets and/or physical dimensions.
->For example, the X probing points are reachable positions if:  
+>[!NOTE]
+If your BLTouch doesn't go to some points, you have unreachable points because your mesh insets, probe/home offsets and/or physical dimensions.
+For example, the X probing points are reachable positions if:  
 ><sub>Numbers in () are only examples of the default printer physical settings.
 >>`Probe X position` >  **MAX**( X MIN position (0) + Probe X Offset (-42), Mesh MIN X (10) )  
 >>`Probe X position` <  **MIN**( X MAX position (230) + Probe X Offset (-42), Mesh Max X (210) )
@@ -37,5 +37,5 @@ Be sure to unplug the unused manual Z-end stop limit switch if you haven't done 
 If nothing helps, then your BLTouch could be incompatible with this firmware or with the standard connectivity.  
 Some users have success re-routing the sensor wires to the Z-end stop limit switch connector while recompiling the firmware for that connection in the source code.
 
->[!NOTE]Note 2:
->It is not necessary that the probe or nozzle goes exactly over the knob screws, that only has sense during the Assisted Tramming (G35), in more accuracy printers, where the screw thread type is known and you have the possibility to follow the indications for turn the leveling screws in degrees and minutes.
+>[!NOTE]
+It is not necessary that the probe or nozzle goes exactly over the knob screws, that only has sense during the Assisted Tramming (G35), in more accuracy printers, where the screw thread type is known and you have the possibility to follow the indications for turn the leveling screws in degrees and minutes.

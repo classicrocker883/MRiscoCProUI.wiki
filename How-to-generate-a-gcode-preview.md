@@ -5,23 +5,26 @@ This firmware allows to show a preview of G-code that have a jpeg thumbnail (max
 
 ### Read this FIRST:
 
->[!WARNING]You should use `200x200` for thumbnail size!
+>[!NOTE]
+You should use `200x200` for thumbnail size!
 >- Ignore any other value and use **200x200** instead.
 >- For the TJC display insert **180x180**.
 
 ## Important information
 
->[!IMPORTANT]Requirements
+>[!IMPORTANT]
+>### Requirements
 >In order to see the thumbnail preview, these requirements must be met:
 >>- The slicer must embed the thumbnail data in the G-code file using the provided `.py` script.
 >>- The printer firmware must support thumbnail.  
 >("G-code Preview" must be enabled in "Advanced Settings" and`HAS_GCODE_PREVIEW` must be enabled in source code).
 
 >[!WARNING]
->If you send the G-code file to the SD card using Octoprint, the thumbnail and any additional information could be stripped.  
+If you send the G-code file to the SD card using Octoprint, the thumbnail and any additional information could be stripped.  
 Transfers by [Marlin BFT](https://plugins.octoprint.org/plugins/marlinbft/) are untouched.
 
->[!CAUTION]Use standard characters
+>[!CAUTION]
+Use standard characters.
 >>Your G-code file name must have only standard characters, do not use Chinese, Russian or other special characters.
 
 ---
