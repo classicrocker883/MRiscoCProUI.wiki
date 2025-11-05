@@ -3,7 +3,8 @@
 ## This is the best firmware for Voxelab Aquila and Ender-3 V2/S1 <br><sub><sup> (or any other similar 3D printer)</sup></sub>
 
 This firmware is based on [Marlin](https://github.com/MarlinFirmware/Marlin) and has been optimized and enhancemented for the Voxelab Aquila and Creality Ender-3 V2/S1 (w/ color LCD + encoder knob).   
-This is a **universal firmware** that can be used in both RET6 and RCT6 STM32FX chips that have 256k or 512k Flash memory. The wiki pages are a supplement to already existing guides.  
+This is a **universal firmware** that can be used in both RET6 and RCT6 STM32FX chips that have 256k or 512k Flash memory, as well as other chip types [listed here](#requirements).  
+The wiki pages are a supplement to already existing guides.  
 Firmware versions for Aquila C2 / Ender-3 (original) having the [monochrome 128x64 LCD's](https://github.com/classicrocker883/MRiscoCProUI/assets/18502096/f48ffc6b-2f51-42b7-9e79-7a541ac17877) are also available.
 
 ## Main topics
@@ -21,8 +22,11 @@ Firmware versions for Aquila C2 / Ender-3 (original) having the [monochrome 128x
 
 ## Requirements
 In order to use this firmware, your printer must meet the following requirements:
-- A compatible control board: Voxelab [GD32, N32, HC32, STM32] | Creality [4.2.2, 4.2.3, 4.2.5, 4.2.7, V24S1_301, GD32F303] or BTT SKR Mini E3 V1.1/V1.2/V2.0/V3/V3.0.1
-- Any series printers with a STM32F103, STM32F401, GD32F303 SoC or equivalent clone.
+- A compatible control board:  
+(Each board has a specific chip.)  
+Voxelab [`GD32`, `N32`, `HC32`, `STM32`]  
+Creality [`4.2.2`, `4.2.3`, `4.2.5`, `4.2.7`, `GD32F303`, `V24S1_301`, `V24S1-301F4`, `CR4NTXXC10`]  
+BTT SKR Mini E3 [`V1.1`, `V1.2`, `V2.0`, `V3`, `V3.0.1`]
 - A DWIN, DACAI, TJC or SYNWIT color display with encoder knob. Touch or legacy monochrome screens are not supported for ProUI features. However 12864 LCD displays can be used.
 
 *You can modify your printer to meet these requirements, or ask for any specific options you would like to be made*.
@@ -51,13 +55,13 @@ Binaries with *_UBL* in their filename have support for [Marlin Unified Bed Leve
 ### Special versions
 There are several special configurations offered:
 
-- [Linear Advance (-LA)](Linear-Advance)
+- [Linear Advance](Linear-Advance)
 - [Input Shaping (-IS)](Input-Shaping)
 - [Model Predictive Temperature Control (-MPC)](Model-Predictive-Temperature-Control)
 
 #### Linear Advance 
 [LA](https://marlinfw.org/docs/features/lin_advance.html) tunes the flow and retraction to better dimensional accuracy.  
-It is already enabled in in all configurations.
+This is already enabled in all configurations.
 
 #### Input Shaping
 [IS](https://marlinfw.org/docs/features/input_shaping.html) introduces an anti-vibration signal to cancel out vibrations in the frame. It improves quality when printing at higher speeds.  
@@ -71,4 +75,5 @@ Otherwise, [PID](https://all3dp.com/2/3d-printer-pid-tuning/) heating works as e
 Custom firmware can be built using the source code repository with Microsoft VS Code and PlatformIO.  
 Codespaces are offered through Github using a webpage - without needing to download anything to compile.
 
-If there is any binary file you wish made available please choose either [Report a Bug or Feature Request](https://github.com/classicrocker883/MRiscoCProUI/issues/new/choose). If you would like any features not covered, [please make a request](https://github.com/classicrocker883/MRiscoCProUI/issues/new?assignees=&labels=Feature+Request&projects=&template=feature_request.yml&title=%5BFR%5D+).
+If there is any binary file you wish made available please choose either [Report a Bug or Feature Request](https://github.com/classicrocker883/MRiscoCProUI/issues/new/choose).  
+If you would like any features not covered, [please make a request](https://github.com/classicrocker883/MRiscoCProUI/issues/new?assignees=&labels=Feature+Request&projects=&template=feature_request.yml&title=%5BFR%5D+).
