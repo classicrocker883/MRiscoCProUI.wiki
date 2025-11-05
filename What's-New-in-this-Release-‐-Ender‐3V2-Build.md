@@ -84,7 +84,7 @@ You can use the [Firmware Selector](https://classicrocker883.github.io/firmware-
 >>     M420 S1 ; Pull your mesh bed level
 >>     ;(Remaining Gcode / Start Print)>>>
 >If you experience _[this issue](https://github.com/mriscoc/Ender3V2S1/issues/1009)_ as it starts printing --> **Mesh leveling data is drawing over the printing screen**
->The correct way of set the start G-code script is detailed in: **[Slicer Gcode Scripts](https://github.com/mriscoc/Ender3V2S1/wiki/Slicer-G-code-Scripts)**
+>The correct way of set the start G-code script is detailed in: **[Slicer Gcode Scripts](Slicer-G-code-Scripts)**
 >Otherwise I would advice just **not** using `G29` to build a mesh in the Gcode, but instead manually make one before printing, or just make one mesh for all prints.
 
 <br>

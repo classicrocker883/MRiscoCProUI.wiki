@@ -29,7 +29,7 @@ You may use the same `DWIN_SET` as Alex's or Jyers. There is no need to change i
 - [ *-NoPro* ]<br> | No ProUI | (ProUI **DISABLED**) - Does not have features listed.
  
 *Do not use `Input Shaping` (file ending with _-IS_) if you **do not** have the necessary devices for calibration.
-**MPC Autotune replaces PID Tuning for the Hotend only. MPC is supposed to be more accurate than PID. For more information [check out this Wiki](https://github.com/classicrocker883/MRiscoCProUI/wiki#model-predictive-temperature-control-mpc) 
+**MPC Autotune replaces PID Tuning for the Hotend only. MPC is supposed to be more accurate than PID. For more information [check out this Wiki](Model-Predictive-Temperature-Control) 
 <br>
 <img height=480 src="https://user-images.githubusercontent.com/18502096/197379769-0ee09e3b-e637-4353-ac5a-e0090256df47.jpg" />
 

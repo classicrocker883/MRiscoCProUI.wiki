@@ -36,7 +36,7 @@
 * Mesh viewer, leveling progress and editor
 * Custom pre-heat
 * Enable/disable beeps sound
-* View of g-code embedded thumbnail (use [this ](https://github.com/mriscoc/Ender3V2S1/wiki/How-to-generate-a-gcode-preview)guide)
+* View of g-code embedded thumbnail (use [this guide](How-to-generate-a-gcode-preview))
 * New print done screen with thumbnail support
 * Two decimal positions for axis coordinates value
 * New Z-Offset wizard
@@ -108,8 +108,8 @@
 * Native support of marlin display brightness and time out (M255 and M256 g-codes)
 * Support to M86-M87 Hotend Idle Timeout
 
-### Support for special [nonstandard custom C G-Codes](https://github.com/mriscoc/Ender3V2S1/wiki/Custom-C-gcodes)
-* C10 marks a G-code file as a [configuration file](https://github.com/mriscoc/Ender3V2S1/wiki/Configuration-files) to avoid confirm to print and print done dialogs.
+### Support for special [nonstandard custom C G-Codes](Custom-C-gcodes)
+* C10 marks a G-code file as a [configuration file](Configuration-files) to avoid confirm to print and print done dialogs.
 * C11 En Rn Gn Bn G-code for colorize UI elements
 * C29 F### B### L### R### N# T#:  Mesh insets, amount of grid points and bed temperature of the mesh leveling
 * C35 Launch the bed tramming wizard.

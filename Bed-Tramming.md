@@ -1,4 +1,4 @@
-Bed tramming menu, allows to level the corners to get nozzle (X) and bed (Y) have parallels movements to each other.
+Bed tramming allows you to level the corners to get nozzle (X) and bed (Y) to have parallels movements to each other.
 
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/Manual-leveling.jpg)
 

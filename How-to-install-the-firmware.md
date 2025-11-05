@@ -18,7 +18,7 @@ requires the firmware name to be changed to "firmware.bin".
 6. The display will be blank until the upgrade is finished (about 15 seconds).
 7. If you are upgrading from the original firmware or other fork, please restore
    defaults.
-8. Make the MPC/PID adjust and put the other [calibration parameters](https://github.com/classicrocker883/MRiscoCProUI/wiki/Calibration-Guides)
+8. Make the MPC/PID adjust and put the other [calibration parameters](Calibration-Guides)
 
 ## Manual installation for Ender-3 S1 with the STM32F4 SoC
 If the printer ignores the .bin file at the root of the SD card then try the same as for the F1 version but:
@@ -49,7 +49,7 @@ for this release.
 ### Display
 You may need to update to a **compatible** display firmware / DWIN_SET. You will find the instructions to download and install the `display assets` from here:  
 https://github.com/classicrocker883/MRiscoCProUI/tree/HEAD/display%20assets  
-Make sure the screen is actually updating firmware. Please refer to the topic "[how to update the display](https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-update-the-display)" for more instructions.
+Make sure the screen is actually updating firmware. Please refer to the topic "[how to update the display](How-to-update-the-display)" for more instructions.
 
 ## Remote install
 

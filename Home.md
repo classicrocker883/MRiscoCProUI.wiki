@@ -8,12 +8,12 @@ The wiki pages are a supplement to already existing guides.
 Firmware versions for Aquila C2 / Ender-3 (original) having the [monochrome 128x64 LCD's](https://github.com/classicrocker883/MRiscoCProUI/assets/18502096/f48ffc6b-2f51-42b7-9e79-7a541ac17877) are also available.
 
 ## Main topics
- - [How to install the firmware](https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-install-the-firmware)
- - [Getting started](https://github.com/classicrocker883/MRiscoCProUI/wiki/Calibration-Guides)
- - [Saving preferences in Configuration Files](https://github.com/classicrocker883/MRiscoCProUI/wiki/Configuration-files)
- - [Installing a BL/3D/CRTouch](https://github.com/classicrocker883/MRiscoCProUI/wiki/3D-BLTouch)
- - [Connecting to a host like Octoprint/Pronterface](https://github.com/classicrocker883/MRiscoCProUI/wiki/Octoprint)
- - [Third party videos](https://github.com/classicrocker883/MRiscoCProUI/wiki/Third-party-videos-and-articles-about-of-Professional-Firmware)
+ - [How to install the firmware](How-to-install-the-firmware)
+ - [Getting started](Calibration-Guides)
+ - [Saving preferences in Configuration Files](Configuration-files)
+ - [Installing a BL/3D/CRTouch](3D-BLTouch)
+ - [Connecting to a host like Octoprint/Pronterface](Octoprint)
+ - [Third party videos](Third-party-videos-and-articles-about-of-Professional-Firmware)
 
 <img align="left" src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/main.jpg" width="270" height="480" />
 <img src="https://github.com/classicrocker883/MRiscoCProUI/assets/18502096/30ed1822-e5d5-4be5-9283-636390933178" width="270" height="480" />

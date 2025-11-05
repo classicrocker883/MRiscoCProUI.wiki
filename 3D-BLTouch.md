@@ -1,4 +1,4 @@
-The BL/3D/CR-Touch is an electronic probe that allows to correct the surface imperfections of the bed, that does not prevent you from doing the [**bed tramming**](https://github.com/mriscoc/Ender3V2S1/wiki/Bed-tramming-menu), but can help to do it very simple.
+The BL/3D/CR-Touch is an electronic probe that allows to correct the surface imperfections of the bed, that does not prevent you from doing the [**bed tramming**](Bed-Tramming), but can help to do it very simple.
 
 Place the BL/3D/CR-Touch following this guide:
 
@@ -35,11 +35,11 @@ The latest version of this firmware implements the Z Probe Wizard
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/z-probe-wizard.jpg)
 
 You can easily adjust the Z offset following these steps:
-1. If you didn't do it before, level the bed with the leveling knobs, you can use the menu [Prepare/Bed tramming](https://github.com/mriscoc/Ender3V2S1/wiki/Bed-tramming-menu)
-1. Go to menu Prepare / `Z Probe Wizard`
-1. Choose `Move Z to Home`, the printer will do an auto home and move the nozzle to the center of the bed, then the nozzle will
+1. If you didn't do it before, level the bed with the leveling knobs, you can use the menu [`Prepare > Bed tramming`](Bed-Tramming)
+2. Go to menu `Prepare > Z Probe Wizard`
+3. Choose `Move Z to Home`, the printer will do an auto home and move the nozzle to the center of the bed, then the nozzle will
    go down to the current 0 position.
-1. Choose `Probe Z Offset` and set the correct value as usual (paper method)
+4. Choose `Probe Z Offset` and set the correct value as usual (paper method)
 
 Other methods to set the Z Offset can be found in these videos:
 - <https://www.youtube.com/watch?v=y_1Kg45APko>
@@ -57,7 +57,7 @@ Z2 is for set fade height to 2, so leveling correction is active only the first 
 >[!NOTE]
 If you have your printer connected to Octoprint, and you try to print a G-code with the `M420` without
 a valid mesh you can get an `M112` error.  
-Please follow [this guide](https://github.com/mriscoc/Marlin_Ender3v2/wiki/Octoprint#error-handling) to change the error handing in Octoprint.
+Please follow [this guide](Octoprint#error-handling) to change the error handing in Octoprint.
 
 For UBL you can alternatively use these start G-codes after the `G28`:
 ```gcode

@@ -1,7 +1,7 @@
 # How to generate a G-code preview
 
 This firmware allows to show a preview of G-code that have a jpeg thumbnail (maximum of 20kbytes) coded in base64 and automatically embedded using a script by the slicer.  
-([DACAI screens may need a firmware upgrade](https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-generate-a-gcode-preview#dacai-screen-units))
+([DACAI screens may need a firmware upgrade](How-to-generate-a-gcode-preview#dacai-screen-units))
 
 ### Read this FIRST:
 

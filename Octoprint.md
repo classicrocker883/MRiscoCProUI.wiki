@@ -9,7 +9,7 @@ The default baud is 115200.
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/octoprint-serialconnection.png)
 
 ## Display print progress
-Before you can view the print screen in Octoprint prints, you must configure the  [Octoprint G-code scripts](https://github.com/classicrocker883/MRiscoCProUI/wiki/Octoprint#octoprint-gcode-scripts).  
+Before you can view the print screen in Octoprint prints, you must configure the  [Octoprint G-code scripts](Octoprint#octoprint-gcode-scripts).  
 Octoprint users can install:  
 <https://plugins.octoprint.org/plugins/m73progress/>  
 to update the progress bar and print time when print from host.  
@@ -100,7 +100,7 @@ Then change SD Cancel Command to [`M524`](https://marlinfw.org/docs/gcode/M524.h
 Also add the `M524` to Emergency commands and long running commands.
 
 ## Error Handling
-Octoprint can sometimes send an emergency stop (kill) signal to the printer if it gets an unexpected response, for example when you try to enable the [leveling system without a valid mesh loaded in memory](https://github.com/classicrocker883/MRiscoCProUI/wiki/Mesh-Leveling-Menu).  
+Octoprint can sometimes send an emergency stop (kill) signal to the printer if it gets an unexpected response, for example when you try to enable the [leveling system without a valid mesh loaded in memory](Mesh-Leveling-Menu).  
 If you get an **M112** interrupt error on your printer and want to ignore this warning, change the error handling settings in Octoprint:
 
 ![](https://raw.githubusercontent.com/mriscoc/Marlin_Ender3v2/Ender3v2-Released/screenshots/octoprint-error-handling.png)
