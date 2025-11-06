@@ -10,7 +10,7 @@ In the BLTouch version the corners leveling is semi-assisted, the printer does a
 
 Fig 1. Warped bed as seen with the Octoprint plugin Bed visualizer.
 
-## Tramming Wizard:
+## Tramming Wizard
 If your printer has a CR/3D/BLTouch the **Bed Tramming Wizard** will be enabled, it can help you with the tramming procedure.  
 The relative heights of all corners are compared with the average and the wizard will suggest to you what corner must be raised/lowered.  
 The hardcoded tolerance for the difference between the highest corner and the lowest corner is 0.05 mm.  
