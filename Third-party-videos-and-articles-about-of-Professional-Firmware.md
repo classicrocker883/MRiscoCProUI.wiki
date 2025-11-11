@@ -5,7 +5,9 @@ You can also find answers to your questions in the [discussion section](https://
 As well as other 3D Printing forums on Reddit, Facebook, Discord, Telegram, ect.
 
 [![](https://img.youtube.com/vi/Q-OA9_t9bGc/mqdefault.jpg)](https://www.youtube.com/watch?v=Q-OA9_t9bGc)
+[![](https://img.youtube.com/vi/FKvPU2nwdts/mqdefault.jpg)](https://www.youtube.com/shorts/FKvPU2nwdts)
 [![](https://img.youtube.com/vi/J-PdtavhAYQ/mqdefault.jpg)](https://www.youtube.com/watch?v=J-PdtavhAYQ)
+[![](https://img.youtube.com/vi/SVyjJ6fC8J4/mqdefault.jpg)](https://www.youtube.com/watch?v=SVyjJ6fC8J4)
 [![](https://img.youtube.com/vi/QomPDq5-NdI/mqdefault.jpg)](https://www.youtube.com/watch?v=QomPDq5-NdI)
 [![](https://img.youtube.com/vi/0Wkq2m27k2c/mqdefault.jpg)](https://www.youtube.com/watch?v=0Wkq2m27k2c)
 [![](https://img.youtube.com/vi/J-BvVd9LwmQ/mqdefault.jpg)](https://www.youtube.com/watch?v=J-BvVd9LwmQ)
@@ -18,7 +20,6 @@ As well as other 3D Printing forums on Reddit, Facebook, Discord, Telegram, ect.
 [![](https://img.youtube.com/vi/yu_99x7Z23g/mqdefault.jpg)](https://www.youtube.com/watch?v=yu_99x7Z23g)
 [![](https://img.youtube.com/vi/RWngq7ktklw/mqdefault.jpg)](https://www.youtube.com/watch?v=RWngq7ktklw)
 [![](https://img.youtube.com/vi/LB69BjeIzpY/mqdefault.jpg)](https://www.youtube.com/watch?v=LB69BjeIzpY)
-[![](https://img.youtube.com/vi/SVyjJ6fC8J4/mqdefault.jpg)](https://www.youtube.com/watch?v=SVyjJ6fC8J4)
 [![](https://img.youtube.com/vi/Mru6sRoCuf8/mqdefault.jpg)](https://www.youtube.com/watch?v=Mru6sRoCuf8)
 [![](https://img.youtube.com/vi/fRRWqi65oZk/mqdefault.jpg)](https://www.youtube.com/watch?v=fRRWqi65oZk)
 [![](https://img.youtube.com/vi/MIMXJhPQyzI/mqdefault.jpg)](https://www.youtube.com/watch?v=MIMXJhPQyzI)
