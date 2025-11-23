@@ -2,7 +2,8 @@
 1. Check if your printer meets the firmware requirements here: https://github.com/classicrocker883/MRiscoCProUI/wiki#requirements
 2. Choose the correct firmware version according to: https://github.com/classicrocker883/MRiscoCProUI/wiki#versions
 3. Download the latest binary at the bottom of the **[release page](https://github.com/classicrocker883/MRiscoCProUI/releases/latest)**.
-4. Shorter the firmware filename to something unique as: fw20221226.bin use a different filename each time.
+4. Shorten the firmware filename to something unique as: **fw20221226.bin**  
+Be sure to use a different filename each time.
 
 Consult a guide to update the firmware of your board, some have specific requirements, the SKR Mini for example,
 requires the firmware name to be changed to "firmware.bin".
@@ -33,18 +34,14 @@ Caution, the BTT SKR Mini E3 V3 board needs a [screen adapter](https://oshwlab.c
 To flash the firmware to this board you need to rename the firmware file to `firmware.bin`
 
 ## Troubleshooting
-Sometimes old configuration values stored in the EEPROM can produce unexpected
-behaviors, if you have troubles go to the control menu and select `restore defaults`
-and `store settings`. Also, some users reported that flashing the firmware again
+Sometimes old configuration values stored in the EEPROM can produce unexpected behavior. If you have trouble, go to the `Control > Advanced Settings > Restore Defaults` then back to `Store Settings`.  
+Also, some users reported that flashing the firmware again
 or flashing an Official firmware version and then the updated firmware will
-solve some issues, remember to change the name of the bin file between attempts.
+solve some issues, remember to change the name of the .bin file between attempts.
 
 Try renaming the firmware file to a shorter filename like **F123.bin**.
 
-If your display remains blank or the printer doesn't boot try with another SD card with
-a size equal to or less than 16GB, format FAT32 and 4096/4K allocation unit
-and put in a **renamed** .bin file. Updating the display firmware is **not mandatory**
-for this release.
+If your display remains blank or the printer doesn't boot, try another SD card with a size equal to or less than 16GB (8GB is ideal), format as FAT32 and 4096/4K allocation units and put in a **renamed** .bin file. Updating the display firmware is **not mandatory** for this release.
 
 ### Display
 You may need to update to a **compatible** display firmware / DWIN_SET. You will find the instructions to download and install the `display assets` from here:  
