@@ -1,0 +1,233 @@
+<!--
+-Hidden from view-
+<body style="background-color:#707070;">
+Revised with newer Marlin
+Templates:
+<li><a href="https://github.com/MarlinFirmware/Marlin/pull/25996">Revert M206 Home Offset behavior</a></li>
+
+-->
+
+<html>
+<body>
+<h1 align="center">NOVEMBER 2025 REV.1</h1>
+<h3 align="center">Version: <b>2.1.3g-11-C2-1</b></h3>
+<p><a style="float: right;" target="_blank" rel="noopener noreferrer nofollow"><img src="https://preview.redd.it/voxelab-aquila-c2-with-the-h32-chipset-v0-h2ctv1nh4g0d1.jpg?width=640&amp;crop=smart&amp;auto=webp&amp;s=38f534aacd0f45b276fd21b0efaff7f75067045e" width="256" align="right" style="max-width: 100%;"></a></p>
+<h4 align="center">Continually updating with Marlin <b><a href="https://github.com/MarlinFirmware/Marlin">bugfix-2.1.x</a></b></h4>
+<h3 align="center"><sub>⬂ List of recent updates ⬃</sub></h3>
+<h3 align="center"><sup><a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/What's-New-in-this-Release">What's new in this release</a></sup></h3>
+<h3 align="right">⍟<a href="https://classicrocker883.github.io/firmware-selector"> Firmware Selector </a>⍟</h3><a href="https://classicrocker883.netlify.app/firmware-selector"><img src="https://classicrocker883.github.io/assets/img/firmware-selector.gif" width="200" height="200" align="right"></a>
+</body>
+</html>
+
+>[!TIP]
+>You can use the [Firmware Selector](https://classicrocker883.github.io/firmware-selector) to help choose which file to download.
+><h3><a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-install-the-firmware">How to install the firmware</a></h3>
+><p>To update the firmware, choose the file ending in <i>.bin</i> and place it in your SD card:</p>
+><sup>(You may need to rename the file if reinstalling or if it doesn't flash the first time)</sup>
+>
+>- For an <b>Aquila</b> board, put it inside a folder named "<i>firmware</i>"
+>- For a <b>Creality</b> board, put it in the <i>root</i> folder of the drive
+><sup>Or *unless* otherwise specified</sup>
+
+<html>
+<body>
+<hr>
+<details>
+  <summary><h1>⬇️<em>Click to expand for detailed information</em>ℹ️</h1></summary>
+<br>
+<p>This is a <b>universal firmware</b> that has been optimized and enhanced for both the Voxelab Aquila and Creality Ender-3 V2/S1.
+<br>This particular build release is for the 128x64 monochrome LCD of <b>Voxelab Aquila C2</b>.<br>
+You can also use this on a <b>Creality</b> brand printer.<br></p>
+Firmware for other color displays are available here:<br>
+<ul>
+<li><a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3g-11-1">Aquila Build</a></li>
+Voxelab Aquila S3/X3 - use <i>_IND</i> (Induction Probe)
+<li><a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3g-11-HC32-1">HC32 Build</a></li>
+<li><a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3g-11-ender3-1">Ender-3 V2/S1 Build</a></li>
+</ul>
+
+<h2>🆕<strong>Recent Updates</strong></h2>
+<ul>
+<li><code>EDITABLE_HOMING_FEEDRATE</code> is now available in most, if not <b>all</b>, builds</li>
+<dd><sup>If you have a TFT or <b>other</b> display, you can request firmware *<i>.bin</i> files to be made, or compile your own</sup></dd>
+<li><a href="https://biqu.equipment/products/microprobe-v1-0-for-b1-printers-h2-extruders-ender-3">BIQU MicroProbe V2.0</a> is now supported with <i>_BMP</i> prefix</li>
+<li><a href="https://www.creality3dofficial.com/products/spider-high-temperature-hotend?srsltid=AfmBOoopPRKmdI4IKLjNHkuUQmYSSmZaQ---n_GYx-iLFP3SxFEL0MiR">Creality Spider Speedy Ceramic Hotend</a> is now supported with <i>_SPDY5</i> prefix</li>
+</ul>
+<br>
+<h2>📚Versions</h2>
+<dl>
+<dt>These are the configurations offered:</dt>
+</dl>
+<h3>Bed Leveling Options</h3>
+<ul>
+<li><b>[ _Default-NP ]</b>: Use if you have a near stock machine</li><sup>Default No Probe</sup>
+<li><b>[ _MM ]</b>: Create a bed mesh without an auto bed probe</li><sup><a href="https://marlinfw.org/docs/gcode/G029-mbl.html" rel="nofollow">Manual Mesh Bed Leveling</a></sup>
+<li><b>[ _BLT ]</b>: Use if you have a CR/3D/BL-Touch level sensor installed.</li><sup><a href="https://marlinfw.org/docs/features/auto_bed_leveling.html" rel="nofollow">Bilinear Auto Bed Leveling</a></sup>
+<li><b>[ _UBL ]</b>: Similar to both MM and BLT - with more options. Recommended over BLT</li><sup><a href="https://marlinfw.org/docs/features/unified_bed_leveling.html" rel="nofollow">Unified Bed Leveling</a></sup>
+</ul>
+<h3>Special Versions</h3>
+<dl>
+<dt><sup>(List of file prefixes and suffixes)</sup></dt>
+</dl>
+<ul>
+<dd><ins><b>LCD Displays</b></ins></dd>
+<li><b>[ C2- ]</b><br> | Monochrome 128x64 LCD | (Used in Aquila C2 and original Ender-3/CR-10)</li>
+<sup>This has <b>NO</b> ProUI capabilities</sup>
+<p></p>
+<dd><ins><b>Features</b></ins></dd>
+<li><b>[ _SPRT13 ]</b><br> | Sprite Extruder | (Uses thermistor # 13)</li>
+<li><b>[ _SPDY5 ]</b><br> | Spider Speedy Ceramic Hotend | (Uses thermistor # 5)</li>
+<li><b>[ _IND ]</b><br> | Inductive Sensor | (Probe used on X3/S2 models)</li>
+<li><b>[ _BMP ]</b><br> | BIQU MicroProbe V2.0 | (Alternative to <b>CR</b>/<b>3D</b>/<b>BL</b>/-<b>Touch</b>)</li>
+<sup>Use <b>ONLY</b> this firmware with <i>_BMP</i> if you <b>DO</b> have this probe</sup>
+<p></p>
+<dd><ins><b>Options</b></ins></dd>
+<li><b>[ -IS ]</b><br> | Input Shaping | (Similar to <b>Linear Advance</b>)</li>
+<sup>Use <b>ONLY</b> if you mean to do the initial calibration✶</sup>
+<li><b>[ -MPC ]</b><br> | MPC Autotune | (Replaces <b>PID</b> for hotend)</li>
+</ul>
+<sup>✶Reminder: Do not use `Input Shaping` (file suffix <i>-IS</i>) <b>unless</b> you do the necessary calibration.<br>
+Prints will be effected regardless. May require a special breakout board or test prints to calibrate.<br>
+See <a href="#information"><b>Related Information below</b></a></sup>
+<br>
+<h3>UBL Information</h3>
+<p>Binaries with UBL in their filename are similar to the bilinear leveling of <i>BLT</i>, but with extra features to provide users with more control and information. There are multiple guides about UBL, it's recommend reading about it before using this type of leveling system.</p>
+<ul>
+<li><a href="https://all3dp.com/2/marlin-ubl-unified-bed-levelin-simply-explained/" rel="nofollow">https://all3dp.com/2/marlin-ubl-unified-bed-levelin-simply-explained/</a></li>
+<li><a href="https://www.3dmakerengineering.com/blogs/3d-printing/unified-bed-leveling-marlin" rel="nofollow">https://www.3dmakerengineering.com/blogs/3d-printing/unified-bed-leveling-marlin</a></li>
+<li><a href="https://hackaday.com/2022/01/14/3d-printering-getting-started-with-universal-bed-leveling/" rel="nofollow">https://hackaday.com/2022/01/14/3d-printering-getting-started-with-universal-bed-leveling/</a></li>
+</ul>
+<h3 id="information">Related Information</h3>
+<ul>
+<li>All firmware version types have Linear Advance enabled <dd><a href="https://github.com/mriscoc/Special_Configurations/releases/tag/LinearAdvance">Linear Advance</a> - M900</dd></li>
+<li>Input Shaping is enabled with files ending with "<i>-IS</i>"<dd><a href="https://github.com/mriscoc/Special_Configurations/releases/tag/InputShaping">Input Shaping</a> - M593</dd>
+<p><sub>How to calibrate <b>Input Shaping</b> <i>without</i> extra hardware</sub></p>
+
+[Teaching Tech - Input Shaping: Step by Step guide](https://youtu.be/7VLuz3hReYw)
+
+[Chris' Basement - Marlin Input Shaper](https://youtu.be/6zMNwiJX2CQ)
+
+[How to setup Input Shaping](https://youtu.be/1-E-HsOIu3U)
+</li>
+<li>MPC is enabled in firmware files containing "<i>-MPC</i>"<dd><a href="https://marlinfw.org/docs/features/model_predictive_control.html">Model Predictive Temperature Control</a></dd></li>
+<dt>MPC has proven to be a better algorithm for keeping the nozzle temperature stable, and is also very useful for high power heaters. It does take some getting used to how it works if you are unfamiliar with it. It's recommended for advanced users, so stick to the default PID versions, especially if your printer is relatively stock</dt>
+</ul>
+<br>
+<p>This shows the two types of meshviewer as an example;<br>
+the newer colorful one has a more rainbow like characteristic:</p>
+<p><a target="_blank" rel="noopener noreferrer nofollow"><img align="left" src="https://firebasestorage.googleapis.com/v0/b/vsix-e2247.appspot.com/o/20230601_024101.jpg?alt=media&token=e3e4d698-c94e-45e7-a737-40cc7cee8a9c&_gl=1*avq7fv*_ga*MTE1MDg0NDQ3My4xNjg1ODIwMDE3*_ga_CW55HF8NVT*MTY4NTgyMDAxNi4xLjEuMTY4NTgyMTQyMC4wLjAuMA.." width="270" height="480" style="max-width: 100%;"></a></p>
+<p><a target="_blank" rel="noopener noreferrer nofollow"><img src="https://firebasestorage.googleapis.com/v0/b/vsix-e2247.appspot.com/o/20230601_024312.jpg?alt=media&token=cbf0e249-625c-4b53-ba59-3c3d9baae963&_gl=1*1u5bnq0*_ga*MTE1MDg0NDQ3My4xNjg1ODIwMDE3*_ga_CW55HF8NVT*MTY4NTgyMDAxNi4xLjEuMTY4NTgyMTU2OS4wLjAuMA.." width="270" height="480" style="max-width: 100%;"></a></p>
+<br>
+<p><a target="_blank" rel="noopener noreferrer nofollow" href="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/New-beta.gif"><img src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/New-beta.gif" alt="latest release" style="max-width: 100%;"></a></p>
+<br>
+<p><strong>Select Color Menu</strong><br><a target="_blank" rel="noopener noreferrer nofollow" href="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/themes/Select_Colors.jpg"><img src="https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/themes/Select_Colors.jpg" width="270" height="480" style="max-width: 100%;"></a></p>
+<br>
+<p><strong>Octoprint bed visualizer support</strong><br>
+<a target="_blank" rel="noopener noreferrer nofollow" href="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/Bed-visualizer.png"><img src="https://raw.githubusercontent.com/mriscoc/Ender3V2S1/Ender3V2S1-Released/screenshots/Bed-visualizer.png" width="350" height="225" style="max-width: 100%;"></a></p>
+<br>
+<br>
+</ul>
+<h2>🔍More info on the 🌐Wiki pages</h2>
+<ul>
+<li>
+<p><a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-install-the-firmware"><strong>How to install the firmware</strong></a></p>
+</li>
+<li>
+<p><a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/Manual-Mesh"><strong>How to make the Manual Mesh</strong></a></p>
+</li>
+<li>
+<p><a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/3D-BLTouch"><strong>How to install a 3D/BLTouch</strong></a></p>
+</li>
+<li>
+<p><a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/Color-Themes"><strong>How to apply a color theme</strong></a></p>
+</li>
+<li>
+<p><a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/Octoprint"><strong>Octoprint settings</strong></a></p>
+</li>
+</ul>
+<br>
+<h2>📋Requirements</h2>
+Compatible mainboards with the following chips:<br>
+<sup>✶Some versions may not fit into certain chip types</sup>
+<small>
+<ol type="i">
+<li><sub><code>RC</code>: 256kb</sub></li>
+<li><sub><code>RE</code>: 512kb</sub></li>
+</ol>
+</small>
+<ul>
+<li>N32F103R<b>C</b>T6 / N32G455REL7</li>
+<li>HC32F460K<b>C</b>TA - HC32F460xCxx</li>
+<li>Creality | <sub><b>V4.2.2</b></sub> / <sub><b>V4.2.7</b></sub></li>
+<dd><sup><code>STM32F103RET6</code></sup></dd>
+</ul>
+<p><br>❓ <strong>The follow may apply to you if the mainboard chip supports 256KB max</strong></p>
+<blockquote>
+<p><br><span class="color-fg-accent"><svg class="octicon octicon-info mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg><span style="font-size:115%"><b>Note ➀</b>:</span></span> Due to lack of flash memory space in the Aquila's GD32/N32|F103<b>RC</b>T6, <br>some features had to be disabled in the ProUI of <b>UBL</b> and <b>BLT</b> versions, <br>including, but not limited to:</p>
+<dl>
+<dt>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Configuration.h</dt>
+-----------------------------
+</dl>
+<ul>
+<li><code>HOST_KEEPALIVE_FEATURE</code></li>
+<dd><sup>Sends a busy status message to the host</sup></dd>
+<li><code>PREHEAT_2_LABEL</code></li>
+<dd><sup>'ABS'</sup></dd>
+<li><code>PREHEAT_3_LABEL</code></li>
+<dd><sup>'Warmup'</sup></dd>
+<li><code>G26_MESH_VALIDATION</code></li>
+<dd><sup>G26</sup></dd>
+<li><code>NOZZLE_CLEAN_FEATURE</code></li>
+<dd><sup>G12 P&lt;#&gt; S&lt;#&gt; T&lt;#&gt;</sup></dd>
+<li><code>HAS_LOCKSCREEN</code></li>
+<dd><sup>Simple lockscreen</sup></dd>
+<li><code>ACTIVATE_MESH_ITEM</code></li>
+<dd><sup>Active Mesh Leveling menu option</sup></dd>
+</ul>
+<br>
+<dl>
+<dt>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Configuration_adv.h</dt>
+-----------------------------
+</dl>
+<ul>
+<li><code>POWER_LOSS_RECOVERY</code></li>
+<dd><sup>Continue Print after Power-Loss</sup></dd>
+<li><code>M114_DETAIL</code></li>
+<dd><sup>Use 'M114' for details to check planner calculations</sup></dd>
+<li><code>CANCEL_OBJECTS</code></li>
+<dd><sup>Use 'M486' to allow Marlin to skip objects</sup></dd>
+<li><code>AUTO_REPORT_POSITION</code></li>
+<dd><sup>M154 S&lt;seconds&gt;</sup></dd>
+<li><code>EXTENDED_CAPABILITIES_REPORT</code></li>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&gt; <code>M115_GEOMETRY_REPORT</code>
+<dd><sup>'M115' outputs Firmware Capabilities (enabled features)</sup></dd>
+<li><code>REALTIME_REPORTING_COMMANDS</code></li>
+<dd><sup>Report position and state of the machine</sup></dd>
+</ul>
+<br>
+<p><span class="color-fg-accent"><svg class="octicon octicon-info mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg><span style="font-size:115%"><b>Note ➁</b>:</span></span> The latest releases are promoting UBL versions over ABL (BLT - BL Touch), but ABL/BLT versions will be available. MPC autotune is available for the hot-end as a replacement to PID autotune.</p>
+</blockquote>
+<br>
+<p>Compatible LCD Screens:</p>
+<em>
+    <p>You will not be able to use the Professional User Interface without the specific LCD screen.<br>
+    You may modify your printer to meet these requirements.<br>
+    Even though firmware is available for the legacy monochrome screens, you can use the most current Marlin source code instead.</p>
+</em>
+<ul>
+<li>A DWIN color display with encoder knob</li>
+<sup>DACAI, TJC, or SYNWIT displays may be used</sup>
+<br>
+<li>The following touchscreen models are not supported by <b>ProUI</b>:</li>
+<dd><sup><u>Aquila Pro / D1 </u></sup></dd>
+<dd><sup><u>Ender-3 S1 Pro</u></sup></dd>
+</ul>
+</details>
+</body>
+</html>
+<br>
+
+<p>You can try the <b>Firmware Selector</b> if you need help choosing the right firmware for your printer.</p><a href="https://classicrocker883.netlify.app/firmware-selector"><img src="https://classicrocker883.github.io/assets/img/firmware-selector.png" width="200" height="200"></a>
+<br>
+
+## Precompiled Firmware⤵️

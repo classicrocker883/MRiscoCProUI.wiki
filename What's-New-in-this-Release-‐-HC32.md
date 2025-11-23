@@ -9,8 +9,8 @@ Templates:
 
 <html>
 <body>
-<h1 align="center">DECEMBER 2024</h1>
-<h3 align="center">Version: <b>2.1.3f-12-HC32</b></h3>
+<h1 align="center">NOVEMBER 2025 REV.1</h1>
+<h3 align="center">Version: <b>2.1.3g-11-HC32-1</b></h3>
 <p><a style="float: right;" target="_blank" rel="noopener noreferrer nofollow"><img src="https://github.com/classicrocker883/MRiscoCProUI/assets/18502096/30ed1822-e5d5-4be5-9283-636390933178" width="270" height="480" align="right" style="max-width: 100%;"></a></p>
 <h4 align="center">Continually updating with Marlin <b><a href="https://github.com/MarlinFirmware/Marlin">bugfix-2.1.x</a></b></h4>
 <h3 align="center"><sub>⬂ List of recent updates ⬃</sub></h3>
@@ -20,7 +20,7 @@ Templates:
 </html>
 
 >[!TIP]
-You can use the [Firmware Selector](https://classicrocker883.github.io/firmware-selector) to help choose which file to download.
+>You can use the [Firmware Selector](https://classicrocker883.github.io/firmware-selector) to help choose which file to download.
 ><h3><a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-install-the-firmware">How to install the firmware</a></h3>
 ><p>To update the firmware, choose the file ending in <i>.bin</i> and place it in your SD card:</p>
 ><sup>(You may need to rename the file if reinstalling or if it doesn't flash the first time)</sup>
@@ -28,34 +28,14 @@ You can use the [Firmware Selector](https://classicrocker883.github.io/firmware-
 >- For an <b>Aquila</b> board, put it inside a folder named "<i>firmware</i>"
 >- For a <b>Creality</b> board, put it in the <i>root</i> folder of the drive
 ><sup>Or *unless* otherwise specified</sup>
-><p></p>If you have not yet updated your LCD (since: November Rev.1), please flash the new <i>DWIN_SET</i> now!
+><p></p>If you have not yet updated your LCD since: 2024-December,
+>
+>please flash the new <a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-update-the-display"><i>DWIN_SET</i></a> now!
 
 ---
 
-<html>
-<body>
-<p>This is a <b>universal firmware</b> that has been optimized and enhanced for both the Voxelab Aquila and Creality Ender-3 V2/S1.
-<br>This is based on <a href="https://github.com/mriscoc/Ender3V2S1/">MriscoC's Professional Firmware for the Creality Ender-3 V2/S1</a>. This particular build release is for the LCD color displays of <b>Voxelab Aquila</b> or similar variant. However, firmware for <b>Aquila C2</b> monochrome LCD (128x64) are available. If you are using a <b>Creality</b> brand screen you can try the <i>-TJC</i> version, or the <a id="versions" href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3f-12-ender3">Ender-3V2 build here</a>.</p>
-
-<h3>**Recent Updates**</a></h3>
-<ul>
-<li><code>POWER_LOSS_RECOVERY</code> and <code>EDITABLE_HOMING_FEEDRATE</code> is now available in most, if not <b>all</b>, builds</li>
-<dd><sup>Firmware with this <i>prefix</i> (<i>-PLR</i>) is not showing, but this feature <b>is</b> available</sup></dd>
-<li><a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3f-12">Other Aquila Builds linked here</a></li>
-<li>Aquila C2 w/ monochrome 12864 LCD is supported having standard UI</li>
-<li>BTT SKR Mini E3 <i>V3</i> / <i>V2</i> / <i>V3.0.1</i> finally supported for ProUI - (4.3" Stock Aquila/Ender-3V2 Color LCD)</li>
-<dd><sup>If you have a TFT or <b>other</b> display, you can request firmware *<i>.bin</i> files to be made, or compile your own</sup></dd>
-<li><a href="https://biqu.equipment/products/microprobe-v1-0-for-b1-printers-h2-extruders-ender-3">BIQU MicroProbe V2.0</a> is now supported with <i>_BMP</i> prefix</li>
-</ul>
-<br>
-
-</body>
-</html>
-
-<br>
-
 >[!IMPORTANT]
-🚩To use <i>this</i> version, you must✶ <a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-update-the-display">update</a> the <b>DWIN_SET</b> to the LCD screen. New ICON's have been added, and others were remastered.
+>🚩To use <i>this</i> version, you must✶ <a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-update-the-display">update</a> the <b>DWIN_SET</b> to the LCD screen. New ICON's have been added, and others were remastered.
 >
 >1. Choose a <b>DWIN_SET</b> from the "display assets" folder
 >2. Copy it to the root of an SD card
@@ -88,62 +68,39 @@ You can use the [Firmware Selector](https://classicrocker883.github.io/firmware-
 >>     M501 ; Load settings
 >>     M420 S1 ; Pull your mesh bed level
 >>     ;(Remaining Gcode / Start Print)>>>
->If you experience _[this issue](https://github.com/mriscoc/Ender3V2S1/issues/1009)_ as it starts printing --> **Mesh leveling data is drawing over the printing screen**
->The correct way of set the start G-code script is detailed in: **[Slicer Gcode Scripts](Slicer-G-code-Scripts)**
->Otherwise I would advice just **not** using `G29` to build a mesh in the Gcode, but instead manually make one before printing, or just make one mesh for all prints.
+> If you experience _[this issue](https://github.com/mriscoc/Ender3V2S1/issues/1009)_ as it starts printing --> **Mesh leveling data is drawing over the printing screen**
+> The correct way of set the start G-code script is detailed in: **[Slicer Gcode Scripts](https://github.com/classicrocker883/MRiscoCProUI/wiki/Slicer-G-code-Scripts)**
+> Otherwise I would advice just **not** using `G29` to build a mesh in the Gcode, but instead manually make one before printing, or just make one mesh for all prints.
 
+<html>
+<body>
+<hr>
+<details>
+  <summary><h1>⬇️<em>Click to expand for detailed information</em>ℹ️</h1></summary>
 <br>
+<p>This is a <b>universal firmware</b> that has been optimized and enhanced for both the Voxelab Aquila and Creality Ender-3 V2/S1.
+<br>This is based on <a href="https://github.com/mriscoc/Ender3V2S1/">MriscoC's Professional Firmware for the Creality Ender-3 V2/S1</a>. This particular build release is for the LCD color displays of <b>Voxelab Aquila</b> or similar variant. However, firmware for <b>Aquila C2</b> monochrome LCD (128x64) are available. If you are using a <b>Creality</b> brand screen you can try the <i>-TJC</i> version.</p>
+Firmware for builds are available here:<br>
+<ul>
+<li><a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3g-11-1">Aquila Build</a></li>
+Voxelab Aquila S3/X3 - use <i>_IND</i> (Induction Probe)
+<li><a id="versions" href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3g-11-ender3-1">Ender-3 V2/S1 Build</a></li>
+<li><a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3g-11-C2-1">Aquila C2 Build</a></li>
+Having monochrome 12864 LCD
+</ul>
 
->[!NOTE]
-The follow may apply to you if the mainboard chip supports 256KB max
->
-><html>
-><body>
-><blockquote>
-<p><span class="color-fg-accent"><svg class="octicon octicon-info mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg><span style="font-size:115%"><b>Note ➀</b>:</span></span> Due to lack of flash memory space in the Aquila's GD32/N32|F103<b>RC</b>T6, some features had to be disabled in the ProUI of <b>UBL</b> and <b>BLT</b> versions, including, but not limited to:</p>
-<dl>
-<dt>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Configuration.h</dt>
------------------------------
-</dl>
+<h2>🆕<strong>Recent Updates</strong></h2>
 <ul>
-<li><code>HOST_KEEPALIVE_FEATURE</code></li>
-<dd><sup>Sends a busy status message to the host</sup></dd>
-<li><code>PREHEAT_2_LABEL</code></li>
-<dd><sup>'ABS'</sup></dd>
-<li><code>PREHEAT_3_LABEL</code></li>
-<dd><sup>'Warmup'</sup></dd>
-<li><code>G26_MESH_VALIDATION</code></li>
-<dd><sup>G26</sup></dd>
-<li><code>NOZZLE_CLEAN_FEATURE</code></li>
-<dd><sup>G12 P&lt;#&gt; S&lt;#&gt; T&lt;#&gt;</sup></dd>
-<li><code>HAS_LOCKSCREEN</code></li>
-<dd><sup>Simple lockscreen</sup></dd>
-<li><code>ACTIVATE_MESH_ITEM</code></li>
-<dd><sup>Active Mesh Leveling menu option</sup></dd>
+<li><code>EDITABLE_HOMING_FEEDRATE</code> is now available in most, if not <b>all</b>, builds</li>
+<li><a href="https://github.com/classicrocker883/MRiscoCProUI/releases/tag/2.1.3f-12">Other Aquila Builds linked here</a></li>
+<li>Voxelab Aquila S3/X3 and use <i>_IND</i> - Induction Probe</li>
+<li>Aquila C2 w/ monochrome 12864 LCD is supported having standard UI</li>
+<li>BTT SKR Mini E3 <i>V3</i> / <i>V2</i> / <i>V3.0.1</i> finally supported for ProUI - (4.3" Stock Aquila/Ender-3 V2 Color LCD)</li>
+<dd><sup>If you have a TFT or <b>other</b> display, you can request firmware *<i>.bin</i> files to be made, or compile your own</sup></dd>
+<li><a href="https://biqu.equipment/products/microprobe-v1-0-for-b1-printers-h2-extruders-ender-3">BIQU MicroProbe V2.0</a> is now supported with <i>_BMP</i> prefix</li>
+<li><a href="https://www.creality3dofficial.com/products/spider-high-temperature-hotend?srsltid=AfmBOoopPRKmdI4IKLjNHkuUQmYSSmZaQ---n_GYx-iLFP3SxFEL0MiR">Creality Spider Speedy Ceramic Hotend</a> is now supported with <i>_SPDY5</i> prefix</li>
+<li>Creality E3 Free-runs + Ender-3 S1 | <b>F1</b>/<b>F4</b> board support (<a href="#versions">See Ender-3V2 build</a>)</li>
 </ul>
-<br>
-<dl>
-<dt>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Configuration_adv.h</dt>
------------------------------
-</dl>
-<ul>
-<li><code>POWER_LOSS_RECOVERY</code></li>
-<dd><sup>Continue Print after Power-Loss</sup></dd>
-<li><code>M114_DETAIL</code></li>
-<dd><sup>Use 'M114' for details to check planner calculations</sup></dd>
-<li><code>CANCEL_OBJECTS</code></li>
-<dd><sup>Use 'M486' to allow Marlin to skip objects</sup></dd>
-<li><code>AUTO_REPORT_POSITION</code></li>
-<dd><sup>M154 S&lt;seconds&gt;</sup></dd>
-<li><code>EXTENDED_CAPABILITIES_REPORT</code></li>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&gt; <code>M115_GEOMETRY_REPORT</code>
-<dd><sup>'M115' outputs Firmware Capabilities (enabled features)</sup></dd>
-<li><code>REALTIME_REPORTING_COMMANDS</code></li>
-<dd><sup>Report position and state of the machine</sup></dd>
-</ul>
-<br>
-<p><span class="color-fg-accent"><svg class="octicon octicon-info mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg><span style="font-size:115%"><b>Note ➁</b>:</span></span> The latest releases are promoting UBL versions over ABL (BLT - BL Touch), but ABL/BLT versions will be available. MPC autotune is available for the hot-end as a replacement to PID autotune.</p>
-</blockquote>
 <br>
 <h2>📚Versions</h2>
 <dl>
@@ -265,7 +222,7 @@ See <a href="#information"><b>Related Information below</b></a></sup>
 <li>Lock screen</li>
 <li>Customizable pre-heat functions</li>
 <li>Enable/disable encoder beep/tick sound</li>
-<li>Preview g-code thumbnail (use <a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-generate-a-gcode-preview">this </a>guide)</li>
+<li>Preview G-code thumbnail (use <a href="https://github.com/classicrocker883/MRiscoCProUI/wiki/How-to-generate-a-gcode-preview">this </a>guide)</li>
 <li>New print done screen</li>
 <li>Two decimal positions for axis coordinates value</li>
 <li>Z-Offset wizard</li>
@@ -315,7 +272,70 @@ the newer colorful one has a more rainbow like characteristic:</p>
 </li>
 </ul>
 <br>
-<h2>Requirements</h2>
+<h2>📋Requirements</h2>
+Compatible mainboards with the following chips:<br>
+<sup>✶Some versions may not fit into certain chip types</sup>
+<small>
+<ol type="i">
+<li><sub><code>RC</code>: 256kb</sub></li>
+<li><sub><code>RE</code>: 512kb</sub></li>
+</ol>
+</small>
+<ul>
+<li>GD32F103R<b>C</b>T6</li>
+<li>N32F103R<b>C</b>T6 / N32G455REL7</li>
+<li>Creality | <sub><b>V4.2.2</b></sub> / <sub><b>V4.2.7</b></sub></li>
+<dd><sup><code>STM32F103RET6</code></sup></dd>
+<li>BTT SKR Mini E3 | <sub><b>V3</b></sub> / <sub><b>V2</b></sub> / <sub><b>V3.0.1</b></sub></li>
+<dd><sup><code>STM32G0B1RE</code> / <code>STM32F103RC</code> / <code>STM32F401RC</code></sup></dd>
+<li>Creality E3 Free-runs (<a href="#versions">See Ender-3V2 build</a>)</li>
+</ul>
+<p><br>❓ <strong>The follow may apply to you if the mainboard chip supports 256KB max</strong></p>
+<blockquote>
+<p><br><span class="color-fg-accent"><svg class="octicon octicon-info mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg><span style="font-size:115%"><b>Note ➀</b>:</span></span> Due to lack of flash memory space in the Aquila's GD32/N32|F103<b>RC</b>T6, <br>some features had to be disabled in the ProUI of <b>UBL</b> and <b>BLT</b> versions, <br>including, but not limited to:</p>
+<dl>
+<dt>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Configuration.h</dt>
+-----------------------------
+</dl>
+<ul>
+<li><code>HOST_KEEPALIVE_FEATURE</code></li>
+<dd><sup>Sends a busy status message to the host</sup></dd>
+<li><code>PREHEAT_2_LABEL</code></li>
+<dd><sup>'ABS'</sup></dd>
+<li><code>PREHEAT_3_LABEL</code></li>
+<dd><sup>'Warmup'</sup></dd>
+<li><code>G26_MESH_VALIDATION</code></li>
+<dd><sup>G26</sup></dd>
+<li><code>NOZZLE_CLEAN_FEATURE</code></li>
+<dd><sup>G12 P&lt;#&gt; S&lt;#&gt; T&lt;#&gt;</sup></dd>
+<li><code>HAS_LOCKSCREEN</code></li>
+<dd><sup>Simple lockscreen</sup></dd>
+<li><code>ACTIVATE_MESH_ITEM</code></li>
+<dd><sup>Active Mesh Leveling menu option</sup></dd>
+</ul>
+<br>
+<dl>
+<dt>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Configuration_adv.h</dt>
+-----------------------------
+</dl>
+<ul>
+<li><code>POWER_LOSS_RECOVERY</code></li>
+<dd><sup>Continue Print after Power-Loss</sup></dd>
+<li><code>M114_DETAIL</code></li>
+<dd><sup>Use 'M114' for details to check planner calculations</sup></dd>
+<li><code>CANCEL_OBJECTS</code></li>
+<dd><sup>Use 'M486' to allow Marlin to skip objects</sup></dd>
+<li><code>AUTO_REPORT_POSITION</code></li>
+<dd><sup>M154 S&lt;seconds&gt;</sup></dd>
+<li><code>EXTENDED_CAPABILITIES_REPORT</code></li>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&gt; <code>M115_GEOMETRY_REPORT</code>
+<dd><sup>'M115' outputs Firmware Capabilities (enabled features)</sup></dd>
+<li><code>REALTIME_REPORTING_COMMANDS</code></li>
+<dd><sup>Report position and state of the machine</sup></dd>
+</ul>
+<br>
+<p><span class="color-fg-accent"><svg class="octicon octicon-info mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg><span style="font-size:115%"><b>Note ➁</b>:</span></span> The latest releases are promoting UBL versions over ABL (BLT - BL Touch), but ABL/BLT versions will be available. MPC autotune is available for the hot-end as a replacement to PID autotune.</p>
+</blockquote>
 <br>
 <p>Compatible LCD Screens:</p>
 <em>
@@ -331,6 +351,7 @@ the newer colorful one has a more rainbow like characteristic:</p>
 <dd><sup><u>Aquila Pro / D1 </u></sup></dd>
 <dd><sup><u>Ender-3 S1 Pro</u></sup></dd>
 </ul>
+</details>
 </body>
 </html>
 
@@ -339,6 +360,8 @@ the newer colorful one has a more rainbow like characteristic:</p>
 @Nazar78
 @gcardoso22
 @wlkmanist
+@natey416
+@bdleung
 
 <br>
 
