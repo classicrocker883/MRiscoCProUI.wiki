@@ -3,6 +3,12 @@
 This firmware allows to show a preview of G-code that have a jpeg thumbnail (maximum of 20kbytes) coded in base64 and automatically embedded using a script by the slicer.  
 ([DACAI screens may need a firmware upgrade](How-to-generate-a-gcode-preview#dacai-screen-units))
 
+### Quicklinks:
+1. [Prusa/Super Slicer](#for-orcaprusasuper-slicer)
+2. [Cura](#for-cura)
+3. [Octoprint](#octoprint)
+4. [Troubleshooting](#troubleshooting)
+
 ### Read this FIRST:
 
 >[!NOTE]
@@ -44,8 +50,8 @@ There is no guarantee of support for unstable versions (Alpha, Beta, etc.)
 
 First download the **correct** script/plugin:
 
-* [Cura](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/cura/CreateJPEGThumbnail.py)
 * [Orca/Prusa/Super Slicer](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/orca-prusa-super_slicer/CreateHeaderAndThumbnail.py)
+* [Cura](https://raw.githubusercontent.com/classicrocker883/MRiscoCProUI/HEAD/slicer%20scripts/cura/CreateJPEGThumbnail.py)
 
 Use right-click and select "`save link as...`".
 
