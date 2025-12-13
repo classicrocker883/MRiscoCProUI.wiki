@@ -8,9 +8,9 @@ Also check the [extended calibrations](Calibration-Guides#extended-calibrations)
 
 ## Physical preparation
 If you have modified your printer with a custom fan duct, your probe ([CR/3D/BLTouch](3D-BLTouch)) has other than stock offsets, or if you have a bigger bed or axis, you could require some physical adjustments.
-1. Set your physical dimensions ([Min/Max X/Y/Z Positions](Calibration-Guides#finding-the-minmax-position)) before changing the Bed size (`Advanced > Physical settings`). Check if you need to correct the parking position (`Advanced > Set Home Offsets > Park Head`).
-1. Set your probe X/Y offsets (`Advanced > Probe Settings`) using this guide to get [Accurate Probe Offsets](https://www.youtube.com/shorts/FKvPU2nwdts).
-1. Set your mesh inset (`Advanced > Mesh leveling > Mesh inset`) according to your physical dimensions and probe offsets, you can automatically do it pressing Maximize area and then Center area. Always set the mesh inset only after setting physical limits and bed size. If you are using UBL, save your mesh settings in the current mesh slot.
+1. Set your physical dimensions ([Min/Max X/Y/Z Positions](Calibration-Guides#finding-the-minmax-position)) before changing the Bed size (`Control > Physical settings`). Check if you need to correct the parking position (`Control > Set Home Offsets > Park Head`).
+1. Set your probe X/Y offsets (`Control > Probe Settings`) using this guide to get [Accurate Probe Offsets](https://www.youtube.com/shorts/FKvPU2nwdts).
+1. Set your mesh inset (`Leveling > Mesh Leveling > Mesh Inset`) according to your physical dimensions and probe offsets, you can automatically do it pressing Maximize area and then Center area. Always set the mesh inset only after setting physical limits and bed size. If you are using UBL, save your mesh settings in the current mesh slot.
 1. If you have a Runout sensor, configure the active mode (`Prepare > Filament Management > Filament Settings > Runout Active`), if not, leave the "Enabled Runout" disabled.
 1. _Store_ your settings and _Reboot_ printer. | (Reboot is optional)
 1. Check if your slicer's printer profile has the same physical settings.
