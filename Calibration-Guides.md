@@ -52,16 +52,16 @@ Reboot printer (Optional).
 ## Basic calibrations
 1. Preheat your printer and wait for thermal stabilization (`Prepare > Preheat`)
 1. Do Bed Tramming ([`Prepare > Bed Tramming`](Bed-Tramming))
-1. Build a mesh leveling (`Level > `[`Build Manual Mesh`](Manual-Mesh) / [`Auto Build Mesh`](3D-BLTouch))
-1. If you have a probe, set your probe Z-offset (`Prepare > Z probe wizard`)
+1. Build a mesh leveling (`Level >`[`Build Manual Mesh`](Manual-Mesh) / [`Auto Build Mesh`](3D-BLTouch))
+1. If you have a probe, set your probe Z-offset (`Prepare > Z-Offset Wizard`)
 
 ## Extended calibrations
 1. Hotend and bed MPC/PID (`Control > Hotend MPC/PID > Bed PID`)
 1. Material Preheat temperatures (`Control > Temperature > Preheat`)
 1. Axes Maximum Speeds, Acceleration, Jerk, Steps (`Control > Motion`)
 1. Park position (`Control > Set Home Offsets > Park Head`)
-1. Set the filament length between your runout sensor and extruder (`Prepare > Filament Management > Runout Dist mm`)
-1. Load and Unload filament length (`Prepare > Filament Management > Load/Unload mm`)
+1. Set the filament length between your runout sensor and extruder (`Prepare > Filament Management > Filament Settings > Runout Dist mm`)
+1. Load and Unload filament length (`Prepare > Filament Management > Filament Settings > Load/Unload mm`)
 
 ## Software configurations
 1. [Slicer start/end G-code scripts.](Slicer-G-code-Scripts)
